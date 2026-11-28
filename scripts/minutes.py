@@ -62,7 +62,7 @@ def score_players(players,rows):
             reference[role].append(score_values(row,minutes))
     for p in players:
         role=p.get("position")
-        if p["minutes"]<450 or role not in SCORE_METRICS: continue
+        if p["minutes"]<=0 or role not in SCORE_METRICS: continue
         raw=p.get("stats_raw",{})
         om=p.get("stats_opta_minutes")
         if om and raw.get("opta_goals_prevented") is not None:
@@ -71,19 +71,21 @@ def score_players(players,rows):
         for metric,direction in SCORE_METRICS[role]:
             val=p.get(metric)
             population=[q[metric]*direction for q in reference[role] if q.get(metric) is not None]
-            if val is None or len(population)<20: continue
+            if val is None or len(population)<5 or min(population)==max(population): continue
             adjusted=val*direction
             below=sum(x<adjusted for x in population)
             equal=sum(x==adjusted for x in population)
             pct=1+99*(below+0.5*equal)/len(population)
             values.append({"metric":metric,"percentile":round(pct,1),"cohort":len(population)})
-        if len(values)<3: continue
-        full=len(values)>=5 and len(values)==len(SCORE_METRICS[role])
-        p.update(score=round(sum(x["percentile"] for x in values)/len(values),1),
+        if not values: continue
+        reliability=min(1,p["minutes"]/450)*min(1,len(values)/3)*min(1,min(x["cohort"] for x in values)/20)
+        full=p["minutes"]>=450 and len(values)>=5 and len(values)==len(SCORE_METRICS[role]) and reliability==1
+        raw_score=sum(x["percentile"] for x in values)/len(values)
+        p.update(score=round(50+(raw_score-50)*reliability,1),score_confidence="high" if full else "low" if reliability<0.8 else "medium",
                  validated=full,score_status="complete" if full else "provisional",
                  score_metrics=values,score_coverage=len(values),score_expected=len(SCORE_METRICS[role]),
                  score_reference="Premier League 2026/27; all ages; same broad position; 450+ minutes",
-                 score_model="CU percentile v2")
+                 score_model="CU percentile v3")
     return players
 
 def expand_players(rows, directory):
