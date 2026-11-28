@@ -1,0 +1,55 @@
+{
+  "note": "Observaciones individuales de fuentes públicas. No hay afirmaciones de ausencia de representante sin prueba expresa.",
+  "records": [
+    {
+      "source_player_id": "47248",
+      "player": "Eder García",
+      "agent_status": "represented",
+      "agency": "Leaderbrock Sports Group",
+      "agent_source_url": "https://www.athleticclubinfo.com/noticias/eder-garcia-firma-con-la-agencia-que-representa-a-pedri-y-ferran-torres",
+      "agent_profile_url": "https://www.transfermarkt.es/eder-garcia/profil/spieler/979324",
+      "checked_at": "2026-11-28",
+      "note": "Representación publicada por la fuente; puede haber cambiado."
+    },
+    {
+      "source_player_id": "47217",
+      "player": "Lander Astiazarán",
+      "agent_status": "represented",
+      "agency": "IDUB GLOBAL",
+      "agent_source_url": "https://www.transfermarkt.com/lander-astiazaran/profil/spieler/1201529",
+      "agent_profile_url": "https://www.transfermarkt.com/lander-astiazaran/profil/spieler/1201529",
+      "checked_at": "2026-11-28",
+      "note": "Representación publicada por la fuente; puede haber cambiado."
+    },
+    {
+      "source_player_id": "44943",
+      "player": "Nicolas Pays",
+      "agent_status": "represented",
+      "agency": "Hyperfocal Sport",
+      "agent_source_url": "https://www.transfermarkt.com/nicolas-pays/profil/spieler/1093482",
+      "agent_profile_url": "https://www.transfermarkt.com/nicolas-pays/profil/spieler/1093482",
+      "checked_at": "2026-11-28",
+      "note": "Representación publicada por la fuente; puede haber cambiado."
+    },
+    {
+      "source_player_id": "30975",
+      "player": "Aingeru Olabarrieta",
+      "agent_status": "represented",
+      "agency": "AC Talent",
+      "agent_source_url": "https://www.transfermarkt.com/aingeru-olabarrieta/profil/spieler/1056971",
+      "agent_profile_url": "https://www.transfermarkt.com/aingeru-olabarrieta/profil/spieler/1056971",
+      "checked_at": "2026-11-28",
+      "note": "Representación publicada por la fuente; puede haber cambiado."
+    },
+    {
+      "source_player_id": "42372",
+      "player": "Samuele Di Benedetto",
+      "agent_status": "represented",
+      "agency": "Unique Sports Group",
+      "agent_source_url": "https://www.transfermarkt.us/samuele-di-benedetto/profil/spieler/826064",
+      "agent_profile_url": "https://www.transfermarkt.us/samuele-di-benedetto/profil/spieler/826064",
+      "checked_at": "2026-11-28",
+      "note": "Representación publicada por la fuente; puede haber cambiado."
+    }
+  ]
+}
