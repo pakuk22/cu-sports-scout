@@ -1,0 +1,113 @@
+{
+  "note": "Individual manually checked public factual observations, not automated third-party extraction. League season totals may include more than one club. Refresh date shown per record.",
+  "players": {
+    "Q110157458": {
+      "minutes": 285,
+      "league": "La Liga",
+      "country": "España",
+      "club": "Levante UD",
+      "position": "FWD",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/7031/petar-ratkov",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q116052667": {
+      "minutes": 10,
+      "league": "Premier League",
+      "country": "Inglaterra",
+      "club": "Leeds United F.C.",
+      "position": "FWD",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/196/jean-matteo-bahoya/career",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q114085673": {
+      "minutes": 228,
+      "league": "La Liga",
+      "country": "España",
+      "club": "Deportivo de A Coruña",
+      "position": "MID",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/1385/marc-casado/career",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q110320890": {
+      "minutes": 537,
+      "league": "Serie A",
+      "country": "Italia",
+      "club": "Atalanta BC",
+      "position": "FWD",
+      "division": 1,
+      "minutes_source_url": "https://www.fotmob.com/players/1113694/jonathan-rowe",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q113133054": {
+      "minutes": 131,
+      "league": "Premier League",
+      "country": "Inglaterra",
+      "club": "Sunderland A.F.C.",
+      "position": "FWD",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/3468/malick-fofana",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q129088593": {
+      "minutes": 174,
+      "league": "Premier League",
+      "country": "Inglaterra",
+      "club": "Aston Villa F.C.",
+      "position": "FWD",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/3529/ibrahim-mbaye",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q122618590": {
+      "minutes": 458,
+      "league": "Ligue 1",
+      "country": "Francia",
+      "club": "RC Strasbourg Alsace",
+      "position": "FWD",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/6815/conrad-harder",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q114027518": {
+      "minutes": 336,
+      "league": "Bundesliga",
+      "country": "Alemania",
+      "club": "Borussia Dortmund",
+      "position": "MID",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/3759/ethan-nwaneri",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    },
+    "Q123289726": {
+      "minutes": 948,
+      "league": "Serie A",
+      "country": "Italia",
+      "club": "ACF Fiorentina",
+      "position": "FWD",
+      "division": 1,
+      "minutes_source_url": "https://theanalyst.com/players/6690/franco-mastantuono/career",
+      "minutes_checked": "2026-11-28",
+      "minutes_season": "2026/27",
+      "minutes_scope": "Total de liga de la temporada; puede incluir más de un club"
+    }
+  }
+}
