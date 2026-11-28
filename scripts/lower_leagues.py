@@ -39,6 +39,44 @@ def score(rows):
             values.append({"metric":k,"percentile":round(pct,1),"cohort":len(ref)})
         if len(values)<3: continue
         p.update(score=round(sum(x["percentile"] for x in values)/len(values),1),score_status="provisional",validated=False,score_metrics=values,score_coverage=len(values),score_expected=len(metrics),score_reference=p["league"]+" 2026/27; all ages; same position; 450+ minutes; limited available performance metrics",score_model="CU 11footy partial v1")
+def add_match_metrics(p, appearances, match_stats, events, shots_by_player, tracked_matches):
+    # Use complete match-level coverage only; do not turn missing events into zero.
+    keys=[(r["match_id"],r["team_id"],r["player_id"]) for r in appearances]
+    if not keys or len(set(keys))!=len(keys) or len(keys)!=p.get("appearances") or sum(num(r.get("minutes_played")) or 0 for r in appearances)!=p["minutes"]: return
+    for field,source in [("offsides",match_stats),("attempts_inside_box",events),("attempts_outside_box",events),("headed_attempts",events),("attempts_blocked",events),("attempts_woodwork",events),("big_chances",events),("penalties_won",events)]:
+        vals=[num(source.get(k,{}).get(field)) for k in keys]
+        if all(v is not None and v>=0 for v in vals):
+            p[field]=sum(vals);p[field+"_p90"]=round(sum(vals)*90/p["minutes"],2)
+    if p["position"]=="GK":
+        for field in ["shots_faced","saves","goals_conceded"]:
+            vals=[num(match_stats.get(k,{}).get(field)) for k in keys]
+            if all(v is not None and v>=0 for v in vals):
+                p[field]=sum(vals);p[field+"_p90"]=round(sum(vals)*90/p["minutes"],2)
+        # Define denominator explicitly as saves + goals conceded, not all attempts faced.
+        if p.get("saves") is not None and p.get("goals_conceded") is not None and p["saves"]+p["goals_conceded"]>0:
+            p["save_pct"]=round(100*p["saves"]/(p["saves"]+p["goals_conceded"]),2)
+    if all(k[0] in tracked_matches for k in keys):
+        shots=[r for k in keys for r in shots_by_player.get(k,[])]
+        vals=[num(r.get("xg")) for r in shots]
+        # The count must match the season shot total before reporting season xG.
+        if p.get("shots")==len(shots) and all(v is not None and 0<=v<=1 for v in vals):
+            p["xg"]=round(sum(vals),3);p["xg_p90"]=round(sum(vals)*90/p["minutes"],3)
+            p["xg_model"]="11footy; all appearances tracked and shot count reconciled"
+            if shots:p["xg_per_shot"]=round(sum(vals)/len(shots),3)
+            if p.get("goals") is not None:p["goals_minus_xg"]=round(p["goals"]-p["xg"],3)
+def derived(p):
+    def ratio(key,a,b,factor=100):
+        if p.get(a) is not None and p.get(b) is not None and p[b]>0:p[key]=round(factor*p[a]/p[b],2)
+    ratio("shot_accuracy","shots_on_target","shots")
+    ratio("goal_conversion","goals","shots")
+    ratio("minutes_per_appearance","minutes","appearances",1)
+    ratio("start_pct","starts","appearances")
+    ratio("penalty_conversion","penalties_scored","penalties_taken")
+    if p.get("goals") is not None and p.get("assists") is not None:
+        p["goal_contributions"]=p["goals"]+p["assists"]
+        p["goal_contributions_p90"]=round(p["goal_contributions"]*90/p["minutes"],2)
+    if p.get("goals",0)>0:p["minutes_per_goal"]=round(p["minutes"]/p["goals"],2)
+    if p.get("fouls_committed") is not None and p.get("fouls_suffered") is not None:p["foul_balance"]=p["fouls_suffered"]-p["fouls_committed"]
 def main():
     release=json.loads(get(API))
     assets={x["name"]:x["browser_download_url"] for x in release["assets"]}
@@ -56,6 +94,19 @@ def main():
             groups=defaultdict(list)
             for x in read("player_season_totals"):
                 if x["season_id"] in active: groups[x["player_id"]].append(x)
+            match_ids={x["match_id"] for x in read("matches") if x["season_id"] in active}
+            apps_by_player=defaultdict(list)
+            for x in read("match_players"):
+                if x["match_id"] in match_ids and (num(x.get("minutes_played")) or 0)>0: apps_by_player[x["player_id"]].append(x)
+            def keyed(table):
+                return {(x["match_id"],x["team_id"],x["player_id"]):x for x in read(table) if x["match_id"] in match_ids}
+            match_stats=keyed("player_match_statistics")
+            events=keyed("player_match_event_counts")
+            shots_by_player=defaultdict(list);tracked_matches=set()
+            for x in read("shots"):
+                if x["match_id"] not in match_ids:continue
+                if x.get("layer")=="tracked":tracked_matches.add(x["match_id"])
+                shots_by_player[(x["match_id"],x["team_id"],x["player_id"])].append(x)
             rows=[]
             for pid,parts in groups.items():
                 identity=players.get(pid,{})
@@ -77,12 +128,13 @@ def main():
                     age=today.year-birth.year-((today.month,today.day)<(birth.month,birth.day))
                 except (TypeError,ValueError): pass
                 p={"player":identity["name"],"age":age,"club":club,"country":country,"league":league,"division":1 if key in {"spain.la-liga","france.ligue-1","germany.bundesliga","italy.serie-a"} else 2,"position":pos,"season":"2026/27","minutes":minutes,"score":None,"validated":False,"agent_status":"unknown","source_url":release["html_url"],"source_player_id":pid,"minutes_season":"2026/27","minutes_source_url":release["html_url"],"minutes_checked":today.isoformat(),"minutes_scope":"11footy CC BY-NC 4.0; total de liga; club de referencia","stats_source_url":release["html_url"],"stats_checked":today.isoformat(),"stats_provider":"11footy","stats_source_updated":release["tag_name"]}
-                for field in ["appearances","starts","goals","assists","shots","shots_on_target","key_passes","fouls_committed","fouls_suffered","yellow_cards","red_cards","saves","goals_conceded"]:
+                for field in ["appearances","starts","goals","assists","shots","shots_on_target","key_passes","fouls_committed","fouls_suffered","yellow_cards","red_cards","saves","goals_conceded","own_goals","attempts","attempts_on_target","penalties_taken","penalties_scored"]:
                     vals=[num(x.get(field)) for x in parts]
                     if all(v is not None for v in vals):
                         p[field]=sum(vals)
                         if field not in ("appearances","starts"): p[field+"_p90"]=round(sum(vals)*90/minutes,2)
-                # Save percentage unavailable unless denominator is supported; do not derive from goals allowed.
+                add_match_metrics(p,apps_by_player[pid],match_stats,events,shots_by_player,tracked_matches)
+                derived(p)
                 rows.append(p)
             score(rows)
             young=[p for p in rows if p["age"] is not None and 15<=p["age"]<=23]
