@@ -39,3 +39,6 @@ Scoring script: scripts/update.py.
 Run python scripts/update.py, then python -m http.server 8000, then visit http://localhost:8000.
 
 The daily ChatGPT report task is independent from this website's GitHub Actions refresh. It does not populate the website.
+
+## Lower-division scouting (11footy)
+The daily workflow imports current-season U23 player league totals from Championship, Segunda División, Ligue 2, 2. Bundesliga and Serie B, when available from the [11footy dataset](https://github.com/fm-devlab/11footy-dataset), licensed CC BY-NC 4.0. This site is informational and non-commercial. Data are adapted into per-90 rates and role-specific provisional CU percentiles against all-age league cohorts of at least 20 players per metric. At least three varying metrics and 450 minutes are needed. Defenders remain unscored when defensive metrics are absent; goalkeeper scoring requires three supported metrics. Data freshness is shown by release tag. These provisional scores do not measure potential or directly compare leagues or the separate Premier League model. The default Talent Finder view excludes Premier League players.
