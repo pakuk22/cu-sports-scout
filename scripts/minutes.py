@@ -38,6 +38,54 @@ def enrich(row, minutes):
             if n is not None: result[k]=n
     result.update(stats_raw=raw,stats_opta_minutes=om,stats_source_url=SOURCE,stats_checked=datetime.date.today().isoformat(),stats_season="2026/27")
     return result
+# Role-specific model: equal-weight percentiles, same league/season, all ages.
+# A partial score is never a substitute for unavailable observations.
+SCORE_METRICS={
+    "GK": [("save_pct",1),("goals_prevented_p90",1),("saves_p90",1),("goals_conceded_p90",-1)],
+    "DEF": [("tackles_p90",1),("interceptions_p90",1),("recoveries_p90",1),("aerial_duels_won_p90",1),("progressive_carries_p90",1),("pass_accuracy",1),("blocks_p90",1)],
+    "MID": [("xa_p90",1),("key_passes_p90",1),("progressive_carries_p90",1),("successful_final_third_passes_p90",1),("recoveries_p90",1),("interceptions_p90",1),("pass_accuracy",1)],
+    "FWD": [("goals_p90",1),("xg_p90",1),("assists_p90",1),("xa_p90",1),("shots_on_target_p90",1),("progressive_carries_p90",1)],
+}
+def score_values(row,minutes):
+    p=enrich(row,minutes)
+    om=numeric(row.get("opta_mins_played"))
+    prevented=numeric(row.get("opta_goals_prevented"))
+    if om is not None and om>0 and prevented is not None:
+        p["goals_prevented_p90"]=round(prevented*90/om,2)
+    return p
+def score_players(players,rows):
+    reference={role:[] for role in SCORE_METRICS}
+    for row in rows:
+        role=POSITION.get(row.get("position"))
+        minutes=numeric(row.get("season_minutes"))
+        if role and minutes is not None and minutes>=450:
+            reference[role].append(score_values(row,minutes))
+    for p in players:
+        role=p.get("position")
+        if p["minutes"]<450 or role not in SCORE_METRICS: continue
+        raw=p.get("stats_raw",{})
+        om=p.get("stats_opta_minutes")
+        if om and raw.get("opta_goals_prevented") is not None:
+            p["goals_prevented_p90"]=round(raw["opta_goals_prevented"]*90/om,2)
+        values=[]
+        for metric,direction in SCORE_METRICS[role]:
+            val=p.get(metric)
+            population=[q[metric]*direction for q in reference[role] if q.get(metric) is not None]
+            if val is None or len(population)<20: continue
+            adjusted=val*direction
+            below=sum(x<adjusted for x in population)
+            equal=sum(x==adjusted for x in population)
+            pct=1+99*(below+0.5*equal)/len(population)
+            values.append({"metric":metric,"percentile":round(pct,1),"cohort":len(population)})
+        if len(values)<3: continue
+        full=len(values)>=5 and len(values)==len(SCORE_METRICS[role])
+        p.update(score=round(sum(x["percentile"] for x in values)/len(values),1),
+                 validated=full,score_status="complete" if full else "provisional",
+                 score_metrics=values,score_coverage=len(values),score_expected=len(SCORE_METRICS[role]),
+                 score_reference="Premier League 2026/27; all ages; same broad position; 450+ minutes",
+                 score_model="CU percentile v2")
+    return players
+
 def expand_players(rows, directory):
     today=datetime.date.today()
     ids={str(p["sofascore_id"]):p for p in directory["players"] if p.get("sofascore_id")}
@@ -62,6 +110,7 @@ def expand_players(rows, directory):
         p.update(enrich(row,minutes))
         result.append(p)
     if len(result)<30: raise ValueError("Too few eligible Premier League players; preserving previous snapshot")
+    score_players(result,rows)
     target=DATA/"premier_players.json"
     tmp=target.with_suffix(".tmp")
     tmp.write_text(json.dumps({"source":SOURCE,"retrieved_at":today.isoformat(),"players":result},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
