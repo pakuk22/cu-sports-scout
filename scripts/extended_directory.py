@@ -12,10 +12,18 @@ GROUPS=[
 [("EFL League One","League One","Inglaterra",3),("EFL League Two","League Two","Inglaterra",4),("Primera Federación","Primera Federación","España",3),("Segunda Federación","Segunda Federación","España",4),("3. Liga","3. Liga","Alemania",3),("Serie C","Serie C","Italia",3),("Serie D","Serie D","Italia",4),("Championnat National","Championnat National","Francia",3),("Championnat National 2","National 2","Francia",4)]
 ]
 def query(group):
-    values=" ".join("("+json.dumps(t,ensure_ascii=False)+" "+json.dumps(l,ensure_ascii=False)+" "+json.dumps(c,ensure_ascii=False)+" "+str(d)+")" for t,l,c,d in group)
+    params={"action":"wbgetentities","sites":"enwiki","titles":"|".join(x[0] for x in group),"redirects":"yes","props":"sitelinks","format":"json"}
+    api="https://www.wikidata.org/w/api.php?"+urllib.parse.urlencode(params)
+    try:
+        req=urllib.request.Request(api,headers={"User-Agent":"CUSportsScout/2.0 (https://github.com/pakuk22/cu-sports-scout)"})
+        with urllib.request.urlopen(req,timeout=30) as f: entities=json.load(f)["entities"]
+        titles={e.get("sitelinks",{}).get("enwiki",{}).get("title"):qid for qid,e in entities.items() if qid.startswith("Q")}
+    except Exception as e: return group,[],str(e)[:180]
+    resolved=[(titles[t],l,c,d) for t,l,c,d in group if t in titles]
+    if not resolved:return group,[],"No league IDs resolved"
+    values=" ".join("(wd:"+t+" "+json.dumps(l,ensure_ascii=False)+" "+json.dumps(c,ensure_ascii=False)+" "+str(d)+")" for t,l,c,d in resolved)
     sparql="""SELECT DISTINCT ?player ?playerLabel ?birth ?clubLabel ?label ?country ?tier ?start ?tm ?sofa WHERE {
- VALUES (?title ?label ?country ?tier) { VALUES_HERE }
- ?article schema:about ?league; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?title .
+ VALUES (?league ?label ?country ?tier) { VALUES_HERE }
  ?club wdt:P118 ?league .
  ?player wdt:P106 wd:Q937857; wdt:P569 ?birth; p:P54 ?membership .
  ?membership ps:P54 ?club; pq:P580 ?start .
