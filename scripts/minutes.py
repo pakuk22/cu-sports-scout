@@ -38,6 +38,36 @@ def enrich(row, minutes):
             if n is not None: result[k]=n
     result.update(stats_raw=raw,stats_opta_minutes=om,stats_source_url=SOURCE,stats_checked=datetime.date.today().isoformat(),stats_season="2026/27")
     return result
+def expand_players(rows, directory):
+    today=datetime.date.today()
+    ids={str(p["sofascore_id"]):p for p in directory["players"] if p.get("sofascore_id")}
+    result=[]
+    seen=set()
+    for row in rows:
+        try:
+            birth=datetime.date.fromisoformat(row.get("date_of_birth") or row.get("dob_tm") or "")
+            age=today.year-birth.year-((today.month,today.day)<(birth.month,birth.day))
+            minutes=int(row.get("season_minutes") or "")
+        except (ValueError, TypeError):
+            continue
+        if not 15<=age<=23 or not 0<minutes<=3420 or row.get("position") not in POSITION or not row.get("team"): continue
+        match=ids.get(row.get("key_sofascore"))
+        if match and match.get("league")!="Premier League": continue
+        fpl_id=row.get("player_id")
+        if not fpl_id or fpl_id in seen: continue
+        name=row.get("known_name") or row.get("full_name") or " ".join(filter(None,[row.get("first_name"),row.get("second_name")]))
+        if not name: continue
+        seen.add(fpl_id)
+        p={"player":match["player"] if match else name,"age":age,"birthdate":birth.isoformat(),"club":row["team"],"country":"Inglaterra","division":1,"league":"Premier League","position":POSITION[row["position"]],"season":"2026/27","minutes":minutes,"score":None,"validated":False,"agent_status":"unknown","source_url":match["source_url"] if match else SOURCE+"#"+fpl_id,"sofascore_id":row.get("key_sofascore") or None,"fpl_id":fpl_id,"minutes_source_url":SOURCE,"minutes_checked":today.isoformat(),"minutes_season":"2026/27","minutes_scope":"Datos de liga de pl-catalogue; actualización semanal, uso informativo no comercial"}
+        p.update(enrich(row,minutes))
+        result.append(p)
+    if len(result)<30: raise ValueError("Too few eligible Premier League players; preserving previous snapshot")
+    target=DATA/"premier_players.json"
+    tmp=target.with_suffix(".tmp")
+    tmp.write_text(json.dumps({"source":SOURCE,"retrieved_at":today.isoformat(),"players":result},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+    tmp.replace(target)
+    print(f"Expanded Premier League dataset: {len(result)} U23 players with minutes")
+
 def run():
     directory=json.loads((DATA/"directory.json").read_text(encoding="utf-8"))
     path=DATA/"verified_minutes.json"
@@ -63,4 +93,5 @@ def run():
     tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(path)
     print(f"Updated {count} identity-matched Premier League player statistics records")
+    expand_players(rows,directory)
 if __name__=="__main__": run()
