@@ -4,7 +4,7 @@ from collections import defaultdict
 DATA=pathlib.Path(__file__).resolve().parents[1]/"data"
 REPO="https://github.com/fm-devlab/11footy-dataset"
 API="https://api.github.com/repos/fm-devlab/11footy-dataset/releases/latest"
-LEAGUES={"england.championship":("Championship","Inglaterra"),"spain.segunda":("Segunda División","España"),"france.ligue-2":("Ligue 2","Francia"),"germany.2-bundesliga":("2. Bundesliga","Alemania"),"italy.serie-b":("Serie B","Italia")}
+LEAGUES={"spain.la-liga":("La Liga","España"),"france.ligue-1":("Ligue 1","Francia"),"germany.bundesliga":("Bundesliga","Alemania"),"italy.serie-a":("Serie A","Italia"),"england.championship":("Championship","Inglaterra"),"spain.segunda":("Segunda División","España"),"france.ligue-2":("Ligue 2","Francia"),"germany.2-bundesliga":("2. Bundesliga","Alemania"),"italy.serie-b":("Serie B","Italia")}
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"CU-Sports-Scout/2.0","Accept":"application/json" if "api.github" in url else "*/*"}),timeout=90) as r: return r.read()
 def tables(asset):
@@ -76,7 +76,7 @@ def main():
                     birth=dt.date.fromisoformat(identity.get("birth_date",""))
                     age=today.year-birth.year-((today.month,today.day)<(birth.month,birth.day))
                 except (TypeError,ValueError): pass
-                p={"player":identity["name"],"age":age,"club":club,"country":country,"league":league,"division":2,"position":pos,"season":"2026/27","minutes":minutes,"score":None,"validated":False,"agent_status":"unknown","source_url":release["html_url"],"source_player_id":pid,"minutes_season":"2026/27","minutes_source_url":release["html_url"],"minutes_checked":today.isoformat(),"minutes_scope":"11footy CC BY-NC 4.0; total de liga; club de referencia","stats_source_url":release["html_url"],"stats_checked":today.isoformat(),"stats_provider":"11footy","stats_source_updated":release["tag_name"]}
+                p={"player":identity["name"],"age":age,"club":club,"country":country,"league":league,"division":1 if key in {"spain.la-liga","france.ligue-1","germany.bundesliga","italy.serie-a"} else 2,"position":pos,"season":"2026/27","minutes":minutes,"score":None,"validated":False,"agent_status":"unknown","source_url":release["html_url"],"source_player_id":pid,"minutes_season":"2026/27","minutes_source_url":release["html_url"],"minutes_checked":today.isoformat(),"minutes_scope":"11footy CC BY-NC 4.0; total de liga; club de referencia","stats_source_url":release["html_url"],"stats_checked":today.isoformat(),"stats_provider":"11footy","stats_source_updated":release["tag_name"]}
                 for field in ["appearances","starts","goals","assists","shots","shots_on_target","key_passes","fouls_committed","fouls_suffered","yellow_cards","red_cards","saves","goals_conceded"]:
                     vals=[num(x.get(field)) for x in parts]
                     if all(v is not None for v in vals):
