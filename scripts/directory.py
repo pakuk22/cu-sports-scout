@@ -1,6 +1,6 @@
 import json, urllib.request, urllib.parse, datetime, pathlib
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-query="""SELECT DISTINCT ?player ?playerLabel ?birth ?club ?clubLabel ?leagueLabel ?start WHERE {
+query="""SELECT DISTINCT ?player ?playerLabel ?birth ?club ?clubLabel ?leagueLabel ?start ?sofa WHERE {
  VALUES ?league { wd:Q9448 wd:Q15804 wd:Q324867 wd:Q13394 wd:Q82595 wd:Q1543 wd:Q152700 wd:Q147718 wd:Q186120 }
  ?club wdt:P118 ?league .
  ?player wdt:P106 wd:Q937857; wdt:P569 ?birth; p:P54 ?membership.
@@ -8,6 +8,7 @@ query="""SELECT DISTINCT ?player ?playerLabel ?birth ?club ?clubLabel ?leagueLab
  FILTER NOT EXISTS { ?membership pq:P582 ?end }
  FILTER(?birth >= "2003-01-01T00:00:00Z"^^xsd:dateTime)
  FILTER(?start >= "2024-01-01T00:00:00Z"^^xsd:dateTime)
+ OPTIONAL { ?player wdt:P12302 ?sofa. }
  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 } LIMIT 2500"""
 def refresh():
@@ -24,7 +25,7 @@ def refresh():
   key=r["player"]["value"]
   if key in seen: continue
   seen.add(key)
-  out.append({"player":r["playerLabel"]["value"],"age":age,"club":r["clubLabel"]["value"],"league":r["leagueLabel"]["value"],"source_url":r["player"]["value"],"minutes":None,"score":None})
+  out.append({"player":r["playerLabel"]["value"],"age":age,"club":r["clubLabel"]["value"],"league":r["leagueLabel"]["value"],"source_url":r["player"]["value"],"minutes":None,"score":None,"sofascore_id":r.get("sofa",{}).get("value")})
  if not out: raise RuntimeError("No Wikidata candidates; preserve previous snapshot")
  path=ROOT/"data"/"directory.json"
  path.write_text(json.dumps({"updated_at":today.isoformat(),"players":out},ensure_ascii=False),encoding="utf-8")
