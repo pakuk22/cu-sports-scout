@@ -1,0 +1,2535 @@
+{
+ "scope": "Spain; region of club base, not player birthplace. Curated exact club-name aliases. Unknown clubs stay unclassified.",
+ "entries": [
+  {
+   "club": "FC Barcelona",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Barcelona",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "FC Barcelona Atlètic",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Barça Atlètic",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Barcelona B",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "RCD Espanyol",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Espanyol",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Espanyol B",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "RCD Espanyol B",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CE Sabadell",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Sabadell",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Terrassa FC",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Terrassa",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "UE Sant Andreu",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Sant Andreu",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CE Europa",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Europa",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CF Badalona",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Badalona",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CF Badalona Futur",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "UE Cornellà",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Cornellà",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CE L'Hospitalet",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "L'Hospitalet",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "UE Vilassar de Mar",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CE Manresa",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Manresa",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CP San Cristóbal",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "UE Castelldefels",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "FC Vilafranca",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "UE Tona",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "CF Montañesa",
+   "region": "Catalunya",
+   "province": "Barcelona"
+  },
+  {
+   "club": "Girona FC",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Girona",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Girona B",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Girona FC B",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "UE Olot",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Olot",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "UE Figueres",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Figueres",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "CF Peralada",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Peralada",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "UE Llagostera",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "CF Llagostera",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Costa Brava",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "UE Costa Brava",
+   "region": "Catalunya",
+   "province": "Girona"
+  },
+  {
+   "club": "Gimnàstic de Tarragona",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "Gimnastic Tarragona",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "Nàstic",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "Nastic Tarragona",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "CF Reus Deportiu",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "Reus FC Reddis",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "Reus Deportiu",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "UE Valls",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "FC Ascó",
+   "region": "Catalunya",
+   "province": "Tarragona"
+  },
+  {
+   "club": "Lleida CF",
+   "region": "Catalunya",
+   "province": "Lleida"
+  },
+  {
+   "club": "Lleida Esportiu",
+   "region": "Catalunya",
+   "province": "Lleida"
+  },
+  {
+   "club": "UE Lleida",
+   "region": "Catalunya",
+   "province": "Lleida"
+  },
+  {
+   "club": "Atlètic Lleida",
+   "region": "Catalunya",
+   "province": "Lleida"
+  },
+  {
+   "club": "CE Atlètic Lleida",
+   "region": "Catalunya",
+   "province": "Lleida"
+  },
+  {
+   "club": "CFJ Mollerussa",
+   "region": "Catalunya",
+   "province": "Lleida"
+  },
+  {
+   "club": "Mollerussa",
+   "region": "Catalunya",
+   "province": "Lleida"
+  },
+  {
+   "club": "Valencia CF",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Valencia",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Valencia Mestalla",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Valencia CF Mestalla",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Levante UD",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Levante",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Atlético Levante UD",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Levante B",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "UD Alzira",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Alzira",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "CD Olímpic de Xàtiva",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Atlético Saguntino",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Saguntino",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Torrent CF",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Torrent",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "UD Alginet",
+   "region": "Comunidad Valenciana",
+   "province": "Valencia"
+  },
+  {
+   "club": "Elche CF",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Elche",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Elche Ilicitano",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Elche CF Ilicitano",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Hércules CF",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Hercules",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Hércules de Alicante",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "CD Eldense",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Eldense",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "CD Alcoyano",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Alcoyano",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "CF Intercity",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Intercity",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Orihuela CF",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Orihuela",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "CF La Nucía",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "La Nucía",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "CF Benidorm",
+   "region": "Comunidad Valenciana",
+   "province": "Alicante"
+  },
+  {
+   "club": "Villarreal CF",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "Villarreal",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "Villarreal B",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "Villarreal CF B",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "Villarreal C",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "CD Castellón",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "Castellón",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "CD Castellon B",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "CD Roda",
+   "region": "Comunidad Valenciana",
+   "province": "Castellón"
+  },
+  {
+   "club": "Real Madrid",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Real Madrid CF",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Real Madrid Castilla",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Real Madrid B",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Real Madrid C",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Atlético Madrid",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Atlético de Madrid",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Atletico Madrid",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Atlético Madrid B",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Atlético de Madrid B",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Rayo Vallecano",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Rayo Vallecano B",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Getafe CF",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Getafe",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Getafe B",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CD Leganés",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Leganés",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Leganes B",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "AD Alcorcón",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Alcorcón",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CF Fuenlabrada",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Fuenlabrada",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CF Rayo Majadahonda",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Rayo Majadahonda",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "UD San Sebastián de los Reyes",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "San Sebastián de los Reyes",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Real Madrid III",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CDA Navalcarnero",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Navalcarnero",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CD Móstoles URJC",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CD Colonia Moscardó",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "AD Unión Adarve",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Unión Adarve",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CDE Ursaria",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Las Rozas CF",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "CD Galapagar",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Alcobendas Sport",
+   "region": "Comunidad de Madrid",
+   "province": "Madrid"
+  },
+  {
+   "club": "Athletic Club",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Athletic Bilbao",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Athletic Bilbao B",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Athletic Club B",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Bilbao Athletic",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Arenas Club de Getxo",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Arenas de Getxo",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Barakaldo CF",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Barakaldo",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Gernika Club",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "SD Gernika",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Gernika",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "SD Amorebieta",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Amorebieta",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Sestao River Club",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Sestao River",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "CD Basconia",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Portugalete",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Club Portugalete",
+   "region": "País Vasco",
+   "province": "Bizkaia"
+  },
+  {
+   "club": "Real Sociedad",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Real Sociedad B",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Real Sociedad II",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Real Sociedad C",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "SD Eibar",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Eibar",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "SD Eibar B",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Eibar B",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Real Unión",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Real Union",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "CD Berio FT",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "CD Lagun Onak",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "CD Touring",
+   "region": "País Vasco",
+   "province": "Gipuzkoa"
+  },
+  {
+   "club": "Deportivo Alavés",
+   "region": "País Vasco",
+   "province": "Álava"
+  },
+  {
+   "club": "Alavés",
+   "region": "País Vasco",
+   "province": "Álava"
+  },
+  {
+   "club": "Deportivo Alavés B",
+   "region": "País Vasco",
+   "province": "Álava"
+  },
+  {
+   "club": "Alavés B",
+   "region": "País Vasco",
+   "province": "Álava"
+  },
+  {
+   "club": "CD Aurrerá de Vitoria",
+   "region": "País Vasco",
+   "province": "Álava"
+  },
+  {
+   "club": "CA Osasuna",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "Osasuna",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "Osasuna B",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "Osasuna Promesas",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "CA Osasuna B",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "CD Tudelano",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "Tudelano",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "CD Izarra",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "Izarra",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "UD Mutilvera",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "Peña Sport FC",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "CD Subiza",
+   "region": "Navarra",
+   "province": "Navarra"
+  },
+  {
+   "club": "Real Zaragoza",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "Zaragoza",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "Deportivo Aragón",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "Real Zaragoza B",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "SD Tarazona",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "Tarazona",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "Utebo FC",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "Utebo",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "CD Ebro",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "Ebro",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "CD Brea",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "CD Caspe",
+   "region": "Aragón",
+   "province": "Zaragoza"
+  },
+  {
+   "club": "SD Huesca",
+   "region": "Aragón",
+   "province": "Huesca"
+  },
+  {
+   "club": "Huesca",
+   "region": "Aragón",
+   "province": "Huesca"
+  },
+  {
+   "club": "SD Huesca B",
+   "region": "Aragón",
+   "province": "Huesca"
+  },
+  {
+   "club": "UD Barbastro",
+   "region": "Aragón",
+   "province": "Huesca"
+  },
+  {
+   "club": "Barbastro",
+   "region": "Aragón",
+   "province": "Huesca"
+  },
+  {
+   "club": "CD Teruel",
+   "region": "Aragón",
+   "province": "Teruel"
+  },
+  {
+   "club": "Teruel",
+   "region": "Aragón",
+   "province": "Teruel"
+  },
+  {
+   "club": "CD Utrillas",
+   "region": "Aragón",
+   "province": "Teruel"
+  },
+  {
+   "club": "Sevilla FC",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Sevilla",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Sevilla Atlético",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Sevilla B",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Real Betis",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Real Betis Balompié",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Betis",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Betis Deportivo",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Betis Deportivo Balompié",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Real Betis B",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "CD Utrera",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "CD Gerena",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Coria CF",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Écija Balompié",
+   "region": "Andalucía",
+   "province": "Sevilla"
+  },
+  {
+   "club": "Málaga CF",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Málaga",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Atlético Malagueño",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Málaga B",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Marbella FC",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Marbella",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Antequera CF",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Antequera",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "CD Estepona",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Estepona",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Vélez CF",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Vélez",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "UD Torre del Mar",
+   "region": "Andalucía",
+   "province": "Málaga"
+  },
+  {
+   "club": "Granada CF",
+   "region": "Andalucía",
+   "province": "Granada"
+  },
+  {
+   "club": "Granada",
+   "region": "Andalucía",
+   "province": "Granada"
+  },
+  {
+   "club": "Recreativo Granada",
+   "region": "Andalucía",
+   "province": "Granada"
+  },
+  {
+   "club": "Granada B",
+   "region": "Andalucía",
+   "province": "Granada"
+  },
+  {
+   "club": "Loja CD",
+   "region": "Andalucía",
+   "province": "Granada"
+  },
+  {
+   "club": "Motril CF",
+   "region": "Andalucía",
+   "province": "Granada"
+  },
+  {
+   "club": "Córdoba CF",
+   "region": "Andalucía",
+   "province": "Córdoba"
+  },
+  {
+   "club": "Córdoba",
+   "region": "Andalucía",
+   "province": "Córdoba"
+  },
+  {
+   "club": "Cordoba",
+   "region": "Andalucía",
+   "province": "Córdoba"
+  },
+  {
+   "club": "Córdoba CF B",
+   "region": "Andalucía",
+   "province": "Córdoba"
+  },
+  {
+   "club": "Córdoba B",
+   "region": "Andalucía",
+   "province": "Córdoba"
+  },
+  {
+   "club": "Ciudad de Lucena",
+   "region": "Andalucía",
+   "province": "Córdoba"
+  },
+  {
+   "club": "Salerm Puente Genil FC",
+   "region": "Andalucía",
+   "province": "Córdoba"
+  },
+  {
+   "club": "Cádiz CF",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Cádiz",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Cádiz CF B",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Cádiz B",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Cádiz Mirandilla",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Algeciras CF",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Algeciras",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "San Fernando CD",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "San Fernando",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Real Balompédica Linense",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Linense",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Xerez CD",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Xerez Deportivo FC",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Xerez Deportivo",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Atlético Sanluqueño",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Sanluqueño",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "CD Rota",
+   "region": "Andalucía",
+   "province": "Cádiz"
+  },
+  {
+   "club": "Recreativo de Huelva",
+   "region": "Andalucía",
+   "province": "Huelva"
+  },
+  {
+   "club": "Recreativo Huelva",
+   "region": "Andalucía",
+   "province": "Huelva"
+  },
+  {
+   "club": "Recreativo",
+   "region": "Andalucía",
+   "province": "Huelva"
+  },
+  {
+   "club": "CD San Roque de Lepe",
+   "region": "Andalucía",
+   "province": "Huelva"
+  },
+  {
+   "club": "San Roque de Lepe",
+   "region": "Andalucía",
+   "province": "Huelva"
+  },
+  {
+   "club": "UD Almería",
+   "region": "Andalucía",
+   "province": "Almería"
+  },
+  {
+   "club": "Almería",
+   "region": "Andalucía",
+   "province": "Almería"
+  },
+  {
+   "club": "UD Almería B",
+   "region": "Andalucía",
+   "province": "Almería"
+  },
+  {
+   "club": "Almería B",
+   "region": "Andalucía",
+   "province": "Almería"
+  },
+  {
+   "club": "CD El Ejido",
+   "region": "Andalucía",
+   "province": "Almería"
+  },
+  {
+   "club": "El Ejido",
+   "region": "Andalucía",
+   "province": "Almería"
+  },
+  {
+   "club": "Polideportivo El Ejido",
+   "region": "Andalucía",
+   "province": "Almería"
+  },
+  {
+   "club": "Real Jaén",
+   "region": "Andalucía",
+   "province": "Jaén"
+  },
+  {
+   "club": "Real Jaen",
+   "region": "Andalucía",
+   "province": "Jaén"
+  },
+  {
+   "club": "Linares Deportivo",
+   "region": "Andalucía",
+   "province": "Jaén"
+  },
+  {
+   "club": "Linares",
+   "region": "Andalucía",
+   "province": "Jaén"
+  },
+  {
+   "club": "Atlético Mancha Real",
+   "region": "Andalucía",
+   "province": "Jaén"
+  },
+  {
+   "club": "Mancha Real",
+   "region": "Andalucía",
+   "province": "Jaén"
+  },
+  {
+   "club": "RC Deportivo de La Coruña",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Deportivo de A Coruña",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Deportivo La Coruña",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Deportivo de La Coruña",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Deportivo",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Deportivo Fabril",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "RC Deportivo Fabril",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Racing de Ferrol",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Racing Ferrol",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "SD Compostela",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Compostela",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Bergantiños FC",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "Bergantiños",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "CF Noia",
+   "region": "Galicia",
+   "province": "A Coruña"
+  },
+  {
+   "club": "RC Celta de Vigo",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Celta Vigo",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Celta de Vigo",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Celta",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Celta B",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Celta Fortuna",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "RC Celta Fortuna",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Pontevedra CF",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Pontevedra",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Coruxo FC",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Coruxo",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Arosa SC",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "Arosa",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "CD Choco",
+   "region": "Galicia",
+   "province": "Pontevedra"
+  },
+  {
+   "club": "CD Lugo",
+   "region": "Galicia",
+   "province": "Lugo"
+  },
+  {
+   "club": "Lugo",
+   "region": "Galicia",
+   "province": "Lugo"
+  },
+  {
+   "club": "Polvorín FC",
+   "region": "Galicia",
+   "province": "Lugo"
+  },
+  {
+   "club": "Ourense CF",
+   "region": "Galicia",
+   "province": "Ourense"
+  },
+  {
+   "club": "Ourense",
+   "region": "Galicia",
+   "province": "Ourense"
+  },
+  {
+   "club": "UD Ourense",
+   "region": "Galicia",
+   "province": "Ourense"
+  },
+  {
+   "club": "Real Oviedo",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Oviedo",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Real Oviedo B",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Real Oviedo Vetusta",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Oviedo Vetusta",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Real Sporting de Gijón",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Sporting Gijón",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Sporting de Gijón",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Sporting",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Sporting B",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Sporting Atlético",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Real Avilés CF",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Real Avilés",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Real Avilés Industrial",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "UP Langreo",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Langreo",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "CD Covadonga",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "CD Lealtad",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Marino de Luanco",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Marino",
+   "region": "Asturias",
+   "province": "Asturias"
+  },
+  {
+   "club": "Racing Santander",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Real Racing Club",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Racing de Santander",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Racing",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Rayo Cantabria",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Racing Santander B",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Gimnástica de Torrelavega",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Gimnástica Torrelavega",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "CD Laredo",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Laredo",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "CD Cayón",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Cayón",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "UM Escobedo",
+   "region": "Cantabria",
+   "province": "Cantabria"
+  },
+  {
+   "club": "Real Valladolid",
+   "region": "Castilla y León",
+   "province": "Valladolid"
+  },
+  {
+   "club": "Valladolid",
+   "region": "Castilla y León",
+   "province": "Valladolid"
+  },
+  {
+   "club": "Real Valladolid B",
+   "region": "Castilla y León",
+   "province": "Valladolid"
+  },
+  {
+   "club": "Real Valladolid Promesas",
+   "region": "Castilla y León",
+   "province": "Valladolid"
+  },
+  {
+   "club": "Burgos CF",
+   "region": "Castilla y León",
+   "province": "Burgos"
+  },
+  {
+   "club": "Burgos",
+   "region": "Castilla y León",
+   "province": "Burgos"
+  },
+  {
+   "club": "CD Mirandés",
+   "region": "Castilla y León",
+   "province": "Burgos"
+  },
+  {
+   "club": "Mirandés",
+   "region": "Castilla y León",
+   "province": "Burgos"
+  },
+  {
+   "club": "Burgos CF Promesas",
+   "region": "Castilla y León",
+   "province": "Burgos"
+  },
+  {
+   "club": "Arandina CF",
+   "region": "Castilla y León",
+   "province": "Burgos"
+  },
+  {
+   "club": "Arandina",
+   "region": "Castilla y León",
+   "province": "Burgos"
+  },
+  {
+   "club": "Unionistas de Salamanca CF",
+   "region": "Castilla y León",
+   "province": "Salamanca"
+  },
+  {
+   "club": "Unionistas de Salamanca",
+   "region": "Castilla y León",
+   "province": "Salamanca"
+  },
+  {
+   "club": "Unionistas",
+   "region": "Castilla y León",
+   "province": "Salamanca"
+  },
+  {
+   "club": "Salamanca CF UDS",
+   "region": "Castilla y León",
+   "province": "Salamanca"
+  },
+  {
+   "club": "Salamanca CF",
+   "region": "Castilla y León",
+   "province": "Salamanca"
+  },
+  {
+   "club": "CD Guijuelo",
+   "region": "Castilla y León",
+   "province": "Salamanca"
+  },
+  {
+   "club": "Guijuelo",
+   "region": "Castilla y León",
+   "province": "Salamanca"
+  },
+  {
+   "club": "Cultural Leonesa",
+   "region": "Castilla y León",
+   "province": "León"
+  },
+  {
+   "club": "Cultural y Deportiva Leonesa",
+   "region": "Castilla y León",
+   "province": "León"
+  },
+  {
+   "club": "Cultural Leonesa B",
+   "region": "Castilla y León",
+   "province": "León"
+  },
+  {
+   "club": "SD Ponferradina",
+   "region": "Castilla y León",
+   "province": "León"
+  },
+  {
+   "club": "Ponferradina",
+   "region": "Castilla y León",
+   "province": "León"
+  },
+  {
+   "club": "Atlético Astorga",
+   "region": "Castilla y León",
+   "province": "León"
+  },
+  {
+   "club": "CD Numancia",
+   "region": "Castilla y León",
+   "province": "Soria"
+  },
+  {
+   "club": "Numancia",
+   "region": "Castilla y León",
+   "province": "Soria"
+  },
+  {
+   "club": "SD Almazán",
+   "region": "Castilla y León",
+   "province": "Soria"
+  },
+  {
+   "club": "Gimnástica Segoviana",
+   "region": "Castilla y León",
+   "province": "Segovia"
+  },
+  {
+   "club": "Gimnastica Segoviana",
+   "region": "Castilla y León",
+   "province": "Segovia"
+  },
+  {
+   "club": "Real Ávila",
+   "region": "Castilla y León",
+   "province": "Ávila"
+  },
+  {
+   "club": "Real Ávila CF",
+   "region": "Castilla y León",
+   "province": "Ávila"
+  },
+  {
+   "club": "Palencia Cristo Atlético",
+   "region": "Castilla y León",
+   "province": "Palencia"
+  },
+  {
+   "club": "CD Palencia Cristo Atlético",
+   "region": "Castilla y León",
+   "province": "Palencia"
+  },
+  {
+   "club": "Zamora CF",
+   "region": "Castilla y León",
+   "province": "Zamora"
+  },
+  {
+   "club": "Zamora",
+   "region": "Castilla y León",
+   "province": "Zamora"
+  },
+  {
+   "club": "Albacete Balompié",
+   "region": "Castilla-La Mancha",
+   "province": "Albacete"
+  },
+  {
+   "club": "Albacete",
+   "region": "Castilla-La Mancha",
+   "province": "Albacete"
+  },
+  {
+   "club": "Atlético Albacete",
+   "region": "Castilla-La Mancha",
+   "province": "Albacete"
+  },
+  {
+   "club": "Albacete B",
+   "region": "Castilla-La Mancha",
+   "province": "Albacete"
+  },
+  {
+   "club": "La Roda CF",
+   "region": "Castilla-La Mancha",
+   "province": "Albacete"
+  },
+  {
+   "club": "CD Toledo",
+   "region": "Castilla-La Mancha",
+   "province": "Toledo"
+  },
+  {
+   "club": "Toledo",
+   "region": "Castilla-La Mancha",
+   "province": "Toledo"
+  },
+  {
+   "club": "CF Talavera de la Reina",
+   "region": "Castilla-La Mancha",
+   "province": "Toledo"
+  },
+  {
+   "club": "Talavera",
+   "region": "Castilla-La Mancha",
+   "province": "Toledo"
+  },
+  {
+   "club": "CD Illescas",
+   "region": "Castilla-La Mancha",
+   "province": "Toledo"
+  },
+  {
+   "club": "Illescas",
+   "region": "Castilla-La Mancha",
+   "province": "Toledo"
+  },
+  {
+   "club": "CD Torrijos",
+   "region": "Castilla-La Mancha",
+   "province": "Toledo"
+  },
+  {
+   "club": "CD Guadalajara",
+   "region": "Castilla-La Mancha",
+   "province": "Guadalajara"
+  },
+  {
+   "club": "Guadalajara",
+   "region": "Castilla-La Mancha",
+   "province": "Guadalajara"
+  },
+  {
+   "club": "CD Azuqueca",
+   "region": "Castilla-La Mancha",
+   "province": "Guadalajara"
+  },
+  {
+   "club": "CD Manchego Ciudad Real",
+   "region": "Castilla-La Mancha",
+   "province": "Ciudad Real"
+  },
+  {
+   "club": "Manchego Ciudad Real",
+   "region": "Castilla-La Mancha",
+   "province": "Ciudad Real"
+  },
+  {
+   "club": "UD Socuéllamos",
+   "region": "Castilla-La Mancha",
+   "province": "Ciudad Real"
+  },
+  {
+   "club": "Socuéllamos",
+   "region": "Castilla-La Mancha",
+   "province": "Ciudad Real"
+  },
+  {
+   "club": "Calvo Sotelo Puertollano CF",
+   "region": "Castilla-La Mancha",
+   "province": "Ciudad Real"
+  },
+  {
+   "club": "UB Conquense",
+   "region": "Castilla-La Mancha",
+   "province": "Cuenca"
+  },
+  {
+   "club": "Conquense",
+   "region": "Castilla-La Mancha",
+   "province": "Cuenca"
+  },
+  {
+   "club": "Real Murcia",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Real Murcia CF",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Real Murcia Imperial",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "FC Cartagena",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Cartagena",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "FC Cartagena B",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "UCAM Murcia",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "UCAM Murcia CF",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Yeclano Deportivo",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Yeclano",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Águilas FC",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Águilas",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Lorca Deportiva",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Lorca FC",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "CD Cieza",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Racing Murcia FC",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "Mar Menor FC",
+   "region": "Región de Murcia",
+   "province": "Murcia"
+  },
+  {
+   "club": "CD Badajoz",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Club Deportivo Badajoz",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Badajoz",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Extremadura UD",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Extremadura",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Extremadura CD",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "AD Mérida",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Mérida AD",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Mérida",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "CD Don Benito",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Don Benito",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "CF Villanovense",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "Villanovense",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "CD Azuaga",
+   "region": "Extremadura",
+   "province": "Badajoz"
+  },
+  {
+   "club": "CP Cacereño",
+   "region": "Extremadura",
+   "province": "Cáceres"
+  },
+  {
+   "club": "Cacereño",
+   "region": "Extremadura",
+   "province": "Cáceres"
+  },
+  {
+   "club": "CD Coria",
+   "region": "Extremadura",
+   "province": "Cáceres"
+  },
+  {
+   "club": "Coria",
+   "region": "Extremadura",
+   "province": "Cáceres"
+  },
+  {
+   "club": "CP Montehermoso",
+   "region": "Extremadura",
+   "province": "Cáceres"
+  },
+  {
+   "club": "Moralo CP",
+   "region": "Extremadura",
+   "province": "Cáceres"
+  },
+  {
+   "club": "UD Logroñés",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "UD Logrones",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "SD Logroñés",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "SD Logrones",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "CD Calahorra",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "Calahorra",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "CD Alfaro",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "Alfaro",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "Haro Deportivo",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "CD Anguiano",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "Náxara CD",
+   "region": "La Rioja",
+   "province": "La Rioja"
+  },
+  {
+   "club": "RCD Mallorca",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "Mallorca",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "Mallorca B",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "RCD Mallorca B",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "Atlético Baleares",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "Atletico Baleares",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "CD Atlético Baleares",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "CE Andratx",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "Andratx",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "UD Poblense",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "Poblense",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "CE Constància",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "Constància",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "CD Llosetense",
+   "region": "Illes Balears",
+   "province": "Mallorca"
+  },
+  {
+   "club": "UD Ibiza",
+   "region": "Illes Balears",
+   "province": "Ibiza"
+  },
+  {
+   "club": "Ibiza",
+   "region": "Illes Balears",
+   "province": "Ibiza"
+  },
+  {
+   "club": "SD Ibiza",
+   "region": "Illes Balears",
+   "province": "Ibiza"
+  },
+  {
+   "club": "CD Ibiza Islas Pitiusas",
+   "region": "Illes Balears",
+   "province": "Ibiza"
+  },
+  {
+   "club": "Ibiza Islas Pitiusas",
+   "region": "Illes Balears",
+   "province": "Ibiza"
+  },
+  {
+   "club": "SCR Peña Deportiva",
+   "region": "Illes Balears",
+   "province": "Ibiza"
+  },
+  {
+   "club": "Peña Deportiva",
+   "region": "Illes Balears",
+   "province": "Ibiza"
+  },
+  {
+   "club": "CE Mercadal",
+   "region": "Illes Balears",
+   "province": "Menorca"
+  },
+  {
+   "club": "CE Alaior",
+   "region": "Illes Balears",
+   "province": "Menorca"
+  },
+  {
+   "club": "UD Las Palmas",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "Las Palmas",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "Las Palmas Atlético",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "UD Las Palmas B",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "UD Tamaraceite",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "Tamaraceite",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "UD San Fernando",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "UD Lanzarote",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "CD Unión Puerto",
+   "region": "Canarias",
+   "province": "Las Palmas"
+  },
+  {
+   "club": "CD Tenerife",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "Tenerife",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "CD Tenerife B",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "Tenerife B",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "CD Mensajero",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "Mensajero",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "CD Atlético Paso",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "Atlético Paso",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "UD Ibarra",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "CD Marino",
+   "region": "Canarias",
+   "province": "Santa Cruz de Tenerife"
+  },
+  {
+   "club": "AD Ceuta FC",
+   "region": "Ceuta",
+   "province": "Ceuta"
+  },
+  {
+   "club": "AD Ceuta",
+   "region": "Ceuta",
+   "province": "Ceuta"
+  },
+  {
+   "club": "Ceuta",
+   "region": "Ceuta",
+   "province": "Ceuta"
+  },
+  {
+   "club": "AD Ceuta B",
+   "region": "Ceuta",
+   "province": "Ceuta"
+  },
+  {
+   "club": "UD Melilla",
+   "region": "Melilla",
+   "province": "Melilla"
+  },
+  {
+   "club": "Melilla",
+   "region": "Melilla",
+   "province": "Melilla"
+  }
+ ]
+}
