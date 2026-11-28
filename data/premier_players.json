@@ -1202,8 +1202,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 520,
-   "score": null,
-   "validated": false,
+   "score": 45.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q125376751",
    "sofascore_id": "1518931",
@@ -1360,7 +1360,49 @@
    "stats_opta_minutes": 527.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 65.7,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 60.1,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 49.0,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 42.9,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 34.8,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 17.7,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 47.0,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Ibrahim Mbaye",
@@ -1849,8 +1891,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 990,
-   "score": null,
-   "validated": false,
+   "score": 66.7,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#566",
    "sofascore_id": null,
@@ -2007,7 +2049,49 @@
    "stats_opta_minutes": 990.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 45.8,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 55.7,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 55.7,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 91.8,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 71.5,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 67.4,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 79.0,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Julio Soler",
@@ -2496,8 +2580,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 963,
-   "score": null,
-   "validated": false,
+   "score": 26.8,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#67",
    "sofascore_id": "1464966",
@@ -2654,7 +2738,49 @@
    "stats_opta_minutes": 969.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 37.9,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 24.7,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 35.3,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 10.6,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 2.5,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 71.2,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 5.5,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Alex Jay Scott",
@@ -2667,8 +2793,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 467,
-   "score": null,
-   "validated": false,
+   "score": 67.5,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#69",
    "sofascore_id": "1104986",
@@ -2825,7 +2951,49 @@
    "stats_opta_minutes": 467.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 31.8,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 82.8,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 72.2,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 58.1,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 94.4,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 90.4,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 42.9,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Alex Tóth",
@@ -3519,8 +3687,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 834,
-   "score": null,
-   "validated": false,
+   "score": 43.8,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#88",
    "sofascore_id": "1137431",
@@ -3677,7 +3845,49 @@
    "stats_opta_minutes": 837.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 31.9,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 88.9,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 72.6,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 24.9,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 26.0,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 27.2,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 34.8,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Jannik Schuster",
@@ -3861,8 +4071,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 452,
-   "score": null,
-   "validated": false,
+   "score": 60.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#102",
    "sofascore_id": null,
@@ -4015,7 +4225,49 @@
    "stats_opta_minutes": 449.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 69.7,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 21.7,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 42.9,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 85.4,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 70.2,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 86.4,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 46.0,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Jaouen Hadjam",
@@ -4183,8 +4435,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 977,
-   "score": null,
-   "validated": false,
+   "score": 70.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q115162374",
    "sofascore_id": "1405212",
@@ -4341,7 +4593,49 @@
    "stats_opta_minutes": 978.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 26.0,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 65.6,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 91.3,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 87.8,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 75.0,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 79.6,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 66.8,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Chema Andrés",
@@ -4354,8 +4648,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 540,
-   "score": null,
-   "validated": false,
+   "score": 30.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#639",
    "sofascore_id": null,
@@ -4491,7 +4785,49 @@
    "stats_opta_minutes": 542.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 21.2,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 8.6,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 17.7,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 29.8,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 16.2,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 49.5,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 69.2,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Yasin Ayari",
@@ -4504,8 +4840,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 807,
-   "score": null,
-   "validated": false,
+   "score": 29.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#129",
    "sofascore_id": "1036269",
@@ -4662,7 +4998,49 @@
    "stats_opta_minutes": 813.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 17.2,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 20.7,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 14.6,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 35.9,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 14.6,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 37.9,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 65.1,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Diego Gómez",
@@ -4675,8 +5053,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 952,
-   "score": null,
-   "validated": false,
+   "score": 49.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q115978703",
    "sofascore_id": "1065588",
@@ -4833,7 +5211,49 @@
    "stats_opta_minutes": 957.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 52.5,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 48.5,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 52.0,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 62.1,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 56.1,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 62.1,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 12.6,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Jack Hinshelwood",
@@ -5679,8 +6099,8 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 747,
-   "score": null,
-   "validated": false,
+   "score": 57.2,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#138",
    "sofascore_id": "1416535",
@@ -5837,7 +6257,44 @@
    "stats_opta_minutes": 754.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "goals_p90",
+     "percentile": 50.5,
+     "cohort": 21
+    },
+    {
+     "metric": "xg_p90",
+     "percentile": 24.6,
+     "cohort": 21
+    },
+    {
+     "metric": "assists_p90",
+     "percentile": 88.2,
+     "cohort": 21
+    },
+    {
+     "metric": "xa_p90",
+     "percentile": 31.6,
+     "cohort": 21
+    },
+    {
+     "metric": "shots_on_target_p90",
+     "percentile": 78.8,
+     "cohort": 21
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 69.4,
+     "cohort": 21
+    }
+   ],
+   "score_coverage": 6,
+   "score_expected": 6,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Mike Penders",
@@ -5920,8 +6377,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 653,
-   "score": null,
-   "validated": false,
+   "score": 45.6,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q123411792",
    "sofascore_id": "1403050",
@@ -6077,7 +6534,49 @@
    "stats_opta_minutes": 654.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 95.9,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 10.9,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 69.7,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 14.4,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 40.0,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 55.2,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 33.0,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Levi Lamar Samuels Colwill",
@@ -6090,8 +6589,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 836,
-   "score": null,
-   "validated": false,
+   "score": 57.5,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#149",
    "sofascore_id": "996911",
@@ -6248,7 +6747,49 @@
    "stats_opta_minutes": 837.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 27.2,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 37.7,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 47.6,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 82.5,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 68.0,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 78.5,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 61.0,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Malo Gusto",
@@ -6929,8 +7470,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 547,
-   "score": null,
-   "validated": false,
+   "score": 58.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#161",
    "sofascore_id": "1069488",
@@ -7087,7 +7628,49 @@
    "stats_opta_minutes": 551.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 9.6,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 23.2,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 58.6,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 31.8,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 96.0,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 95.5,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 93.4,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Mahdi Nicoll-Jazuli",
@@ -8103,8 +8686,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 647,
-   "score": null,
-   "validated": false,
+   "score": 34.6,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#575",
    "sofascore_id": "1986794",
@@ -8261,7 +8844,49 @@
    "stats_opta_minutes": 651.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 9.6,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 11.6,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 11.6,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 11.6,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 75.2,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 73.2,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 49.5,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Sidiki Cherif",
@@ -8614,8 +9239,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 737,
-   "score": null,
-   "validated": false,
+   "score": 68.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#203",
    "sofascore_id": "1471671",
@@ -8772,7 +9397,49 @@
    "stats_opta_minutes": 737.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 79.6,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 75.0,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 53.4,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 37.7,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 79.6,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 69.1,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 84.3,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Chadi Riad Dnanou",
@@ -8955,8 +9622,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 754,
-   "score": null,
-   "validated": false,
+   "score": 67.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q118206666",
    "sofascore_id": "1403362",
@@ -9113,7 +9780,49 @@
    "stats_opta_minutes": 756.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 99.4,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 87.8,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 94.8,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 50.5,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 55.2,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 7.4,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 76.1,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Zavier Gozo",
@@ -9466,8 +10175,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 973,
-   "score": null,
-   "validated": false,
+   "score": 39.0,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q113488911",
    "sofascore_id": "1109771",
@@ -9624,7 +10333,49 @@
    "stats_opta_minutes": 975.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 57.1,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 41.9,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 50.0,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 28.8,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 11.1,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 73.2,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 10.6,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Carlos Alcaraz Durán",
@@ -9808,8 +10559,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 949,
-   "score": null,
-   "validated": false,
+   "score": 35.8,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#244",
    "sofascore_id": "1627560",
@@ -9966,7 +10717,49 @@
    "stats_opta_minutes": 952.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 25.8,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 25.8,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 9.6,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 23.7,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 53.0,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 53.5,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 59.1,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Tyler Dibling",
@@ -10150,8 +10943,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 682,
-   "score": null,
-   "validated": false,
+   "score": 59.5,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#242",
    "sofascore_id": "1403061",
@@ -10308,7 +11101,49 @@
    "stats_opta_minutes": 684.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 65.7,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 69.2,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 88.4,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 34.8,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 40.9,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 56.1,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 61.1,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Oscar Bobb",
@@ -10321,8 +11156,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 805,
-   "score": null,
-   "validated": false,
+   "score": 64.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#264",
    "sofascore_id": "1065216",
@@ -10479,7 +11314,49 @@
    "stats_opta_minutes": 816.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 79.3,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 79.3,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 69.2,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 73.2,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 38.9,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 63.1,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 48.0,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Shea Emmanuel Charles",
@@ -10492,8 +11369,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 823,
-   "score": null,
-   "validated": false,
+   "score": 61.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#580",
    "sofascore_id": "1131449",
@@ -10650,7 +11527,49 @@
    "stats_opta_minutes": 825.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 37.9,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 19.7,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 61.1,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 55.0,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 79.3,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 87.4,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 88.4,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Kevin",
@@ -10834,8 +11753,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 875,
-   "score": null,
-   "validated": false,
+   "score": 48.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#268",
    "sofascore_id": "1546231",
@@ -10992,7 +11911,49 @@
    "stats_opta_minutes": 883.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 57.1,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 43.4,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 79.3,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 67.2,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 9.6,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 15.1,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 66.2,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Hugo Larsson",
@@ -11347,8 +12308,8 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 832,
-   "score": null,
-   "validated": false,
+   "score": 26.9,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#569",
    "sofascore_id": null,
@@ -11505,7 +12466,44 @@
    "stats_opta_minutes": 838.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "goals_p90",
+     "percentile": 8.1,
+     "cohort": 21
+    },
+    {
+     "metric": "xg_p90",
+     "percentile": 50.5,
+     "cohort": 21
+    },
+    {
+     "metric": "assists_p90",
+     "percentile": 12.8,
+     "cohort": 21
+    },
+    {
+     "metric": "xa_p90",
+     "percentile": 71.7,
+     "cohort": 21
+    },
+    {
+     "metric": "shots_on_target_p90",
+     "percentile": 3.4,
+     "cohort": 21
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 15.1,
+     "cohort": 21
+    }
+   ],
+   "score_coverage": 6,
+   "score_expected": 6,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Lucas Herrington",
@@ -11689,8 +12687,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 609,
-   "score": null,
-   "validated": false,
+   "score": 39.8,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q116053269",
    "sofascore_id": "1458073",
@@ -11847,7 +12845,49 @@
    "stats_opta_minutes": 613.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 48.2,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 21.4,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 26.0,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 49.3,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 6.2,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 36.5,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 91.3,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Brooke Norton-Cuffy",
@@ -13034,8 +14074,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 636,
-   "score": null,
-   "validated": false,
+   "score": 47.2,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#592",
    "sofascore_id": "1930811",
@@ -13188,7 +14228,49 @@
    "stats_opta_minutes": 637.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 58.7,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 45.3,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 90.1,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 7.4,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 47.0,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 77.3,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 4.5,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Julio César Enciso",
@@ -13201,8 +14283,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 915,
-   "score": null,
-   "validated": false,
+   "score": 56.8,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q85872272",
    "sofascore_id": "973556",
@@ -13359,7 +14441,49 @@
    "stats_opta_minutes": 919.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 85.9,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 61.1,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 80.8,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 40.4,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 64.1,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 24.7,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 40.9,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Abdul Fatawu",
@@ -13372,8 +14496,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 571,
-   "score": null,
-   "validated": false,
+   "score": 46.6,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#315",
    "sofascore_id": "1103589",
@@ -13514,7 +14638,49 @@
    "stats_opta_minutes": 578.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 85.9,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 69.2,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 85.4,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 4.5,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 19.7,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 55.0,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 6.6,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Emersonn",
@@ -13527,8 +14693,8 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 668,
-   "score": null,
-   "validated": false,
+   "score": 32.8,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#316",
    "sofascore_id": "1128844",
@@ -13685,7 +14851,44 @@
    "stats_opta_minutes": 677.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "goals_p90",
+     "percentile": 26.9,
+     "cohort": 21
+    },
+    {
+     "metric": "xg_p90",
+     "percentile": 36.4,
+     "cohort": 21
+    },
+    {
+     "metric": "assists_p90",
+     "percentile": 48.1,
+     "cohort": 21
+    },
+    {
+     "metric": "xa_p90",
+     "percentile": 31.6,
+     "cohort": 21
+    },
+    {
+     "metric": "shots_on_target_p90",
+     "percentile": 8.1,
+     "cohort": 21
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 45.8,
+     "cohort": 21
+    }
+   ],
+   "score_coverage": 6,
+   "score_expected": 6,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Sindre Walle Egeli",
@@ -14029,8 +15232,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 952,
-   "score": null,
-   "validated": false,
+   "score": 78.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q124283398",
    "sofascore_id": "1445625",
@@ -14186,7 +15389,49 @@
    "stats_opta_minutes": 955.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 88.9,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 91.8,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 59.2,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 76.1,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 77.3,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 73.8,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 80.8,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Milos Kerkez",
@@ -14199,8 +15444,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 912,
-   "score": null,
-   "validated": false,
+   "score": 35.0,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q110874376",
    "sofascore_id": "1097425",
@@ -14357,7 +15602,49 @@
    "stats_opta_minutes": 915.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 63.3,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 43.5,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 23.7,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 33.0,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 21.4,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 29.5,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 30.7,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Lewis Koumas",
@@ -14541,8 +15828,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 473,
-   "score": null,
-   "validated": false,
+   "score": 47.0,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#377",
    "sofascore_id": null,
@@ -14699,7 +15986,49 @@
    "stats_opta_minutes": 476.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 37.9,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 39.9,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 90.4,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 37.9,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 18.7,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 76.3,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 27.8,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Rio Ngumoha",
@@ -15049,8 +16378,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 881,
-   "score": null,
-   "validated": false,
+   "score": 65.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q94699949",
    "sofascore_id": "1019322",
@@ -15207,7 +16536,49 @@
    "stats_opta_minutes": 885.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 90.4,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 99.5,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 35.3,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 88.4,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 68.7,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 32.8,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 41.9,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Kaden Braithwaite",
@@ -15390,8 +16761,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 642,
-   "score": null,
-   "validated": false,
+   "score": 69.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q111479885",
    "sofascore_id": "1194333",
@@ -15547,7 +16918,49 @@
    "stats_opta_minutes": 643.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 93.0,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 79.6,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 88.9,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 38.9,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 70.3,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 95.9,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 19.1,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Rico Mark Lewis",
@@ -16242,8 +17655,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 582,
-   "score": null,
-   "validated": false,
+   "score": 71.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q64736321",
    "sofascore_id": "979128",
@@ -16400,7 +17813,49 @@
    "stats_opta_minutes": 585.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 96.5,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 97.5,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 93.4,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 91.4,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 22.7,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 15.1,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 83.3,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Ryan McAidoo",
@@ -17591,8 +19046,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 652,
-   "score": null,
-   "validated": false,
+   "score": 79.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#432",
    "sofascore_id": "1142175",
@@ -17749,7 +19204,49 @@
    "stats_opta_minutes": 656.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 42.9,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 38.4,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 97.5,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 89.4,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 98.5,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 89.4,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 99.5,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Q65950315",
@@ -17933,8 +19430,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 989,
-   "score": null,
-   "validated": false,
+   "score": 64.1,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q110487162",
    "sofascore_id": "1136730",
@@ -18091,7 +19588,49 @@
    "stats_opta_minutes": 988.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 74.4,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 85.4,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 99.4,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 19.6,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 62.1,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 49.9,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 58.1,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Aladji Bamba",
@@ -18274,8 +19813,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 663,
-   "score": null,
-   "validated": false,
+   "score": 47.6,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#459",
    "sofascore_id": "1400650",
@@ -18432,7 +19971,49 @@
    "stats_opta_minutes": 667.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 25.8,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 29.3,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 13.6,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 30.8,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 76.3,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 84.3,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 73.2,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Sean Steur",
@@ -19299,8 +20880,8 @@
    "position": "DEF",
    "season": "2026/27",
    "minutes": 804,
-   "score": null,
-   "validated": false,
+   "score": 41.6,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#474",
    "sofascore_id": null,
@@ -19441,7 +21022,49 @@
    "stats_opta_minutes": 805.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "tackles_p90",
+     "percentile": 45.8,
+     "cohort": 85
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 15.6,
+     "cohort": 85
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 59.2,
+     "cohort": 85
+    },
+    {
+     "metric": "aerial_duels_won_p90",
+     "percentile": 56.3,
+     "cohort": 85
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 48.2,
+     "cohort": 85
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 41.2,
+     "cohort": 85
+    },
+    {
+     "metric": "blocks_p90",
+     "percentile": 24.9,
+     "cohort": 85
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Luca Netz",
@@ -19624,8 +21247,8 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 768,
-   "score": null,
-   "validated": false,
+   "score": 45.4,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q99584177",
    "sofascore_id": "997087",
@@ -19782,7 +21405,44 @@
    "stats_opta_minutes": 770.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "goals_p90",
+     "percentile": 45.8,
+     "cohort": 21
+    },
+    {
+     "metric": "xg_p90",
+     "percentile": 24.6,
+     "cohort": 21
+    },
+    {
+     "metric": "assists_p90",
+     "percentile": 12.8,
+     "cohort": 21
+    },
+    {
+     "metric": "xa_p90",
+     "percentile": 83.5,
+     "cohort": 21
+    },
+    {
+     "metric": "shots_on_target_p90",
+     "percentile": 17.5,
+     "cohort": 21
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 88.2,
+     "cohort": 21
+    }
+   ],
+   "score_coverage": 6,
+   "score_expected": 6,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Antonín Kinský",
@@ -19795,7 +21455,7 @@
    "position": "GK",
    "season": "2026/27",
    "minutes": 990,
-   "score": null,
+   "score": 46.4,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q124647398",
@@ -19867,7 +21527,35 @@
    "stats_opta_minutes": 990.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "goals_prevented_p90": -0.1,
+   "score_status": "provisional",
+   "score_metrics": [
+    {
+     "metric": "save_pct",
+     "percentile": 64.6,
+     "cohort": 21
+    },
+    {
+     "metric": "goals_prevented_p90",
+     "percentile": 26.9,
+     "cohort": 21
+    },
+    {
+     "metric": "saves_p90",
+     "percentile": 19.9,
+     "cohort": 21
+    },
+    {
+     "metric": "goals_conceded_p90",
+     "percentile": 74.1,
+     "cohort": 21
+    }
+   ],
+   "score_coverage": 4,
+   "score_expected": 4,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Lucas Bergvall",
@@ -20051,8 +21739,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 603,
-   "score": null,
-   "validated": false,
+   "score": 71.3,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q114870703",
    "sofascore_id": "1142562",
@@ -20209,7 +21897,49 @@
    "stats_opta_minutes": 605.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 61.1,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 73.7,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 37.9,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 93.4,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 89.4,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 45.4,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 98.5,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Archie Gray",
@@ -20222,8 +21952,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 713,
-   "score": null,
-   "validated": false,
+   "score": 44.7,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q114826394",
    "sofascore_id": "1142335",
@@ -20380,7 +22110,49 @@
    "stats_opta_minutes": 716.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 9.6,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 15.6,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 27.8,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 56.1,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 36.9,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 80.3,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 86.4,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Mikey Moore",
@@ -20735,8 +22507,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 477,
-   "score": null,
-   "validated": false,
+   "score": 67.0,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q108106700",
    "sofascore_id": "1048888",
@@ -20893,7 +22665,49 @@
    "stats_opta_minutes": 482.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 42.9,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 76.3,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 95.5,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 84.3,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 63.1,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 39.4,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 67.2,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Luca Williams-Barnett",
@@ -21056,7 +22870,7 @@
    "position": "GK",
    "season": "2026/27",
    "minutes": 990,
-   "score": null,
+   "score": 24.0,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q122789696",
@@ -21128,7 +22942,35 @@
    "stats_opta_minutes": 990.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "goals_prevented_p90": -0.27,
+   "score_status": "provisional",
+   "score_metrics": [
+    {
+     "metric": "save_pct",
+     "percentile": 22.2,
+     "cohort": 21
+    },
+    {
+     "metric": "goals_prevented_p90",
+     "percentile": 8.1,
+     "cohort": 21
+    },
+    {
+     "metric": "saves_p90",
+     "percentile": 29.3,
+     "cohort": 21
+    },
+    {
+     "metric": "goals_conceded_p90",
+     "percentile": 36.4,
+     "cohort": 21
+    }
+   ],
+   "score_coverage": 4,
+   "score_expected": 4,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Dayann Méthalie",
@@ -22135,8 +23977,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 534,
-   "score": null,
-   "validated": false,
+   "score": 31.2,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#551",
    "sofascore_id": "1116571",
@@ -22293,7 +24135,49 @@
    "stats_opta_minutes": 542.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 17.2,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 17.7,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 36.9,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 24.7,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 6.6,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 82.3,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 32.8,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Chris Rigg",
@@ -22476,8 +24360,8 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 934,
-   "score": null,
-   "validated": false,
+   "score": 37.9,
+   "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#545",
    "sofascore_id": "1171539",
@@ -22634,7 +24518,49 @@
    "stats_opta_minutes": 937.0,
    "stats_source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv",
    "stats_checked": "2026-11-28",
-   "stats_season": "2026/27"
+   "stats_season": "2026/27",
+   "score_status": "complete",
+   "score_metrics": [
+    {
+     "metric": "xa_p90",
+     "percentile": 13.6,
+     "cohort": 98
+    },
+    {
+     "metric": "key_passes_p90",
+     "percentile": 30.8,
+     "cohort": 98
+    },
+    {
+     "metric": "progressive_carries_p90",
+     "percentile": 38.9,
+     "cohort": 98
+    },
+    {
+     "metric": "successful_final_third_passes_p90",
+     "percentile": 38.9,
+     "cohort": 98
+    },
+    {
+     "metric": "recoveries_p90",
+     "percentile": 29.8,
+     "cohort": 98
+    },
+    {
+     "metric": "interceptions_p90",
+     "percentile": 42.4,
+     "cohort": 98
+    },
+    {
+     "metric": "pass_accuracy",
+     "percentile": 71.2,
+     "cohort": 98
+    }
+   ],
+   "score_coverage": 7,
+   "score_expected": 7,
+   "score_reference": "Premier League 2026/27; all ages; same broad position; 450+ minutes",
+   "score_model": "CU percentile v2"
   },
   {
    "player": "Chemsdine Talbi",
