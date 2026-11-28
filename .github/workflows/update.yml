@@ -11,6 +11,7 @@ on:
       - "scripts/minutes.py"
       - "scripts/lower_leagues.py"
       - "scripts/extended_directory.py"
+      - "scripts/europe_rosters.py"
       - "data/players.csv"
       - ".github/workflows/update.yml"
 permissions:
@@ -43,11 +44,17 @@ jobs:
       - name: Refresh Nordic and lower-division candidate directory
         run: python scripts/extended_directory.py
         continue-on-error: true
+      - name: Refresh additional European rosters
+        run: |
+          python -m pip install --quiet duckdb==1.4.4
+          python scripts/europe_rosters.py
+        continue-on-error: true
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/players.json data/fixtures.json data/verified_minutes.json data/premier_players.json
+          if [ -f data/europe_rosters.json ]; then git add data/europe_rosters.json; fi
           if [ -f data/extended_directory.json ]; then git add data/extended_directory.json; fi
           if [ -f data/lower_leagues.json ]; then git add data/lower_leagues.json; fi
           if [ -f data/directory.json ]; then git add data/directory.json; fi
