@@ -1,9 +1,43 @@
-"""Refresh informational Premier League minutes from pl-catalogue; no Sofascore scraping."""
-import csv, datetime, io, json, pathlib, urllib.request, re
+"""Refresh informational Premier League minutes and available performance statistics from pl-catalogue; no Sofascore scraping."""
+import csv, datetime, io, json, pathlib, urllib.request, re, math
 DATA=pathlib.Path(__file__).resolve().parents[1]/"data"
 URL="https://raw.githubusercontent.com/oladeeayo/pl-catalogue/main/data/2026-27/players.csv"
 SOURCE="https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv"
 POSITION={"GKP":"GK","DEF":"DEF","MID":"MID","FWD":"FWD"}
+FPL={"goals":"season_goals","assists":"season_assists","xg":"season_xg","xa":"season_xa","starts":"season_starts","clean_sheets":"season_clean_sheets","saves":"season_saves"}
+OPTA={"shots":"opta_shots","shots_on_target":"opta_shots_on_target","passes":"opta_passes","successful_passes":"opta_successful_passes","key_passes":"opta_chances_created","progressive_carries":"opta_progressive_carries","tackles":"opta_tackles","interceptions":"opta_interceptions","recoveries":"opta_recoveries","aerial_duels_won":"opta_aerial_duels_won","ground_duels_won":"opta_ground_duels_won","blocks":"opta_blocks","clearances":"opta_clearances","yellow_cards":"opta_yellows","red_cards":"opta_reds","successful_through_balls":"opta_successful_through_balls","successful_final_third_passes":"opta_successful_final_third_passes","goals_conceded":"opta_goals_conceded"}
+RATES={"pass_accuracy":"opta_pass_perc","aerial_duel_win_pct":"opta_aerial_duel_perc","ground_duel_win_pct":"opta_ground_duel_perc","save_pct":"opta_save_perc"}
+def numeric(v):
+    try:
+        if v is None or not str(v).strip(): return None
+        n=float(v)
+        return n if math.isfinite(n) else None
+    except (TypeError, ValueError):
+        return None
+def enrich(row, minutes):
+    raw={}
+    for k,v in row.items():
+        if not k.startswith(("season_","opta_","fbref_","understat_")) or k=="opta_code": continue
+        n=numeric(v)
+        if n is not None: raw[k]=n
+    result={}
+    for k,c in FPL.items():
+        n=numeric(row.get(c))
+        if n is not None:
+            result[k]=n
+            if minutes>0 and k in ("goals","assists","xg","xa","saves"): result[k+"_p90"]=round(n*90/minutes,2)
+    om=numeric(row.get("opta_mins_played"))
+    if om is not None and om>0:
+        for k,c in OPTA.items():
+            n=numeric(row.get(c))
+            if n is not None:
+                result[k]=n
+                result[k+"_p90"]=round(n*90/om,2)
+        for k,c in RATES.items():
+            n=numeric(row.get(c))
+            if n is not None: result[k]=n
+    result.update(stats_raw=raw,stats_opta_minutes=om,stats_source_url=SOURCE,stats_checked=datetime.date.today().isoformat(),stats_season="2026/27")
+    return result
 def run():
     directory=json.loads((DATA/"directory.json").read_text(encoding="utf-8"))
     path=DATA/"verified_minutes.json"
@@ -22,10 +56,11 @@ def run():
         if not 0<=minutes<=3420: continue
         key=p["source_url"].rsplit("/",1)[-1]
         data["players"][key]={"minutes":minutes,"league":"Premier League","country":"Inglaterra","division":1,"club":p["club"],"position":POSITION.get(row["position"]),"minutes_source_url":SOURCE,"minutes_checked":datetime.date.today().isoformat(),"minutes_season":"2026/27","minutes_scope":"Minutos de liga publicados por pl-catalogue (FPL); actualización semanal, uso informativo no comercial","minutes_provider":"pl-catalogue"}
+        data["players"][key].update(enrich(row,minutes))
         count+=1
     if count<10: raise ValueError("Too few matches; preserving previous snapshot")
     tmp=path.with_suffix(".tmp")
     tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(path)
-    print(f"Updated {count} identity-matched Premier League minute records")
+    print(f"Updated {count} identity-matched Premier League player statistics records")
 if __name__=="__main__": run()
