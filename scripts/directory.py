@@ -1,6 +1,6 @@
 import json, urllib.request, urllib.parse, datetime, pathlib
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-query="""SELECT DISTINCT ?player ?playerLabel ?birth ?club ?clubLabel ?leagueLabel WHERE {
+query="""SELECT DISTINCT ?player ?playerLabel ?birth ?club ?clubLabel ?leagueLabel ?start WHERE {
  VALUES ?league { wd:Q9448 wd:Q15804 wd:Q324867 wd:Q13394 wd:Q82595 wd:Q1543 wd:Q152700 wd:Q147718 wd:Q186120 }
  ?club wdt:P118 ?league .
  ?player wdt:P106 wd:Q937857; wdt:P569 ?birth; p:P54 ?membership.
@@ -16,10 +16,14 @@ def refresh():
  with urllib.request.urlopen(req,timeout=90) as response: rows=json.load(response)["results"]["bindings"]
  today=datetime.date.today()
  out=[]
- for r in rows:
+ seen=set()
+ for r in sorted(rows,key=lambda r:r["start"]["value"],reverse=True):
   b=datetime.date.fromisoformat(r["birth"]["value"][:10])
   age=today.year-b.year-((today.month,today.day)<(b.month,b.day))
   if not 15<=age<=23: continue
+  key=r["player"]["value"]
+  if key in seen: continue
+  seen.add(key)
   out.append({"player":r["playerLabel"]["value"],"age":age,"club":r["clubLabel"]["value"],"league":r["leagueLabel"]["value"],"source_url":r["player"]["value"],"minutes":None,"score":None})
  if not out: raise RuntimeError("No Wikidata candidates; preserve previous snapshot")
  path=ROOT/"data"/"directory.json"
