@@ -23,22 +23,23 @@ def role(p):
     s=(p or "").strip().upper()
     return {"G":"GK","GK":"GK","GOALKEEPER":"GK","D":"DEF","DEF":"DEF","DEFENDER":"DEF","DEFENCE":"DEF","M":"MID","MID":"MID","MIDFIELDER":"MID","F":"FWD","FW":"FWD","FWD":"FWD","FORWARD":"FWD","ATTACKER":"FWD","ATTACK":"FWD"}.get(s)
 def score(rows):
-    models={"FWD":[("goals_p90",1),("assists_p90",1),("shots_p90",1),("key_passes_p90",1),("shots_on_target_p90",1)],"MID":[("assists_p90",1),("key_passes_p90",1),("goals_p90",1),("shots_p90",1)],"GK":[("save_pct",1),("saves_p90",1),("goals_conceded_p90",-1)],"DEF":[]}
+    models={"FWD":[("goals_p90",1),("assists_p90",1),("shots_p90",1),("key_passes_p90",1),("shots_on_target_p90",1)],"MID":[("assists_p90",1),("key_passes_p90",1),("goals_p90",1),("shots_p90",1)],"GK":[("save_pct",1),("saves_p90",1),("goals_conceded_p90",-1)],"DEF":[("tackles_p90",1),("interceptions_p90",1),("recoveries_p90",1),("aerial_duels_won_p90",1),("blocks_p90",1),("clearances_p90",1),("pass_accuracy",1)]}
     for p in rows:
-        if p["minutes"]<450: continue
         metrics=models.get(p["position"],[])
         values=[]
         for k,d in metrics:
             v=p.get(k)
             ref=[q[k]*d for q in rows if q["position"]==p["position"] and q["minutes"]>=450 and q.get(k) is not None]
-            if v is None or len(ref)<20: continue
-            # constant distributions offer no discriminatory information
-            if min(ref)==max(ref): continue
-            a=v*d
-            pct=1+99*(sum(x<a for x in ref)+0.5*sum(x==a for x in ref))/len(ref)
+            if v is None or len(ref)<5 or min(ref)==max(ref):continue
+            x=v*d
+            pct=1+99*(sum(y<x for y in ref)+0.5*sum(y==x for y in ref))/len(ref)
             values.append({"metric":k,"percentile":round(pct,1),"cohort":len(ref)})
-        if len(values)<3: continue
-        p.update(score=round(sum(x["percentile"] for x in values)/len(values),1),score_status="provisional",validated=False,score_metrics=values,score_coverage=len(values),score_expected=len(metrics),score_reference=p["league"]+" 2026/27; all ages; same position; 450+ minutes; limited available performance metrics",score_model="CU 11footy partial v1")
+        if not values:continue
+        # Shrink sparse/small-minute samples toward a neutral 50.
+        reliability=min(1,p["minutes"]/450)*min(1,len(values)/3)*min(1,min(x["cohort"] for x in values)/20)
+        raw=sum(x["percentile"] for x in values)/len(values)
+        confidence="low" if reliability<0.8 else "medium"
+        p.update(score=round(50+(raw-50)*reliability,1),score_status="provisional",validated=False,score_confidence=confidence,score_metrics=values,score_coverage=len(values),score_expected=len(metrics),score_reference=p["league"]+" 2026/27; same position; reference 450+ minutes; small samples shrunk toward 50",score_model="CU 11footy partial v2")
 def add_match_metrics(p, appearances, match_stats, events, shots_by_player, tracked_matches):
     # Use complete match-level coverage only; do not turn missing events into zero.
     keys=[(r["match_id"],r["team_id"],r["player_id"]) for r in appearances]
