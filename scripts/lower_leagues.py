@@ -64,6 +64,92 @@ def add_match_metrics(p, appearances, match_stats, events, shots_by_player, trac
             p["xg_model"]="11footy; all appearances tracked and shot count reconciled"
             if shots:p["xg_per_shot"]=round(sum(vals)/len(shots),3)
             if p.get("goals") is not None:p["goals_minus_xg"]=round(p["goals"]-p["xg"],3)
+def add_form_metrics(p, appearances, match_stats, matches, teams):
+    keys=[(r["match_id"],r["team_id"],r["player_id"]) for r in appearances]
+    if not keys or len(keys)!=len(set(keys)) or len(keys)!=p.get("appearances") or sum(num(r.get("minutes_played")) or 0 for r in appearances)!=p["minutes"]:return
+    if not all(matches.get(k[0],{}).get("local_date") for k in keys):return
+    history=[]
+    for r,k in zip(appearances,keys):
+        match=matches[k[0]]; st=match_stats.get(k,{})
+        home=match.get("home_team_id")==k[1]
+        opp=match.get("away_team_id") if home else match.get("home_team_id")
+        h={"date":match["local_date"],"opponent":teams.get(opp,""),"venue":"home" if home else "away","minutes":int(num(r["minutes_played"]))}
+        for f in ["goals","assists","shots","shots_on_target","key_passes","saves","goals_conceded","fouls_committed","fouls_suffered","yellow_cards","red_cards"]:
+            v=num(st.get(f))
+            if v is not None and v>=0:h[f]=v
+        started=num(r.get("started"))
+        if started in (0,1):h["started"]=int(started)
+        history.append(h)
+    history.sort(key=lambda h:h["date"])
+    p["match_history"]=history
+    p["recent_matches"]=min(5,len(history))
+    last=history[-5:]
+    p["recent_minutes"]=sum(h["minutes"] for h in last)
+    p["recent_minutes_per_match"]=round(p["recent_minutes"]/len(last),2)
+    p["full_matches"]=sum(h["minutes"]>=90 for h in history)
+    p["matches_60plus"]=sum(h["minutes"]>=60 for h in history)
+    p["home_appearances"]=sum(h["venue"]=="home" for h in history)
+    p["away_appearances"]=len(history)-p["home_appearances"]
+    p["home_minutes"]=sum(h["minutes"] for h in history if h["venue"]=="home")
+    p["away_minutes"]=p["minutes"]-p["home_minutes"]
+    if all("started" in h for h in history):
+        p["sub_appearances"]=sum(h["started"]==0 for h in history)
+        p["recent_starts"]=sum(h["started"] for h in last)
+        p["starter_minutes"]=sum(h["minutes"] for h in history if h["started"])
+        p["sub_minutes"]=p["minutes"]-p["starter_minutes"]
+    for f in ["goals","assists","shots","shots_on_target","key_passes","fouls_committed","fouls_suffered"]:
+        if all(f in h for h in last):
+            p["recent_"+f]=sum(h[f] for h in last)
+            p["recent_"+f+"_p90"]=round(90*p["recent_"+f]/p["recent_minutes"],2)
+        # Match-level conventions can differ from season totals; require reconciliation.
+        if all(f in h for h in history) and p.get(f)==sum(h[f] for h in history):
+            p["matches_with_"+f]=sum(h[f]>0 for h in history)
+            for side in ("home","away"):
+                subset=[h for h in history if h["venue"]==side]
+                if subset:
+                    p[side+"_"+f]=sum(h[f] for h in subset)
+                    p[side+"_"+f+"_p90"]=round(90*p[side+"_"+f]/sum(h["minutes"] for h in subset),2)
+    if all("goals" in h and "assists" in h for h in history):
+        p["matches_with_contribution"]=sum(h["goals"]+h["assists"]>0 for h in history)
+        p["contribution_match_pct"]=round(100*p["matches_with_contribution"]/len(history),2)
+        p["recent_contributions"]=sum(h["goals"]+h["assists"] for h in last)
+        p["recent_contributions_p90"]=round(90*p["recent_contributions"]/p["recent_minutes"],2)
+    if p["position"]=="GK" and all("goals_conceded" in h for h in history):
+        p["clean_sheets_90"]=sum(h["minutes"]>=90 and h["goals_conceded"]==0 for h in history)
+        if all("saves" in h for h in last):
+            p["recent_saves"]=sum(h["saves"] for h in last)
+            p["recent_saves_p90"]=round(90*p["recent_saves"]/p["recent_minutes"],2)
+def add_shot_profile(p, appearances, shots_by_player, tracked_matches, assisted_shots):
+    keys=[(r["match_id"],r["team_id"],r["player_id"]) for r in appearances]
+    if not keys or len(keys)!=len(set(keys)) or len(keys)!=p.get("appearances") or sum(num(r.get("minutes_played")) or 0 for r in appearances)!=p["minutes"] or not all(k[0] in tracked_matches for k in keys):return
+    shots=[r for k in keys for r in shots_by_player.get(k,[])]
+    if p.get("shots")!=len(shots) or not all(r.get("layer")=="tracked" for r in shots):return
+    if shots:
+        dist=[num(r.get("distance_m")) for r in shots]
+        if all(v is not None and v>=0 for v in dist):p["avg_shot_distance"]=round(sum(dist)/len(dist),2)
+        if all(r.get("is_penalty") in ("0","1") for r in shots):
+            nonpen=[r for r in shots if r["is_penalty"]=="0"]
+            p["non_penalty_shots"]=len(nonpen)
+            p["non_penalty_shots_p90"]=round(90*len(nonpen)/p["minutes"],2)
+            vals=[num(r.get("xg")) for r in nonpen]
+            if all(v is not None and 0<=v<=1 for v in vals):
+                p["non_penalty_xg"]=round(sum(vals),3);p["non_penalty_xg_p90"]=round(90*sum(vals)/p["minutes"],3)
+        if all(r.get("body_part") for r in shots):
+            body=defaultdict(int)
+            for r in shots:body[r["body_part"].lower().strip()]+=1
+            p["shot_body_parts"]=dict(body)
+        if all(r.get("situation") for r in shots):
+            situation=defaultdict(int)
+            for r in shots:situation[r["situation"]]+=1
+            p["shot_situations"]=dict(situation)
+    created=[r for k in keys for r in assisted_shots.get(k,[])]
+    # Only explicitly credited assisted shots; not a complete xA model.
+    if created:
+        p["tracked_assisted_shots"]=len(created)
+        p["tracked_assisted_shots_p90"]=round(90*len(created)/p["minutes"],2)
+        vals=[num(r.get("xg")) for r in created]
+        if all(v is not None and 0<=v<=1 for v in vals):
+            p["tracked_assisted_xg"]=round(sum(vals),3);p["tracked_assisted_xg_p90"]=round(90*sum(vals)/p["minutes"],3)
 def derived(p):
     def ratio(key,a,b,factor=100):
         if p.get(a) is not None and p.get(b) is not None and p[b]>0:p[key]=round(factor*p[a]/p[b],2)
@@ -94,7 +180,8 @@ def main():
             groups=defaultdict(list)
             for x in read("player_season_totals"):
                 if x["season_id"] in active: groups[x["player_id"]].append(x)
-            match_ids={x["match_id"] for x in read("matches") if x["season_id"] in active}
+            matches={x["match_id"]:x for x in read("matches") if x["season_id"] in active}
+            match_ids=set(matches)
             apps_by_player=defaultdict(list)
             for x in read("match_players"):
                 if x["match_id"] in match_ids and (num(x.get("minutes_played")) or 0)>0: apps_by_player[x["player_id"]].append(x)
@@ -102,10 +189,12 @@ def main():
                 return {(x["match_id"],x["team_id"],x["player_id"]):x for x in read(table) if x["match_id"] in match_ids}
             match_stats=keyed("player_match_statistics")
             events=keyed("player_match_event_counts")
-            shots_by_player=defaultdict(list);tracked_matches=set()
+            shots_by_player=defaultdict(list);assisted_shots=defaultdict(list);tracked_matches=set()
             for x in read("shots"):
                 if x["match_id"] not in match_ids:continue
-                if x.get("layer")=="tracked":tracked_matches.add(x["match_id"])
+                if x.get("layer")=="tracked":
+                    tracked_matches.add(x["match_id"])
+                    if x.get("assist_player_id"):assisted_shots[(x["match_id"],x["team_id"],x["assist_player_id"])].append(x)
                 shots_by_player[(x["match_id"],x["team_id"],x["player_id"])].append(x)
             rows=[]
             for pid,parts in groups.items():
@@ -134,6 +223,8 @@ def main():
                         p[field]=sum(vals)
                         if field not in ("appearances","starts"): p[field+"_p90"]=round(sum(vals)*90/minutes,2)
                 add_match_metrics(p,apps_by_player[pid],match_stats,events,shots_by_player,tracked_matches)
+                add_form_metrics(p,apps_by_player[pid],match_stats,matches,teams)
+                add_shot_profile(p,apps_by_player[pid],shots_by_player,tracked_matches,assisted_shots)
                 derived(p)
                 rows.append(p)
             score(rows)
