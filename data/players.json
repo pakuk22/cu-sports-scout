@@ -1,9 +1,44 @@
 {
   "meta": {
-    "updated_at": null,
+    "updated_at": "2026-11-28T15:30:46.312569+00:00",
     "players_imported": 0,
     "scores_computed": 0,
-    "note": "No player data imported. Verified source CSV required; no fabricated scores."
+    "rows_rejected": [],
+    "min_cohort": 20,
+    "min_minutes": 450,
+    "metric_sets": {
+      "GK": [
+        "saves_p90",
+        "claims_p90",
+        "passes_p90",
+        "long_passes_completed_p90",
+        "recoveries_p90"
+      ],
+      "DEF": [
+        "tackles_p90",
+        "interceptions_p90",
+        "recoveries_p90",
+        "progressive_passes_p90",
+        "aerials_won_p90"
+      ],
+      "MID": [
+        "progressive_passes_p90",
+        "progressive_carries_p90",
+        "passes_p90",
+        "recoveries_p90",
+        "key_passes_p90"
+      ],
+      "FWD": [
+        "goals_p90",
+        "assists_p90",
+        "shots_p90",
+        "key_passes_p90",
+        "progressive_carries_p90"
+      ]
+    },
+    "scoring": "equal-weight empirical midrank percentiles of 5+ complete position-specific per-90 metrics",
+    "scope": "same country, league, season, and position; no cross-league adjustment",
+    "note": "No invented data. Absence of a score means insufficient verified comparable statistics."
   },
   "players": []
 }
