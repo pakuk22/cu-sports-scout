@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "updated_at": null,
+    "players_imported": 0,
+    "scores_computed": 0,
+    "note": "No player data imported. Verified source CSV required; no fabricated scores."
+  },
+  "players": []
+}
