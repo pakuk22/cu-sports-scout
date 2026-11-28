@@ -27,11 +27,15 @@ jobs:
           python-version: "3.12"
       - name: Validate inputs and update public-domain match data
         run: python scripts/update.py
+      - name: Refresh Wikidata candidate directory
+        run: python scripts/directory.py
+        continue-on-error: true
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/players.json data/fixtures.json
+          if [ -f data/directory.json ]; then git add data/directory.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "data: daily verified scouting update"
             git pull --rebase origin main
