@@ -2,6 +2,7 @@ name: Update CU Sports Scout data
 on:
   schedule:
     - cron: "17 5 * * *"
+    - cron: "37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -33,6 +34,7 @@ jobs:
       - name: Validate inputs and update public-domain match data
         run: python scripts/update.py
       - name: Refresh Wikidata candidate directory
+        if: github.event_name != 'schedule' || github.event.schedule == '17 5 * * *'
         run: python scripts/directory.py
         continue-on-error: true
       - name: Refresh Premier League minutes
@@ -42,9 +44,11 @@ jobs:
         run: python scripts/lower_leagues.py
         continue-on-error: true
       - name: Refresh Nordic and lower-division candidate directory
+        if: github.event_name != 'schedule' || github.event.schedule == '17 5 * * *'
         run: python scripts/extended_directory.py
         continue-on-error: true
       - name: Refresh additional European rosters
+        if: github.event_name != 'schedule' || github.event.schedule == '17 5 * * *'
         run: |
           python -m pip install --quiet duckdb==1.4.4
           python scripts/europe_rosters.py
