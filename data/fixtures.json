@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:37:54.624219+00:00",
+  "updated_at": "2026-12-02T00:13:21.356974+00:00",
   "source": "OpenFootball football.json (CC0 1.0)",
   "league_status": [
     {
@@ -10,7 +10,7 @@
     {
       "feed": "2026-27/en.1.json",
       "status": "ok",
-      "matches": 120
+      "matches": 130
     },
     {
       "feed": "2026-27/en.2.json",
@@ -11560,6 +11560,116 @@
       "score": null,
       "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/pt.1.json",
       "feed_path": "2026-27/pt.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Aston Villa FC",
+      "away": "Everton FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Brentford FC",
+      "away": "Arsenal FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Chelsea FC",
+      "away": "Crystal Palace FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Coventry City FC",
+      "away": "Ipswich Town FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Hull City AFC",
+      "away": "Nottingham Forest FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Liverpool FC",
+      "away": "Sunderland AFC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Manchester City FC",
+      "away": "Leeds United FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Newcastle United FC",
+      "away": "Manchester United FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-02",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Tottenham Hotspur FC",
+      "away": "Fulham FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
     }
   ]
 }
