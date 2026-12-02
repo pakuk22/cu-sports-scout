@@ -813,7 +813,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 4.7,
+     "percentile": 4.2,
      "cohort": 108
     },
     {
@@ -1289,7 +1289,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 316,
-   "score": 26.0,
+   "score": 25.9,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#51",
@@ -1453,7 +1453,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 18.0,
+     "percentile": 17.0,
      "cohort": 108
     },
     {
@@ -1503,7 +1503,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 610,
-   "score": 52.9,
+   "score": 53.0,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q125376751",
@@ -1667,7 +1667,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 76.6,
+     "percentile": 77.1,
      "cohort": 108
     },
     {
@@ -2079,7 +2079,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
@@ -3951,12 +3951,12 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
      "metric": "xg_p90",
-     "percentile": 16.8,
+     "percentile": 12.2,
      "cohort": 22
     },
     {
@@ -3996,7 +3996,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 63,
-   "score": 51.4,
+   "score": 51.3,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q114901851",
@@ -4159,7 +4159,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
@@ -5467,7 +5467,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 630,
-   "score": 27.8,
+   "score": 27.6,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#639",
@@ -5610,7 +5610,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 18.0,
+     "percentile": 17.0,
      "cohort": 108
     },
     {
@@ -6252,7 +6252,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 12.5,
+     "percentile": 11.1,
      "cohort": 108
     },
     {
@@ -6445,7 +6445,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 18.0,
+     "percentile": 17.0,
      "cohort": 108
     },
     {
@@ -6659,7 +6659,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 79.8,
+     "percentile": 80.8,
      "cohort": 108
     },
     {
@@ -7086,7 +7086,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 84.4,
+     "percentile": 84.0,
      "cohort": 108
     },
     {
@@ -7136,7 +7136,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 770,
-   "score": 56.5,
+   "score": 56.9,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#138",
@@ -7300,22 +7300,22 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 39.2,
+     "percentile": 43.8,
      "cohort": 22
     },
     {
      "metric": "xg_p90",
-     "percentile": 32.5,
+     "percentile": 28.0,
      "cohort": 22
     },
     {
      "metric": "assists_p90",
-     "percentile": 88.8,
+     "percentile": 93.2,
      "cohort": 22
     },
     {
      "metric": "xa_p90",
-     "percentile": 32.5,
+     "percentile": 30.2,
      "cohort": 22
     },
     {
@@ -8711,7 +8711,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 637,
-   "score": 58.5,
+   "score": 58.4,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#161",
@@ -8875,7 +8875,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 8.3,
+     "percentile": 7.4,
      "cohort": 108
     },
     {
@@ -9302,7 +9302,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 4.7,
+     "percentile": 4.2,
      "cohort": 108
     },
     {
@@ -9753,7 +9753,7 @@
    "league": "Premier League",
    "position": "DEF",
    "season": "2026/27",
-   "minutes": 487,
+   "minutes": 577,
    "score": 60.1,
    "validated": true,
    "agent_status": "unknown",
@@ -9765,15 +9765,15 @@
    "minutes_season": "2026/27",
    "minutes_scope": "Datos de liga de pl-catalogue; actualización semanal, uso informativo no comercial",
    "goals": 1.0,
-   "goals_p90": 0.18,
+   "goals_p90": 0.16,
    "assists": 0.0,
    "assists_p90": 0.0,
-   "xg": 0.56,
+   "xg": 0.61,
    "xg_p90": 0.1,
-   "xa": 0.07,
-   "xa_p90": 0.01,
-   "starts": 5.0,
-   "clean_sheets": 1.0,
+   "xa": 0.41,
+   "xa_p90": 0.06,
+   "starts": 6.0,
+   "clean_sheets": 2.0,
    "saves": 0.0,
    "saves_p90": 0.0,
    "shots": 7.0,
@@ -9814,17 +9814,17 @@
    "aerial_duel_win_pct": 43.478,
    "ground_duel_win_pct": 51.351,
    "stats_raw": {
-    "season_minutes": 487.0,
-    "season_starts": 5.0,
+    "season_minutes": 577.0,
+    "season_starts": 6.0,
     "season_goals": 1.0,
     "season_assists": 0.0,
-    "season_clean_sheets": 1.0,
+    "season_clean_sheets": 2.0,
     "season_saves": 0.0,
-    "season_bonus": 0.0,
-    "season_bps": 82.0,
-    "season_points": 25.0,
-    "season_xg": 0.56,
-    "season_xa": 0.07,
+    "season_bonus": 1.0,
+    "season_bps": 120.0,
+    "season_points": 34.0,
+    "season_xg": 0.61,
+    "season_xa": 0.41,
     "fbref_assists": 0.0,
     "fbref_crosses": 0.0,
     "fbref_fouled": 0.0,
@@ -10181,7 +10181,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 647,
-   "score": 35.8,
+   "score": 35.6,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#575",
@@ -10345,7 +10345,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 8.3,
+     "percentile": 7.4,
      "cohort": 108
     },
     {
@@ -10394,8 +10394,8 @@
    "league": "Premier League",
    "position": "FWD",
    "season": "2026/27",
-   "minutes": 360,
-   "score": 32.1,
+   "minutes": 361,
+   "score": 30.9,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q124219755",
@@ -10412,7 +10412,7 @@
    "xg": 0.57,
    "xg_p90": 0.14,
    "xa": 0.02,
-   "xa_p90": 0.01,
+   "xa_p90": 0.0,
    "starts": 4.0,
    "clean_sheets": 1.0,
    "saves": 0.0,
@@ -10455,15 +10455,15 @@
    "aerial_duel_win_pct": 15.152,
    "ground_duel_win_pct": 40.909,
    "stats_raw": {
-    "season_minutes": 360.0,
+    "season_minutes": 361.0,
     "season_starts": 4.0,
     "season_goals": 1.0,
     "season_assists": 1.0,
     "season_clean_sheets": 1.0,
     "season_saves": 0.0,
     "season_bonus": 3.0,
-    "season_bps": 75.0,
-    "season_points": 21.0,
+    "season_bps": 78.0,
+    "season_points": 22.0,
     "season_xg": 0.57,
     "season_xa": 0.02,
     "fbref_assists": 0.0,
@@ -10558,7 +10558,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 28.0,
+     "percentile": 23.5,
      "cohort": 22
     },
     {
@@ -10573,7 +10573,7 @@
     },
     {
      "metric": "xa_p90",
-     "percentile": 5.5,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
@@ -12739,7 +12739,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 805,
-   "score": 64.8,
+   "score": 65.0,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#264",
@@ -12903,7 +12903,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 79.8,
+     "percentile": 80.8,
      "cohort": 108
     },
     {
@@ -13973,7 +13973,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 4.7,
+     "percentile": 4.2,
      "cohort": 108
     },
     {
@@ -14023,7 +14023,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 891,
-   "score": 27.6,
+   "score": 26.9,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#569",
@@ -14187,7 +14187,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 7.8,
+     "percentile": 3.2,
      "cohort": 22
     },
     {
@@ -15302,7 +15302,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 30,
-   "score": 48.8,
+   "score": 48.7,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#574",
@@ -15465,7 +15465,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 8.3,
+     "percentile": 7.4,
      "cohort": 108
     },
     {
@@ -15515,7 +15515,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 405,
-   "score": 37.0,
+   "score": 36.8,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q111027477",
@@ -15679,7 +15679,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 12.5,
+     "percentile": 11.1,
      "cohort": 108
     },
     {
@@ -15872,7 +15872,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 18.0,
+     "percentile": 17.0,
      "cohort": 108
     },
     {
@@ -16065,7 +16065,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
@@ -16110,7 +16110,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 50,
-   "score": 46.8,
+   "score": 46.7,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#637",
@@ -16273,7 +16273,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
@@ -16288,7 +16288,7 @@
     },
     {
      "metric": "xa_p90",
-     "percentile": 19.0,
+     "percentile": 16.8,
      "cohort": 22
     },
     {
@@ -16317,7 +16317,7 @@
    "league": "Premier League",
    "position": "DEF",
    "season": "2026/27",
-   "minutes": 726,
+   "minutes": 810,
    "score": 44.4,
    "validated": true,
    "agent_status": "unknown",
@@ -16329,14 +16329,14 @@
    "minutes_season": "2026/27",
    "minutes_scope": "Datos de liga de pl-catalogue; actualización semanal, uso informativo no comercial",
    "goals": 1.0,
-   "goals_p90": 0.12,
+   "goals_p90": 0.11,
    "assists": 3.0,
-   "assists_p90": 0.37,
+   "assists_p90": 0.33,
    "xg": 0.29,
-   "xg_p90": 0.04,
-   "xa": 0.51,
+   "xg_p90": 0.03,
+   "xa": 0.52,
    "xa_p90": 0.06,
-   "starts": 8.0,
+   "starts": 9.0,
    "clean_sheets": 0.0,
    "saves": 0.0,
    "saves_p90": 0.0,
@@ -16378,17 +16378,17 @@
    "aerial_duel_win_pct": 42.857,
    "ground_duel_win_pct": 60.606,
    "stats_raw": {
-    "season_minutes": 726.0,
-    "season_starts": 8.0,
+    "season_minutes": 810.0,
+    "season_starts": 9.0,
     "season_goals": 1.0,
     "season_assists": 3.0,
     "season_clean_sheets": 0.0,
     "season_saves": 0.0,
     "season_bonus": 2.0,
-    "season_bps": 115.0,
-    "season_points": 30.0,
+    "season_bps": 129.0,
+    "season_points": 34.0,
     "season_xg": 0.29,
-    "season_xa": 0.51,
+    "season_xa": 0.52,
     "fbref_assists": 0.0,
     "fbref_crosses": 0.0,
     "fbref_fouled": 0.0,
@@ -16527,7 +16527,7 @@
    "league": "Premier League",
    "position": "MID",
    "season": "2026/27",
-   "minutes": 1005,
+   "minutes": 1095,
    "score": 55.0,
    "validated": true,
    "agent_status": "unknown",
@@ -16539,14 +16539,14 @@
    "minutes_season": "2026/27",
    "minutes_scope": "Datos de liga de pl-catalogue; actualización semanal, uso informativo no comercial",
    "goals": 2.0,
-   "goals_p90": 0.18,
+   "goals_p90": 0.16,
    "assists": 3.0,
-   "assists_p90": 0.27,
-   "xg": 2.41,
+   "assists_p90": 0.25,
+   "xg": 2.68,
    "xg_p90": 0.22,
-   "xa": 2.39,
-   "xa_p90": 0.21,
-   "starts": 12.0,
+   "xa": 2.66,
+   "xa_p90": 0.22,
+   "starts": 13.0,
    "clean_sheets": 0.0,
    "saves": 0.0,
    "saves_p90": 0.0,
@@ -16588,17 +16588,17 @@
    "aerial_duel_win_pct": 27.273,
    "ground_duel_win_pct": 43.796,
    "stats_raw": {
-    "season_minutes": 1005.0,
-    "season_starts": 12.0,
+    "season_minutes": 1095.0,
+    "season_starts": 13.0,
     "season_goals": 2.0,
     "season_assists": 3.0,
     "season_clean_sheets": 0.0,
     "season_saves": 0.0,
     "season_bonus": 6.0,
-    "season_bps": 240.0,
-    "season_points": 46.0,
-    "season_xg": 2.41,
-    "season_xa": 2.39,
+    "season_bps": 253.0,
+    "season_points": 48.0,
+    "season_xg": 2.68,
+    "season_xa": 2.66,
     "fbref_assists": 2.0,
     "fbref_crosses": 1.0,
     "fbref_fouled": 9.0,
@@ -16692,7 +16692,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 83.5,
+     "percentile": 84.0,
      "cohort": 108
     },
     {
@@ -16741,8 +16741,8 @@
    "league": "Premier League",
    "position": "MID",
    "season": "2026/27",
-   "minutes": 661,
-   "score": 47.5,
+   "minutes": 751,
+   "score": 47.1,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#315",
@@ -16755,12 +16755,12 @@
    "goals": 0.0,
    "goals_p90": 0.0,
    "assists": 2.0,
-   "assists_p90": 0.27,
-   "xg": 0.47,
-   "xg_p90": 0.06,
-   "xa": 1.49,
-   "xa_p90": 0.2,
-   "starts": 8.0,
+   "assists_p90": 0.24,
+   "xg": 0.69,
+   "xg_p90": 0.08,
+   "xa": 1.62,
+   "xa_p90": 0.19,
+   "starts": 9.0,
    "clean_sheets": 0.0,
    "saves": 0.0,
    "saves_p90": 0.0,
@@ -16802,17 +16802,17 @@
    "aerial_duel_win_pct": 30.769,
    "ground_duel_win_pct": 44.444,
    "stats_raw": {
-    "season_minutes": 661.0,
-    "season_starts": 8.0,
+    "season_minutes": 751.0,
+    "season_starts": 9.0,
     "season_goals": 0.0,
     "season_assists": 2.0,
     "season_clean_sheets": 0.0,
     "season_saves": 0.0,
     "season_bonus": 0.0,
-    "season_bps": 135.0,
-    "season_points": 20.0,
-    "season_xg": 0.47,
-    "season_xa": 1.49,
+    "season_bps": 146.0,
+    "season_points": 21.0,
+    "season_xg": 0.69,
+    "season_xa": 1.62,
     "opta_aerial_duel_perc": 30.769,
     "opta_aerial_duels": 13.0,
     "opta_aerial_duels_won": 4.0,
@@ -16890,7 +16890,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 79.8,
+     "percentile": 77.1,
      "cohort": 108
     },
     {
@@ -16939,8 +16939,8 @@
    "league": "Premier League",
    "position": "FWD",
    "season": "2026/27",
-   "minutes": 741,
-   "score": 33.3,
+   "minutes": 811,
+   "score": 32.9,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#316",
@@ -16951,14 +16951,14 @@
    "minutes_season": "2026/27",
    "minutes_scope": "Datos de liga de pl-catalogue; actualización semanal, uso informativo no comercial",
    "goals": 3.0,
-   "goals_p90": 0.36,
+   "goals_p90": 0.33,
    "assists": 1.0,
-   "assists_p90": 0.12,
-   "xg": 2.97,
-   "xg_p90": 0.36,
-   "xa": 0.2,
-   "xa_p90": 0.02,
-   "starts": 11.0,
+   "assists_p90": 0.11,
+   "xg": 3.44,
+   "xg_p90": 0.38,
+   "xa": 0.26,
+   "xa_p90": 0.03,
+   "starts": 12.0,
    "clean_sheets": 0.0,
    "saves": 0.0,
    "saves_p90": 0.0,
@@ -17000,17 +17000,17 @@
    "aerial_duel_win_pct": 44.737,
    "ground_duel_win_pct": 46.97,
    "stats_raw": {
-    "season_minutes": 741.0,
-    "season_starts": 11.0,
+    "season_minutes": 811.0,
+    "season_starts": 12.0,
     "season_goals": 3.0,
     "season_assists": 1.0,
     "season_clean_sheets": 0.0,
     "season_saves": 0.0,
     "season_bonus": 6.0,
-    "season_bps": 159.0,
-    "season_points": 40.0,
-    "season_xg": 2.97,
-    "season_xa": 0.2,
+    "season_bps": 160.0,
+    "season_points": 42.0,
+    "season_xg": 3.44,
+    "season_xa": 0.26,
     "fbref_assists": 1.0,
     "fbref_crosses": 1.0,
     "fbref_fouled": 5.0,
@@ -17104,22 +17104,22 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 43.8,
-     "cohort": 22
-    },
-    {
-     "metric": "xg_p90",
      "percentile": 39.2,
      "cohort": 22
     },
     {
+     "metric": "xg_p90",
+     "percentile": 34.8,
+     "cohort": 22
+    },
+    {
      "metric": "assists_p90",
-     "percentile": 46.0,
+     "percentile": 41.5,
      "cohort": 22
     },
     {
      "metric": "xa_p90",
-     "percentile": 19.0,
+     "percentile": 30.2,
      "cohort": 22
     },
     {
@@ -17312,7 +17312,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
@@ -18152,7 +18152,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 8.3,
+     "percentile": 7.4,
      "cohort": 108
     },
     {
@@ -20711,7 +20711,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 79.8,
+     "percentile": 80.8,
      "cohort": 108
     },
     {
@@ -21549,7 +21549,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 4.7,
+     "percentile": 4.2,
      "cohort": 108
     },
     {
@@ -21976,7 +21976,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 76.6,
+     "percentile": 77.1,
      "cohort": 108
     },
     {
@@ -23090,7 +23090,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 372,
-   "score": 50.9,
+   "score": 50.8,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q129887028",
@@ -23253,7 +23253,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 8.3,
+     "percentile": 7.4,
      "cohort": 108
     },
     {
@@ -23517,7 +23517,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 318,
-   "score": 36.3,
+   "score": 36.0,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q117041294",
@@ -23681,7 +23681,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
@@ -23726,7 +23726,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 507,
-   "score": 35.5,
+   "score": 34.8,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q111464601",
@@ -23890,7 +23890,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 21.2,
+     "percentile": 16.8,
      "cohort": 22
     },
     {
@@ -24560,7 +24560,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 851,
-   "score": 47.1,
+   "score": 46.8,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "http://www.wikidata.org/entity/Q99584177",
@@ -24729,12 +24729,12 @@
     },
     {
      "metric": "xg_p90",
-     "percentile": 23.5,
+     "percentile": 19.0,
      "cohort": 22
     },
     {
      "metric": "assists_p90",
-     "percentile": 39.2,
+     "percentile": 41.5,
      "cohort": 22
     },
     {
@@ -25689,7 +25689,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 4.7,
+     "percentile": 4.2,
      "cohort": 108
     },
     {
@@ -27264,7 +27264,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 4.7,
+     "percentile": 4.2,
      "cohort": 108
     },
     {
@@ -27726,7 +27726,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 548,
-   "score": 31.7,
+   "score": 31.6,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#551",
@@ -27890,7 +27890,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 18.0,
+     "percentile": 17.0,
      "cohort": 108
     },
     {
@@ -28153,7 +28153,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 1015,
-   "score": 36.1,
+   "score": 35.9,
    "validated": true,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#545",
@@ -28317,7 +28317,7 @@
    "score_metrics": [
     {
      "metric": "xa_p90",
-     "percentile": 12.5,
+     "percentile": 11.1,
      "cohort": 108
     },
     {
@@ -28778,7 +28778,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 9,
-   "score": 49.1,
+   "score": 49.0,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/oladeeayo/pl-catalogue/blob/main/data/2026-27/players.csv#651",
@@ -28926,7 +28926,7 @@
    "score_metrics": [
     {
      "metric": "goals_p90",
-     "percentile": 3.2,
+     "percentile": 1.0,
      "cohort": 22
     },
     {
