@@ -2,7 +2,7 @@
  "source": "https://github.com/florentfougeres/OpenFootballBase-Data",
  "license": "CC BY-SA 4.0; adapted from Wikipedia contributors and Wikidata CC0",
  "release": "data-1.38.0",
- "updated_at": "2026-12-02",
+ "updated_at": "2026-12-03",
  "coverage": {
   "Liga I": 69,
   "Primeira Liga": 198,
@@ -6572,7 +6572,7 @@
   },
   {
    "player": "Ousmane Diallo Toure",
-   "age": 22,
+   "age": 23,
    "club": "IK Start",
    "league": "Eliteserien",
    "country": "Noruega",
@@ -30198,7 +30198,7 @@
   },
   {
    "player": "Dantaye Gilbert",
-   "age": 21,
+   "age": 22,
    "club": "FC Baník Ostrava",
    "league": "Czech First League",
    "country": "Chequia",
@@ -40275,7 +40275,7 @@
   },
   {
    "player": "Marek Ujlaky",
-   "age": 22,
+   "age": 23,
    "club": "FC Spartak Trnava",
    "league": "Slovak First Football League",
    "country": "Eslovaquia",
@@ -44848,7 +44848,7 @@
   },
   {
    "player": "Dylan Williams",
-   "age": 22,
+   "age": 23,
    "club": "Motherwell F.C.",
    "league": "Scottish Premiership",
    "country": "Escocia",
