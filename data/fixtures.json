@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:19:43.842599+00:00",
+  "updated_at": "2026-12-04T01:41:46.253934+00:00",
   "source": "OpenFootball football.json (CC0 1.0)",
   "league_status": [
     {
@@ -15,7 +15,7 @@
     {
       "feed": "2026-27/en.2.json",
       "status": "ok",
-      "matches": 216
+      "matches": 217
     },
     {
       "feed": "2026-27/es.1.json",
@@ -35,7 +35,7 @@
     {
       "feed": "2026-27/nl.1.json",
       "status": "ok",
-      "matches": 126
+      "matches": 127
     },
     {
       "feed": "2026-27/pt.1.json",
@@ -11670,6 +11670,28 @@
       "score": null,
       "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-04",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Sheffield United FC",
+      "away": "West Ham United FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-04",
+      "league": "Netherlands Eredivisie 2026/27",
+      "country": "Países Bajos",
+      "division": 1,
+      "home": "Telstar 1963",
+      "away": "FC Groningen",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/nl.1.json",
+      "feed_path": "2026-27/nl.1.json"
     }
   ]
 }
