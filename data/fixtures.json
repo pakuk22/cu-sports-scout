@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-04T23:33:17.734137+00:00",
+  "updated_at": "2026-12-05T00:35:59.755240+00:00",
   "source": "OpenFootball football.json (CC0 1.0)",
   "league_status": [
     {
       "feed": "2026-27/de.1.json",
       "status": "ok",
-      "matches": 99
+      "matches": 108
     },
     {
       "feed": "2026-27/en.1.json",
       "status": "ok",
-      "matches": 130
+      "matches": 140
     },
     {
       "feed": "2026-27/en.2.json",
       "status": "ok",
-      "matches": 217
+      "matches": 227
     },
     {
       "feed": "2026-27/es.1.json",
@@ -25,7 +25,7 @@
     {
       "feed": "2026-27/fr.1.json",
       "status": "ok",
-      "matches": 108
+      "matches": 117
     },
     {
       "feed": "2026-27/it.1.json",
@@ -35,7 +35,7 @@
     {
       "feed": "2026-27/nl.1.json",
       "status": "ok",
-      "matches": 127
+      "matches": 131
     },
     {
       "feed": "2026-27/pt.1.json",
@@ -11689,6 +11689,468 @@
       "division": 1,
       "home": "Telstar 1963",
       "away": "FC Groningen",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/nl.1.json",
+      "feed_path": "2026-27/nl.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "1. FC Union Berlin",
+      "away": "Hamburger SV",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "Bayer 04 Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "Eintracht Frankfurt",
+      "away": "SV Werder Bremen",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "FC Augsburg",
+      "away": "1. FC Köln",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "RB Leipzig",
+      "away": "1. FSV Mainz 05",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "SC Freiburg",
+      "away": "TSG 1899 Hoffenheim",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Deutsche Bundesliga 2026/27",
+      "country": "Alemania",
+      "division": 1,
+      "home": "SV 07 Elversberg",
+      "away": "VfB Stuttgart",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json",
+      "feed_path": "2026-27/de.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Bolton Wanderers FC",
+      "away": "Blackburn Rovers FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Bristol City FC",
+      "away": "Swansea City AFC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Cardiff City FC",
+      "away": "Lincoln City FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Charlton Athletic FC",
+      "away": "Birmingham City FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Middlesbrough FC",
+      "away": "Derby County FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Norwich City FC",
+      "away": "Wrexham AFC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Portsmouth FC",
+      "away": "West Bromwich Albion FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Stoke City FC",
+      "away": "Queens Park Rangers FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Watford FC",
+      "away": "Millwall FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Wolverhampton Wanderers FC",
+      "away": "Southampton FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "AFC Bournemouth",
+      "away": "Hull City AFC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Aston Villa FC",
+      "away": "Crystal Palace FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Brentford FC",
+      "away": "Manchester City FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Chelsea FC",
+      "away": "Liverpool FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Everton FC",
+      "away": "Fulham FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Leeds United FC",
+      "away": "Ipswich Town FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Manchester United FC",
+      "away": "Coventry City FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Newcastle United FC",
+      "away": "Sunderland AFC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Nottingham Forest FC",
+      "away": "Brighton & Hove Albion FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "English Premier League 2026/27",
+      "country": "Inglaterra",
+      "division": 1,
+      "home": "Tottenham Hotspur FC",
+      "away": "Arsenal FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+      "feed_path": "2026-27/en.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "AS Monaco FC",
+      "away": "Angers SCO",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "ES Troyes AC",
+      "away": "Olympique Lyonnais",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "Lille OSC",
+      "away": "AJ Auxerre",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "Olympique de Marseille",
+      "away": "OGC Nice",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "Paris FC",
+      "away": "Le Mans FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "RC Strasbourg Alsace",
+      "away": "FC Lorient",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "Racing Club de Lens",
+      "away": "Le Havre AC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "Stade Rennais FC 1901",
+      "away": "Stade Brestois 29",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "French Ligue 1 2026/27",
+      "country": "Francia",
+      "division": 1,
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/fr.1.json",
+      "feed_path": "2026-27/fr.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Netherlands Eredivisie 2026/27",
+      "country": "Países Bajos",
+      "division": 1,
+      "home": "AZ",
+      "away": "PSV",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/nl.1.json",
+      "feed_path": "2026-27/nl.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Netherlands Eredivisie 2026/27",
+      "country": "Países Bajos",
+      "division": 1,
+      "home": "Fortuna Sittard",
+      "away": "PEC Zwolle",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/nl.1.json",
+      "feed_path": "2026-27/nl.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Netherlands Eredivisie 2026/27",
+      "country": "Países Bajos",
+      "division": 1,
+      "home": "Sparta Rotterdam",
+      "away": "NEC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/nl.1.json",
+      "feed_path": "2026-27/nl.1.json"
+    },
+    {
+      "date": "2026-12-05",
+      "league": "Netherlands Eredivisie 2026/27",
+      "country": "Países Bajos",
+      "division": 1,
+      "home": "Willem II Tilburg",
+      "away": "Feyenoord Rotterdam",
       "score": null,
       "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/nl.1.json",
       "feed_path": "2026-27/nl.1.json"
