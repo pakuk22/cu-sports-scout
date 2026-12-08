@@ -7,6 +7,8 @@ import math
 import os
 import pathlib
 import urllib.request
+import urllib.error
+import time
 from collections import defaultdict
 from urllib.parse import urlparse
 
@@ -48,8 +50,21 @@ def atomic_json(filename, obj):
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "CU-Sports-Scout/1.0 (public GitHub project)"})
-    with urllib.request.urlopen(req, timeout=22) as response:
-        return json.load(response)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=22) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (408, 429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            delay = exc.headers.get("Retry-After", "")
+            if delay.isdigit() and int(delay) > 30:
+                raise
+            time.sleep(max(2 ** attempt, int(delay) if delay.isdigit() else 0))
+        except (OSError, ValueError):
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
 
 def update_fixtures():
     existing_path = DATA / "fixtures.json"
@@ -75,6 +90,8 @@ def update_fixtures():
                 raise ValueError("missing matches array")
             league = data.get("name", feed)
             rows = []
+            checked_at = dt.datetime.now(dt.timezone.utc).isoformat()
+            cached = {(x["date"], x["home"], x["away"]): x for x in old_by_source.get(feed, [])}
             for m in data["matches"]:
                 date = str(m.get("date", ""))
                 try:
@@ -89,14 +106,21 @@ def update_fixtures():
                 ft = m.get("score", {}).get("ft") if isinstance(m.get("score"), dict) else None
                 score = (f"{ft[0]} – {ft[1]}" if isinstance(ft, list) and len(ft) == 2
                          and all(isinstance(v, int) and v >= 0 for v in ft) else None)
-                rows.append({"date": date, "league": league, "country": country,
+                old = cached.get((date, home, away), {})
+                retained = score is None and bool(old.get("score"))
+                if retained:
+                    score = old["score"]
+                rows.append({"checked_at": checked_at,
+                             "score_observed_at": (old.get("score_observed_at") if retained or score == old.get("score") else checked_at) if score else None,
+                             "data_status": "stale_cached" if retained else ("score_available" if score else "unconfirmed"),
+                             "date": date, "league": league, "country": country,
                              "division": division, "home": home, "away": away,
                              "score": score, "source_url": url, "feed_path": feed})
             matches.extend(rows)
-            statuses.append({"feed": feed, "status": "ok", "matches": len(rows)})
+            statuses.append({"feed": feed, "status": "ok", "checked_at": checked_at, "matches": len(rows), "unconfirmed": sum(not x["score"] for x in rows)})
             success_count += 1
         except Exception as exc:
-            matches.extend(old_by_source.get(feed, []))
+            matches.extend(dict(x, data_status="stale_cached") for x in old_by_source.get(feed, []))
             statuses.append({"feed": feed, "status": "stale_cached",
                              "error": str(exc)[:180],
                              "matches": len(old_by_source.get(feed, []))})
