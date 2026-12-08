@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T22:38:49.958409+00:00",
+  "updated_at": "2026-12-08T00:28:44.154944+00:00",
   "source": "OpenFootball football.json (CC0 1.0)",
   "league_status": [
     {
@@ -15,7 +15,7 @@
     {
       "feed": "2026-27/en.2.json",
       "status": "ok",
-      "matches": 228
+      "matches": 236
     },
     {
       "feed": "2026-27/es.1.json",
@@ -12528,6 +12528,94 @@
       "score": null,
       "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/es.1.json",
       "feed_path": "2026-27/es.1.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Birmingham City FC",
+      "away": "Watford FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Blackburn Rovers FC",
+      "away": "Norwich City FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Millwall FC",
+      "away": "Sheffield United FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Queens Park Rangers FC",
+      "away": "Wolverhampton Wanderers FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Swansea City AFC",
+      "away": "Bolton Wanderers FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "West Bromwich Albion FC",
+      "away": "Cardiff City FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "West Ham United FC",
+      "away": "Middlesbrough FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
+    },
+    {
+      "date": "2026-12-08",
+      "league": "English Championship 2026/27",
+      "country": "Inglaterra",
+      "division": 2,
+      "home": "Wrexham AFC",
+      "away": "Charlton Athletic FC",
+      "score": null,
+      "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.2.json",
+      "feed_path": "2026-27/en.2.json"
     }
   ]
 }
