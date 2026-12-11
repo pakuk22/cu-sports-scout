@@ -23,23 +23,27 @@ def role(p):
     s=(p or "").strip().upper()
     return {"G":"GK","GK":"GK","GOALKEEPER":"GK","D":"DEF","DEF":"DEF","DEFENDER":"DEF","DEFENCE":"DEF","M":"MID","MID":"MID","MIDFIELDER":"MID","F":"FWD","FW":"FWD","FWD":"FWD","FORWARD":"FWD","ATTACKER":"FWD","ATTACK":"FWD"}.get(s)
 def score(rows):
-    models={"FWD":[("goals_p90",1),("assists_p90",1),("shots_p90",1),("key_passes_p90",1),("shots_on_target_p90",1)],"MID":[("assists_p90",1),("key_passes_p90",1),("goals_p90",1),("shots_p90",1)],"GK":[("save_pct",1),("saves_p90",1),("goals_conceded_p90",-1)],"DEF":[("tackles_p90",1),("interceptions_p90",1),("recoveries_p90",1),("aerial_duels_won_p90",1),("blocks_p90",1),("clearances_p90",1),("pass_accuracy",1)]}
+    models={
+        "FWD":[("goals_p90",1),("assists_p90",1),("shots_p90",1),("key_passes_p90",1),("shots_on_target_p90",1)],
+        "MID":[("assists_p90",1),("key_passes_p90",1),("goals_p90",1),("shots_p90",1),("fouls_suffered_p90",1)],
+        "GK":[("saves_p90",1),("goals_conceded_p90",-1),("clearances_p90",1),("recoveries_p90",1),("key_passes_p90",1)],
+        "DEF":[("tackles_p90",1),("interceptions_p90",1),("recoveries_p90",1),("aerial_duels_won_p90",1),("blocks_p90",1),("clearances_p90",1)]}
     for p in rows:
+        p.update(score=None,validated=False,score_status="unavailable")
         metrics=models.get(p["position"],[])
+        if p["minutes"]<450 or len(metrics)<5: continue
+        cohort=[q for q in rows if q["position"]==p["position"] and q["league"]==p["league"] and q["season"]==p["season"] and q["minutes"]>=450 and all(num(q.get(k)) is not None for k,d in metrics)]
+        if len(cohort)<20 or not all(num(p.get(k)) is not None for k,d in metrics): continue
         values=[]
         for k,d in metrics:
-            v=p.get(k)
-            ref=[q[k]*d for q in rows if q["position"]==p["position"] and q["minutes"]>=450 and q.get(k) is not None]
-            if v is None or len(ref)<5 or min(ref)==max(ref):continue
-            x=v*d
+            ref=[q[k]*d for q in cohort]
+            if min(ref)==max(ref): continue
+            x=p[k]*d
             pct=1+99*(sum(y<x for y in ref)+0.5*sum(y==x for y in ref))/len(ref)
-            values.append({"metric":k,"percentile":round(pct,1),"cohort":len(ref)})
-        if not values:continue
-        # Shrink sparse/small-minute samples toward a neutral 50.
-        reliability=min(1,p["minutes"]/450)*min(1,len(values)/3)*min(1,min(x["cohort"] for x in values)/20)
-        raw=sum(x["percentile"] for x in values)/len(values)
-        confidence="low" if reliability<0.8 else "medium"
-        p.update(score=round(50+(raw-50)*reliability,1),score_status="provisional",validated=False,score_confidence=confidence,score_metrics=values,score_coverage=len(values),score_expected=len(metrics),score_reference=p["league"]+" 2026/27; same position; reference 450+ minutes; small samples shrunk toward 50",score_model="CU 11footy partial v2")
+            values.append({"metric":k,"percentile":pct,"cohort":len(ref),"direction":d})
+        if len(values)<5: continue
+        for v in values: v["weight"]=1/len(values)
+        p.update(score=round(sum(v["percentile"] for v in values)/len(values),1),score_status="provisional",validated=False,score_metrics=values,score_coverage=len(values),score_expected=len(metrics),score_reference=p["league"]+" "+p["season"]+"; same position; complete-case cohort 450+ minutes",score_model="CU strict v3")
 def add_match_metrics(p, appearances, match_stats, events, shots_by_player, tracked_matches):
     # Use complete match-level coverage only; do not turn missing events into zero.
     keys=[(r["match_id"],r["team_id"],r["player_id"]) for r in appearances]
@@ -83,6 +87,8 @@ def add_form_metrics(p, appearances, match_stats, matches, teams):
         history.append(h)
     history.sort(key=lambda h:h["date"])
     p["match_history"]=history
+    p["last_match_incorporated"]=history[-1]["date"]
+    p["last_match_opponent"]=history[-1]["opponent"]
     p["recent_matches"]=min(5,len(history))
     last=history[-5:]
     p["recent_minutes"]=sum(h["minutes"] for h in last)
@@ -229,7 +235,7 @@ def main():
                 derived(p)
                 rows.append(p)
             score(rows)
-            young=[p for p in rows if p["age"] is not None and 15<=p["age"]<=23]
+            young=[p for p in rows if p["age"] is not None and 15<=p["age"]<=23 and p["minutes"]>=450]
             output.extend(young)
             status.append({"league":league,"status":"ok","reference_players":len(rows),"u23":len(young),"scored":sum(p["score"] is not None for p in young)})
             print(league,status[-1],flush=True)
@@ -242,7 +248,7 @@ def main():
     if path.exists():
         old=json.loads(path.read_text(encoding="utf-8"))
         failed={x["league"] for x in status if x["status"]!="ok"}
-        output.extend(dict(p,stale_source=True) for p in old.get("players",[]) if p["league"] in failed)
+        output.extend(dict(p,stale_source=True,score=None,validated=False,score_status="unavailable") for p in old.get("players",[]) if p["league"] in failed)
     tmp=path.with_suffix(".tmp")
     tmp.write_text(json.dumps({"source":REPO,"license":"CC BY-NC 4.0","release":release["tag_name"],"league_status":status,"players":output},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
     tmp.replace(path)
