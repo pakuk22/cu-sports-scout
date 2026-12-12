@@ -174,7 +174,14 @@ def main():
     release=json.loads(get(API))
     assets={x["name"]:x["browser_download_url"] for x in release["assets"]}
     players={p["player_id"]:p for p in tables(assets["players.csv.zip"])("players")}
-    output=[]; status=[]; today=dt.date.today()
+    output=[]; status=[]; today=dt.datetime.now(dt.timezone.utc).date()
+    checked_at=dt.datetime.now(dt.timezone.utc).isoformat()
+    published_at=release.get("published_at")
+    try:
+        source_age=(today-dt.datetime.fromisoformat(published_at.replace("Z","+00:00")).date()).days
+    except (AttributeError,ValueError,TypeError):
+        source_age=None
+    stale_release=source_age is None or source_age>7 or source_age<0
     for key,(league,country) in LEAGUES.items():
         try:
             read=tables(assets[key+".csv.zip"])
@@ -235,6 +242,12 @@ def main():
                 derived(p)
                 rows.append(p)
             score(rows)
+            for p in rows:
+                p.update(stats_checked_at=checked_at, stats_source_published_at=published_at, source_age_days=source_age, stale_source=stale_release)
+                if stale_release:
+                    p.update(score=None, validated=False, score_status="unavailable", score_unavailable_reason="source release older than seven days or undated")
+                    for field in ("score_metrics","score_coverage","score_expected","score_reference","score_model"):
+                        p.pop(field,None)
             young=[p for p in rows if p["age"] is not None and 15<=p["age"]<=23 and p["minutes"]>=450]
             output.extend(young)
             status.append({"league":league,"status":"ok","reference_players":len(rows),"u23":len(young),"scored":sum(p["score"] is not None for p in young)})
@@ -250,7 +263,7 @@ def main():
         failed={x["league"] for x in status if x["status"]!="ok"}
         output.extend(dict(p,stale_source=True,score=None,validated=False,score_status="unavailable") for p in old.get("players",[]) if p["league"] in failed)
     tmp=path.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"source":REPO,"license":"CC BY-NC 4.0","release":release["tag_name"],"league_status":status,"players":output},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+    tmp.write_text(json.dumps({"source":REPO,"license":"CC BY-NC 4.0","release":release["tag_name"],"source_published_at":published_at,"checked_at":checked_at,"source_age_days":source_age,"stale_source":stale_release,"league_status":status,"players":output},ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
     tmp.replace(path)
     print("Saved",len(output),"U23 lower-division players")
 if __name__=="__main__": main()
