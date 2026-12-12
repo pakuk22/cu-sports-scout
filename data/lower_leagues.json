@@ -2,34 +2,38 @@
  "source": "https://github.com/fm-devlab/11footy-dataset",
  "license": "CC BY-NC 4.0",
  "release": "11footy-2026-11-10",
+ "source_published_at": "2026-11-11T00:13:37Z",
+ "checked_at": "2026-12-12T09:38:52.303742+00:00",
+ "source_age_days": 31,
+ "stale_source": true,
  "league_status": [
   {
    "league": "La Liga",
    "status": "ok",
    "reference_players": 471,
    "u23": 26,
-   "scored": 11
+   "scored": 0
   },
   {
    "league": "Ligue 1",
    "status": "ok",
    "reference_players": 408,
    "u23": 15,
-   "scored": 9
+   "scored": 0
   },
   {
    "league": "Bundesliga",
    "status": "ok",
    "reference_players": 391,
    "u23": 18,
-   "scored": 13
+   "scored": 0
   },
   {
    "league": "Serie A",
    "status": "ok",
    "reference_players": 484,
    "u23": 13,
-   "scored": 7
+   "scored": 0
   },
   {
    "league": "Championship",
@@ -78,7 +82,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 601,
-   "score": 38.4,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -358,48 +362,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 3.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 25.05607476635514,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 43.098130841121495,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 24.130841121495326,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 38.93457943925234,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 60.677570093457945,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Hugo Rincón",
@@ -657,7 +625,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 10.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Beñat Gerenabarrena",
@@ -669,7 +642,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 647,
-   "score": 26.3,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -949,48 +922,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -6.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 25.05607476635514,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 17.19158878504673,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 24.130841121495326,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 1.4626168224299065,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 63.453271028037385,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Pablo Barrios",
@@ -1002,7 +939,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 610,
-   "score": 51.0,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -1283,48 +1220,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.15,
    "foul_balance": 5.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 62.99065420560748,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 69.00467289719626,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 24.130841121495326,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 32.45794392523365,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 66.22897196261682,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Giuliano Simeone",
@@ -1336,7 +1237,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 866,
-   "score": 72.8,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -1669,48 +1570,12 @@
    "goal_contributions_p90": 0.62,
    "minutes_per_goal": 216.5,
    "foul_balance": 5.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 75.94392523364486,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 53.27570093457944,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 93.98598130841121,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 63.453271028037385,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 77.33177570093459,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Marc Pubill",
@@ -2021,7 +1886,12 @@
    "goal_contributions_p90": 0.12,
    "minutes_per_goal": 770.0,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jude Bellingham",
@@ -2033,7 +1903,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 970,
-   "score": 85.4,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -2365,48 +2235,12 @@
    "goal_contributions_p90": 0.65,
    "minutes_per_goal": 242.5,
    "foul_balance": 23.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 82.42056074766356,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 77.33177570093459,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 90.28504672897196,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 80.10747663551402,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 96.76168224299066,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Dean Huijsen",
@@ -2715,7 +2549,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Lamine Yamal",
@@ -2727,7 +2566,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 1017,
-   "score": 92.8,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -3061,48 +2900,12 @@
    "goal_contributions_p90": 1.59,
    "minutes_per_goal": 101.7,
    "foul_balance": 7.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 89.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 95.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 98.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 98.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 82.0,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Fermín López",
@@ -3114,7 +2917,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 788,
-   "score": 83.9,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -3430,48 +3233,12 @@
    "goal_contributions_p90": 1.37,
    "minutes_per_goal": 112.57,
    "foul_balance": -6.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 98.61214953271028,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 91.21028037383178,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 98.61214953271028,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 87.50934579439253,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 43.5607476635514,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Pau Cubarsí",
@@ -3764,7 +3531,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.23,
    "foul_balance": -6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Xavi Espart",
@@ -4071,7 +3843,12 @@
    "goal_contributions_p90": 0.41,
    "minutes_per_goal": 655.0,
    "foul_balance": -7.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Alex Freeman",
@@ -4382,7 +4159,12 @@
    "goal_contributions_p90": 0.15,
    "minutes_per_goal": 612.0,
    "foul_balance": 6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Orri Óskarsson",
@@ -4394,7 +4176,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 599,
-   "score": 50.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -4692,48 +4474,12 @@
    "goal_contributions_p90": 0.6,
    "minutes_per_goal": 149.75,
    "foul_balance": -8.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 71.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 22.0,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 86.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 8.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 62.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Mamadou Sarr",
@@ -4975,7 +4721,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 2.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jon Martín",
@@ -5290,7 +5041,12 @@
    "goal_contributions_p90": 0.2,
    "minutes_per_goal": 906.0,
    "foul_balance": -5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ilaix Moriba",
@@ -5302,7 +5058,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 900,
-   "score": 34.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -5635,48 +5391,12 @@
    "goal_contributions_p90": 0.1,
    "minutes_per_goal": 900.0,
    "foul_balance": 1.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 25.05607476635514,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 16.266355140186917,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 52.81308411214953,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 22.2803738317757,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 54.66355140186916,
-     "cohort": 107,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Williot Swedberg",
@@ -5688,7 +5408,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 452,
-   "score": 27.1,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -6003,48 +5723,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 5.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 10.0,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 22.0,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 5.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 80.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 17.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Clemens Riedel",
@@ -6332,7 +6016,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -11.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Omar El Hilali",
@@ -6657,7 +6346,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.09,
    "foul_balance": -15.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Roger Hinojo",
@@ -6975,7 +6669,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Bright Ede",
@@ -7213,7 +6912,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Lucas Noubi",
@@ -7440,7 +7144,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Bil Nsongo",
@@ -7452,7 +7161,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 860,
-   "score": 32.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -7784,48 +7493,12 @@
    "goal_contributions_p90": 0.21,
    "minutes_per_goal": 430.0,
    "foul_balance": -3.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 35.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 22.0,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 65.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 14.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 23.5,
-     "cohort": 33,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "La Liga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Roy Revivo",
@@ -8117,7 +7790,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.25,
    "foul_balance": 3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Federico Redondo",
@@ -8411,7 +8089,12 @@
    "goal_contributions_p90": 0.14,
    "minutes_per_goal": 665.0,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ethan Mbappé",
@@ -8423,7 +8106,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 577,
-   "score": 68.7,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -8705,48 +8388,12 @@
    "goal_contributions_p90": 0.31,
    "minutes_per_goal": 288.5,
    "foul_balance": 5.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 26.089041095890412,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 62.705479452054796,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 88.47260273972603,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 88.47260273972603,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 77.62328767123287,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Nathan Ngoy",
@@ -9040,7 +8687,12 @@
    "goal_contributions_p90": 0.11,
    "minutes_per_goal": 810.0,
    "foul_balance": -1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Warren Zaïre-Emery",
@@ -9052,7 +8704,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 750,
-   "score": 37.8,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -9337,48 +8989,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.12,
    "foul_balance": 3.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 66.0958904109589,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 45.07534246575342,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 27.445205479452056,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 28.123287671232877,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 22.02054794520548,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "João Neves",
@@ -9390,7 +9006,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 533,
-   "score": 46.0,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -9653,48 +9269,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -3.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 26.089041095890412,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 55.24657534246575,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 27.445205479452056,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 85.76027397260275,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 35.582191780821915,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Désiré Doué",
@@ -9706,7 +9286,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 526,
-   "score": 68.8,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -9988,48 +9568,12 @@
    "goal_contributions_p90": 0.34,
    "minutes_per_goal": 526.0,
    "foul_balance": 2.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 28.84375,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 64.421875,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 96.90625,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 89.171875,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 64.421875,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Robin Risser",
@@ -10339,7 +9883,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Dário Essugo",
@@ -10351,7 +9900,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 451,
-   "score": 75.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -10615,48 +10164,12 @@
    "goal_contributions_p90": 0.6,
    "minutes_per_goal": 225.5,
    "foul_balance": 3.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 81.6917808219178,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 40.32876712328767,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 94.57534246575342,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 76.26712328767124,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 83.04794520547945,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Genesis Antwi",
@@ -10948,7 +10461,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Gessime Yassine",
@@ -10960,7 +10478,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 843,
-   "score": 51.7,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -11258,48 +10776,12 @@
    "goal_contributions_p90": 0.75,
    "minutes_per_goal": 210.75,
    "foul_balance": 15.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 59.78125,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 82.984375,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 21.109375,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 52.046875,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 42.765625,
-     "cohort": 32,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Karim Coulibaly",
@@ -11557,7 +11039,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Thomas Jørgensen",
@@ -11569,7 +11056,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 886,
-   "score": 68.8,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -11867,48 +11354,12 @@
    "goal_contributions_p90": 0.41,
    "minutes_per_goal": 295.33,
    "foul_balance": -1.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 53.89041095890411,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 73.55479452054794,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 87.11643835616438,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 77.62328767123287,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 51.85616438356164,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Christ Tapé",
@@ -12218,7 +11669,12 @@
    "goal_contributions_p90": 0.1,
    "minutes_per_goal": 896.0,
    "foul_balance": -11.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Pablo Pagis",
@@ -12230,7 +11686,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 789,
-   "score": 80.9,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -12528,48 +11984,12 @@
    "goal_contributions_p90": 0.46,
    "minutes_per_goal": 394.5,
    "foul_balance": 3.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 88.47260273972603,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 66.77397260273973,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 78.97945205479452,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 93.8972602739726,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 76.26712328767124,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Luca Koleosho",
@@ -12581,7 +12001,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 550,
-   "score": 69.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -12846,48 +12266,12 @@
    "goal_contributions_p90": 0.33,
    "minutes_per_goal": 550.0,
    "foul_balance": -2.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 73.55479452054794,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 43.04109589041096,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 72.87671232876713,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 97.96575342465754,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 58.636986301369866,
-     "cohort": 73,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Ligue 1 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Diego Coppola",
@@ -13184,7 +12568,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jarell Quansah",
@@ -13478,7 +12867,12 @@
    "goal_contributions_p90": 0.26,
    "minutes_per_goal": 703.0,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Hugo Bolin",
@@ -13490,7 +12884,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 577,
-   "score": 44.6,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -13746,48 +13140,12 @@
    "goal_contributions_p90": 0.31,
    "minutes_per_goal": 288.5,
    "foul_balance": 4.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 34.66,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 24.76,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 46.54,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 82.18,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 34.66,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Joe Scally",
@@ -13799,7 +13157,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 699,
-   "score": 60.3,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -14081,48 +13439,12 @@
    "goal_contributions_p90": 0.64,
    "minutes_per_goal": 233.0,
    "foul_balance": 4.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 75.90131578947368,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 9.467105263157896,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 89.57894736842105,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 55.05921052631579,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 71.34210526315789,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Lukas Ullrich",
@@ -14134,7 +13456,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 679,
-   "score": 41.3,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -14398,48 +13720,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.27,
    "foul_balance": -4.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 77.85526315789474,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 14.677631578947368,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 22.49342105263158,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 49.848684210526315,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 41.38157894736842,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Arijon Ibrahimovic",
@@ -14688,7 +13974,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.18,
    "foul_balance": 4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Aleksandar Pavlovic",
@@ -14700,7 +13991,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 647,
-   "score": 52.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -14965,48 +14256,12 @@
    "goal_contributions_p90": 0.42,
    "minutes_per_goal": 323.5,
    "foul_balance": -7.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 51.80263157894737,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 82.41447368421052,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 77.85526315789474,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 31.611842105263158,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 17.282894736842106,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Igor Matanovic",
@@ -15018,7 +14273,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 627,
-   "score": 66.3,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -15300,48 +14555,12 @@
    "goal_contributions_p90": 0.72,
    "minutes_per_goal": 156.75,
    "foul_balance": 7.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 70.3,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 58.42,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 82.18,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 30.7,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 90.1,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Youri Regeer",
@@ -15353,7 +14572,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 687,
-   "score": 28.9,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -15617,48 +14836,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -1.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 20.539473684210527,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 48.546052631578945,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 22.49342105263158,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 25.098684210526315,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 27.70394736842105,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Bilal El Khannouss",
@@ -15670,7 +14853,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 460,
-   "score": 65.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -15952,48 +15135,12 @@
    "goal_contributions_p90": 0.39,
    "minutes_per_goal": 230.0,
    "foul_balance": 6.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 20.539473684210527,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 83.71710526315789,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 89.57894736842105,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 83.71710526315789,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 48.546052631578945,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Said El Mala",
@@ -16005,7 +15152,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 607,
-   "score": 48.5,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -16269,48 +15416,12 @@
    "goal_contributions_p90": 0.44,
    "minutes_per_goal": 202.33,
    "foul_balance": 0.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 58.42,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 24.76,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 94.06,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 18.82,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 46.54,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Can Uzun",
@@ -16322,7 +15433,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 594,
-   "score": 77.1,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -16586,48 +15697,12 @@
    "goal_contributions_p90": 0.45,
    "minutes_per_goal": 297.0,
    "foul_balance": 9.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 54.4078947368421,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 92.83552631578948,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 79.8092105263158,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 79.8092105263158,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 78.50657894736842,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Keita Kosugi",
@@ -16886,7 +15961,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Younes Ebnoutalib",
@@ -16898,7 +15978,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 592,
-   "score": 65.9,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -17179,48 +16259,12 @@
    "goal_contributions_p90": 1.06,
    "minutes_per_goal": 98.67,
    "foul_balance": 4.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 90.1,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 64.36,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 58.42,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 38.62,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 78.22,
-     "cohort": 25,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Antonio Nusa",
@@ -17232,7 +16276,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 663,
-   "score": 91.7,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -17515,48 +16559,12 @@
    "goal_contributions_p90": 1.49,
    "minutes_per_goal": 165.75,
    "foul_balance": 10.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 99.34868421052632,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 94.13815789473684,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 93.48684210526316,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 85.01973684210526,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 86.32236842105263,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Castello Lukeba",
@@ -17786,7 +16794,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Brajan Gruda",
@@ -17798,7 +16811,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 450,
-   "score": 71.1,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -18045,48 +17058,12 @@
    "goal_contributions": 4.0,
    "goal_contributions_p90": 0.8,
    "foul_balance": 4.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 98.04605263157895,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 75.25,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 22.49342105263158,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 66.78289473684211,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 92.83552631578948,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Zeno Van Den Bosch",
@@ -18361,7 +17338,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Gabriel Vidovic",
@@ -18373,7 +17355,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 672,
-   "score": 37.6,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -18654,48 +17636,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 8.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 20.539473684210527,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 23.79605263157895,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 22.49342105263158,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 38.776315789473685,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 82.41447368421052,
-     "cohort": 76,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Bundesliga 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Rasmus Højlund",
@@ -18707,7 +17653,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 719,
-   "score": 48.0,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -19006,48 +17952,12 @@
    "goal_contributions_p90": 0.38,
    "minutes_per_goal": 239.67,
    "foul_balance": 7.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 64.0,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 20.125,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 56.125,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 33.625,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 66.25,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Serie A 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Kerim Alajbegovic",
@@ -19059,7 +17969,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 473,
-   "score": 58.6,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -19340,48 +18250,12 @@
    "goal_contributions_p90": 0.38,
    "minutes_per_goal": 473.0,
    "foul_balance": -3.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 66.00602409638554,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 38.5722891566265,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 67.79518072289157,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 97.01807228915662,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 23.662650602409638,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Serie A 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Giorgio Scalvini",
@@ -19661,7 +18535,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Diego Moreira",
@@ -19673,7 +18552,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 487,
-   "score": 77.2,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -19921,48 +18800,12 @@
    "goal_contributions_p90": 1.29,
    "minutes_per_goal": 121.75,
    "foul_balance": 5.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 98.21084337349397,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 45.7289156626506,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 99.40361445783132,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 80.31927710843374,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 62.4277108433735,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Serie A 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Álex Valle",
@@ -20237,7 +19080,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.32,
    "foul_balance": -2.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Nico Paz",
@@ -20249,7 +19097,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 839,
-   "score": 85.1,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -20547,48 +19395,12 @@
    "goal_contributions_p90": 0.64,
    "minutes_per_goal": 279.67,
    "foul_balance": 0.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 85.09036144578313,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 80.31927710843374,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 86.28313253012048,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 99.40361445783132,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 74.355421686747,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Serie A 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jacobo Ramón",
@@ -20903,7 +19715,12 @@
    "goal_contributions_p90": 0.19,
    "minutes_per_goal": 465.0,
    "foul_balance": -5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Cher Ndour",
@@ -20915,7 +19732,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 938,
-   "score": 34.6,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -21229,48 +20046,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.19,
    "foul_balance": -8.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 66.00602409638554,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 17.698795180722893,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 20.08433734939759,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 60.04216867469879,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 9.349397590361447,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Serie A 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Franco Mastantuono",
@@ -21282,7 +20063,7 @@
    "position": "FWD",
    "season": "2026/27",
    "minutes": 896,
-   "score": 68.7,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -21597,48 +20378,12 @@
    "goal_contributions_p90": 0.4,
    "minutes_per_goal": 224.0,
    "foul_balance": 13.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "goals_p90",
-     "percentile": 67.375,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "assists_p90",
-     "percentile": 20.125,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 94.375,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 85.375,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_on_target_p90",
-     "percentile": 76.375,
-     "cohort": 44,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Serie A 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Gvidas Gineitis",
@@ -21650,7 +20395,7 @@
    "position": "MID",
    "season": "2026/27",
    "minutes": 461,
-   "score": 53.7,
+   "score": null,
    "validated": false,
    "agent_status": "unknown",
    "source_url": "https://github.com/fm-devlab/11footy-dataset/releases/tag/11footy-2026-11-10",
@@ -21947,48 +20692,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.39,
    "foul_balance": 1.0,
-   "score_status": "provisional",
-   "score_metrics": [
-    {
-     "metric": "assists_p90",
-     "percentile": 89.26506024096386,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "key_passes_p90",
-     "percentile": 48.1144578313253,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "goals_p90",
-     "percentile": 20.08433734939759,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "shots_p90",
-     "percentile": 17.698795180722893,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    },
-    {
-     "metric": "fouls_suffered_p90",
-     "percentile": 93.43975903614458,
-     "cohort": 83,
-     "direction": 1,
-     "weight": 0.2
-    }
-   ],
-   "score_coverage": 5,
-   "score_expected": 5,
-   "score_reference": "Serie A 2026/27; same position; complete-case cohort 450+ minutes",
-   "score_model": "CU strict v3"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "James Abankwah",
@@ -22299,7 +21008,12 @@
    "goal_contributions_p90": 0.11,
    "minutes_per_goal": 846.0,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Gabriele Calvani",
@@ -22596,7 +21310,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Eddy Kouadio",
@@ -22907,7 +21626,12 @@
    "goal_contributions_p90": 0.12,
    "minutes_per_goal": 768.0,
    "foul_balance": -12.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Lewis Dobbin",
@@ -23239,7 +21963,12 @@
    "goal_contributions_p90": 0.18,
    "minutes_per_goal": 507.0,
    "foul_balance": 6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Kuryu Matsuki",
@@ -23619,7 +22348,12 @@
    "goal_contributions_p90": 0.43,
    "minutes_per_goal": 264.5,
    "foul_balance": 3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Cameron Bragg",
@@ -23871,7 +22605,12 @@
    "goal_contributions_p90": 0.38,
    "minutes_per_goal": 473.0,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Max Alleyne",
@@ -24190,7 +22929,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.09,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Tyreece Campbell",
@@ -24570,7 +23314,12 @@
    "goal_contributions_p90": 0.38,
    "minutes_per_goal": 299.25,
    "foul_balance": -3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Tyler Bindon",
@@ -24821,7 +23570,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.16,
    "foul_balance": -9.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Bobby Clark",
@@ -25201,7 +23955,12 @@
    "goal_contributions_p90": 0.35,
    "minutes_per_goal": 423.33,
    "foul_balance": 5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Samuel Iling-Junior",
@@ -25564,7 +24323,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.14,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ashley Phillips",
@@ -25884,7 +24648,12 @@
    "goal_contributions_p90": 0.1,
    "minutes_per_goal": 939.0,
    "foul_balance": -3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Brayann Pereira",
@@ -26151,7 +24920,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ryan Kavuma-Mcqueen",
@@ -26515,7 +25289,12 @@
    "goal_contributions_p90": 0.38,
    "minutes_per_goal": 718.0,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Oscar Schwartau",
@@ -26847,7 +25626,12 @@
    "goal_contributions_p90": 0.37,
    "minutes_per_goal": 722.0,
    "foul_balance": 5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Thomas Cannon",
@@ -27212,7 +25996,12 @@
    "goal_contributions_p90": 0.34,
    "minutes_per_goal": 264.0,
    "foul_balance": -6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Branimir Mlacic",
@@ -27479,7 +26268,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Othmane Maamma",
@@ -27826,7 +26620,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 2.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jack McGlynn",
@@ -28142,7 +26941,12 @@
    "goal_contributions_p90": 0.79,
    "minutes_per_goal": 159.4,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jusef Erabi",
@@ -28490,7 +27294,12 @@
    "goal_contributions_p90": 0.18,
    "minutes_per_goal": 495.0,
    "foul_balance": 3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Lisav Eissat",
@@ -28826,7 +27635,12 @@
    "goal_contributions_p90": 0.09,
    "minutes_per_goal": 1048.0,
    "foul_balance": -14.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Andrei Coubis",
@@ -29126,7 +27940,12 @@
    "goal_contributions_p90": 0.39,
    "minutes_per_goal": 695.0,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Sergio Rodelas",
@@ -29446,7 +28265,12 @@
    "goal_contributions_p90": 0.51,
    "minutes_per_goal": 710.0,
    "foul_balance": 1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Pablo Torre",
@@ -29766,7 +28590,12 @@
    "goal_contributions_p90": 0.34,
    "minutes_per_goal": 262.33,
    "foul_balance": 11.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Juanma Herzog",
@@ -30069,7 +28898,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -10.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ibon Sánchez",
@@ -30389,7 +29223,12 @@
    "goal_contributions_p90": 0.32,
    "minutes_per_goal": 423.5,
    "foul_balance": -3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Andrés Cuenca",
@@ -30708,7 +29547,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.09,
    "foul_balance": -14.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Aimar Duñabeitia",
@@ -30980,7 +29824,12 @@
    "goal_contributions_p90": 0.12,
    "minutes_per_goal": 726.0,
    "foul_balance": 6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Eder García",
@@ -31312,7 +30161,12 @@
    "goal_contributions_p90": 0.64,
    "minutes_per_goal": 212.0,
    "foul_balance": 6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Aleix Garrido",
@@ -31632,7 +30486,12 @@
    "goal_contributions_p90": 0.18,
    "minutes_per_goal": 981.0,
    "foul_balance": -5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ismaël Gharbi",
@@ -31952,7 +30811,12 @@
    "goal_contributions_p90": 0.3,
    "minutes_per_goal": 453.5,
    "foul_balance": 5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Aitor Fraga",
@@ -32243,7 +31107,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Iñaki Rupérez",
@@ -32499,7 +31368,12 @@
    "goal_contributions_p90": 0.28,
    "minutes_per_goal": 640.0,
    "foul_balance": -8.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Gorka Carrera",
@@ -32803,7 +31677,12 @@
    "goal_contributions_p90": 0.25,
    "minutes_per_goal": 367.0,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Lander Astiazarán",
@@ -33082,7 +31961,12 @@
    "goal_contributions_p90": 0.41,
    "minutes_per_goal": 293.33,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ibai Aguirre",
@@ -33413,7 +32297,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Unax Agote",
@@ -33668,7 +32557,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Gorka Gorosabel",
@@ -33988,7 +32882,12 @@
    "goal_contributions_p90": 0.42,
    "minutes_per_goal": 285.33,
    "foul_balance": -20.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Iker Calderon",
@@ -34227,7 +33126,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -11.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Efe Akman",
@@ -34546,7 +33450,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.09,
    "foul_balance": -7.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ángel Arcos",
@@ -34882,7 +33791,12 @@
    "goal_contributions_p90": 0.1,
    "minutes_per_goal": 903.0,
    "foul_balance": 7.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Frank Germain Jonathan Miller",
@@ -35217,7 +34131,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.23,
    "foul_balance": 8.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Alvaro Marin",
@@ -35554,7 +34473,12 @@
    "goal_contributions_p90": 0.85,
    "minutes_per_goal": 118.75,
    "foul_balance": 7.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Óscar Marcos",
@@ -35874,7 +34798,12 @@
    "goal_contributions_p90": 0.42,
    "minutes_per_goal": 288.33,
    "foul_balance": 13.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Aingeru Olabarrieta",
@@ -36162,7 +35091,12 @@
    "goal_contributions_p90": 0.39,
    "minutes_per_goal": 344.0,
    "foul_balance": 9.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Justin Smith",
@@ -36466,7 +35400,12 @@
    "goal_contributions_p90": 0.1,
    "minutes_per_goal": 913.0,
    "foul_balance": -10.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Tanguy Ahile",
@@ -36786,7 +35725,12 @@
    "goal_contributions_p90": 0.31,
    "minutes_per_goal": 584.0,
    "foul_balance": 6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Giorgi Abuashvili",
@@ -37074,7 +36018,12 @@
    "goal_contributions_p90": 0.23,
    "minutes_per_goal": 392.5,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Naoufel El Hannach",
@@ -37361,7 +36310,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.13,
    "foul_balance": 10.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Théo Chennahi",
@@ -37648,7 +36602,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.16,
    "foul_balance": 2.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Yael Mouanga",
@@ -37936,7 +36895,12 @@
    "goal_contributions_p90": 0.11,
    "minutes_per_goal": 819.0,
    "foul_balance": 3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Nicolas Pays",
@@ -38256,7 +37220,12 @@
    "goal_contributions_p90": 0.59,
    "minutes_per_goal": 213.4,
    "foul_balance": 16.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Laciné Megnan Pave",
@@ -38544,7 +37513,12 @@
    "goal_contributions_p90": 0.69,
    "minutes_per_goal": 216.0,
    "foul_balance": -18.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Kouroufia Kebe",
@@ -38847,7 +37821,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Nesta Zahui",
@@ -39150,7 +38129,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 17.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jean-Guy Akpa Akpro",
@@ -39469,7 +38453,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.14,
    "foul_balance": 6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Aurélien Platret",
@@ -39740,7 +38729,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.17,
    "foul_balance": 1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Ibrahim Coulibaly",
@@ -40043,7 +39037,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 17.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Khalil Ayari",
@@ -40363,7 +39362,12 @@
    "goal_contributions_p90": 0.28,
    "minutes_per_goal": 320.0,
    "foul_balance": 13.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Théo Magnin",
@@ -40683,7 +39687,12 @@
    "goal_contributions_p90": 0.19,
    "minutes_per_goal": 937.0,
    "foul_balance": -5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Esteban Mouton",
@@ -40986,7 +39995,12 @@
    "goal_contributions": 2.0,
    "goal_contributions_p90": 0.19,
    "foul_balance": 5.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Alex Murphy",
@@ -41241,7 +40255,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 2.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Eric Porstner",
@@ -41544,7 +40563,12 @@
    "goal_contributions": 4.0,
    "goal_contributions_p90": 0.38,
    "foul_balance": 1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Lucas Copado",
@@ -41848,7 +40872,12 @@
    "goal_contributions_p90": 0.34,
    "minutes_per_goal": 392.5,
    "foul_balance": 3.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Abdoulie Ceesay",
@@ -42132,7 +41161,12 @@
    "goal_contributions_p90": 0.77,
    "minutes_per_goal": 116.2,
    "foul_balance": -13.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Marius Worl",
@@ -42436,7 +41470,12 @@
    "goal_contributions_p90": 0.21,
    "minutes_per_goal": 430.0,
    "foul_balance": 4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Samuele Di Benedetto",
@@ -42720,7 +41759,12 @@
    "goal_contributions_p90": 0.53,
    "minutes_per_goal": 508.0,
    "foul_balance": -2.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Leon Parduzi",
@@ -43007,7 +42051,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 0.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Patrice Covic",
@@ -43247,7 +42296,12 @@
    "goal_contributions_p90": 0.17,
    "minutes_per_goal": 521.0,
    "foul_balance": -1.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Cristian Shpendi",
@@ -43552,7 +42606,12 @@
    "goal_contributions_p90": 0.87,
    "minutes_per_goal": 116.88,
    "foul_balance": -19.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Samuele Angori",
@@ -43839,7 +42898,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": 4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Stefano Di Mario",
@@ -44142,7 +43206,12 @@
    "goal_contributions": 1.0,
    "goal_contributions_p90": 0.1,
    "foul_balance": 4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Rares Ilie",
@@ -44446,7 +43515,12 @@
    "goal_contributions_p90": 0.42,
    "minutes_per_goal": 639.0,
    "foul_balance": -4.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   },
   {
    "player": "Jonathan Silva",
@@ -44669,7 +43743,12 @@
    "goal_contributions": 0.0,
    "goal_contributions_p90": 0.0,
    "foul_balance": -6.0,
-   "score_status": "unavailable"
+   "score_status": "unavailable",
+   "stats_checked_at": "2026-12-12T09:38:52.303742+00:00",
+   "stats_source_published_at": "2026-11-11T00:13:37Z",
+   "source_age_days": 31,
+   "stale_source": true,
+   "score_unavailable_reason": "source release older than seven days or undated"
   }
  ]
 }
