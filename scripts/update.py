@@ -38,7 +38,7 @@ METRICS = {
 }
 REQUIRED = ["player", "birthdate", "club", "country", "league", "season",
             "division", "position", "minutes", "source_url"]
-OPTIONAL = ["agent_status", "agent_source_url"]
+OPTIONAL = ["agent_status", "agent_source_url", "source_data_at", "last_match_date", "last_match_opponent"]
 METRIC_SET = sorted(set(sum(METRICS.values(), [])))
 URL_OK = lambda u: urlparse(u).scheme in {"https", "http"} and bool(urlparse(u).netloc)
 
@@ -186,7 +186,19 @@ def load_players():
                 for metric in METRIC_SET:
                     item[metric] = valid_float(r.get(metric))
                 # No source data metric for progressive runs? Then keep missing.
-                item.update({"score": None, "validated": False})
+                item.update({"score": None, "validated": False,
+                             "source_data_at": r.get("source_data_at") or None,
+                             "last_match_date": r.get("last_match_date") or None,
+                             "last_match_opponent": r.get("last_match_opponent") or None,
+                             "data_status": "unknown"})
+                try:
+                    stamp = dt.datetime.fromisoformat(item["source_data_at"].replace("Z", "+00:00"))
+                    if stamp.tzinfo is None:
+                        raise ValueError("timezone required")
+                    age_seconds = (dt.datetime.now(dt.timezone.utc) - stamp).total_seconds()
+                    item["data_status"] = "fresh" if 0 <= age_seconds <= 7 * 86400 else "stale"
+                except (ValueError, TypeError, AttributeError):
+                    pass
                 accepted.append(item)
             except (ValueError, TypeError) as exc:
                 errors.append({"line": line_no, "reason": str(exc)})
@@ -206,22 +218,28 @@ def update_players():
     people, errors = load_players()
     cohorts = defaultdict(list)
     for p in people:
-        if p["minutes"] >= 450:
+        if p["minutes"] >= 450 and p["data_status"] == "fresh" and p["season"] == "2026-27":
             cohorts[(p["country"], p["league"], p["season"], p["position"])].append(p)
     scores = 0
     for key, population in cohorts.items():
+        identities = [(p["player"].casefold(), p["birthdate"]) for p in population]
+        if len(set(identities)) != len(identities):
+            errors.append({"cohort": list(key), "reason": "ambiguous multi-club player totals; scoring withheld"})
+            continue
         if len(population) < 20:
             continue
         metrics = METRICS[key[-1]]
         # Need five complete metrics across the entire comparable cohort.
-        eligible_metrics = [m for m in metrics if all(p[m] is not None for p in population)]
+        eligible_metrics = [m for m in metrics if all(p[m] is not None for p in population) and len({p[m] for p in population}) > 1]
         if len(eligible_metrics) < 5:
             continue
         distributions = {m: sorted(p[m] for p in population) for m in eligible_metrics}
         for p in population:
             value = sum(percentile(distributions[m], p[m]) for m in eligible_metrics) / len(eligible_metrics)
             p["score"] = round(max(1, min(100, value)), 1)
-            p["validated"] = True
+            p["validated"] = False
+            p["score_status"] = "provisional"
+            p["score_weights"] = {m: 1 / len(eligible_metrics) for m in eligible_metrics}
             p["score_metrics"] = eligible_metrics
             p["cohort_size"] = len(population)
             scores += 1
