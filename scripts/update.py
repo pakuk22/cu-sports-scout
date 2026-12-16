@@ -116,8 +116,12 @@ def update_fixtures():
                              "date": date, "league": league, "country": country,
                              "division": division, "home": home, "away": away,
                              "score": score, "source_url": url, "feed_path": feed})
+            # Preserve fixtures omitted by a partial source response; never mark them freshly checked.
+            present = {(x["date"], x["home"], x["away"]) for x in rows}
+            omitted = [dict(x, data_status="stale_cached") for key, x in cached.items() if key not in present]
+            rows.extend(omitted)
             matches.extend(rows)
-            statuses.append({"feed": feed, "status": "ok", "checked_at": checked_at, "matches": len(rows), "unconfirmed": sum(not x["score"] for x in rows)})
+            statuses.append({"feed": feed, "status": "partial" if omitted else "ok", "checked_at": checked_at, "matches": len(rows), "omitted_cached": len(omitted), "unconfirmed": sum(not x["score"] for x in rows)})
             success_count += 1
         except Exception as exc:
             matches.extend(dict(x, data_status="stale_cached") for x in old_by_source.get(feed, []))
