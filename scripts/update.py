@@ -31,7 +31,7 @@ FEEDS = {
 }
 # Five to seven coherent per-90 metrics; no missing-value imputation.
 METRICS = {
-    "GK": ["saves_p90", "claims_p90", "passes_p90", "long_passes_completed_p90", "recoveries_p90"],
+    "GK": ["saves_p90", "claims_p90", "passes_p90", "long_passes_completed_p90", "recoveries_p90", "goals_conceded_p90"],
     "DEF": ["tackles_p90", "interceptions_p90", "recoveries_p90", "progressive_passes_p90", "aerials_won_p90"],
     "MID": ["progressive_passes_p90", "progressive_carries_p90", "passes_p90", "recoveries_p90", "key_passes_p90"],
     "FWD": ["goals_p90", "assists_p90", "shots_p90", "key_passes_p90", "progressive_carries_p90"],
@@ -39,6 +39,7 @@ METRICS = {
 REQUIRED = ["player", "birthdate", "club", "country", "league", "season",
             "division", "position", "minutes", "source_url"]
 OPTIONAL = ["agent_status", "agent_source_url", "source_data_at", "last_match_date", "last_match_opponent"]
+NEGATIVE_METRICS = {"goals_conceded_p90", "errors_leading_to_shot_p90", "dispossessed_p90"}
 METRIC_SET = sorted(set(sum(METRICS.values(), [])))
 URL_OK = lambda u: urlparse(u).scheme in {"https", "http"} and bool(urlparse(u).netloc)
 
@@ -239,12 +240,14 @@ def update_players():
             continue
         distributions = {m: sorted(p[m] for p in population) for m in eligible_metrics}
         for p in population:
-            value = sum(percentile(distributions[m], p[m]) for m in eligible_metrics) / len(eligible_metrics)
+            value = sum((101 - percentile(distributions[m], p[m])) if m in NEGATIVE_METRICS else percentile(distributions[m], p[m]) for m in eligible_metrics) / len(eligible_metrics)
             p["score"] = round(max(1, min(100, value)), 1)
             p["validated"] = False
             p["score_status"] = "provisional"
             p["score_weights"] = {m: 1 / len(eligible_metrics) for m in eligible_metrics}
             p["score_metrics"] = eligible_metrics
+            p["score_negative_metrics"] = [m for m in eligible_metrics if m in NEGATIVE_METRICS]
+            p["score_metric_coverage"] = len(eligible_metrics) / len(metrics)
             p["cohort_size"] = len(population)
             scores += 1
     meta = {"updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -258,5 +261,5 @@ def update_players():
     print(f"Saved {len(people)} players; scored {scores}; rejected {len(errors)}")
 
 if __name__ == "__main__":
-    update_players()
     update_fixtures()
+    update_players()
