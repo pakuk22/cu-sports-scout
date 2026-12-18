@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-18T07:43:46.160480+00:00",
+    "updated_at": "2026-12-18T09:05:57.513660+00:00",
     "players_imported": 0,
     "scores_computed": 0,
     "rows_rejected": [],
@@ -12,7 +12,8 @@
         "claims_p90",
         "passes_p90",
         "long_passes_completed_p90",
-        "recoveries_p90"
+        "recoveries_p90",
+        "goals_conceded_p90"
       ],
       "DEF": [
         "tackles_p90",
