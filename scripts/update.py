@@ -221,6 +221,20 @@ def load_players():
 
 def update_players():
     people, errors = load_players()
+    # A missing or empty input is not evidence that all players disappeared.
+    if not people:
+        previous_path = DATA / "players.json"
+        if previous_path.exists():
+            previous = json.loads(previous_path.read_text(encoding="utf-8"))
+            for p in previous.get("players", []):
+                p.update(score=None, validated=False, score_status="unavailable", data_status="stale")
+            previous.setdefault("meta", {}).update(
+                last_attempt_at=dt.datetime.now(dt.timezone.utc).isoformat(),
+                ingestion_status="stale_cached", scores_computed=0,
+                rows_rejected=errors[:100])
+            atomic_json("players.json", previous)
+            print("No usable player input; retained previous data without scores")
+            return
     cohorts = defaultdict(list)
     for p in people:
         if p["minutes"] >= 450 and p["data_status"] == "fresh" and p["season"] == "2026-27":
