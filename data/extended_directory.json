@@ -13,9 +13,9 @@
     "OBOS-ligaen",
     "Superettan"
    ],
-   "status": "error",
-   "error": "The read operation timed out",
-   "records": 125
+   "status": "ok",
+   "error": null,
+   "records": 129
   },
   {
    "requested": [
@@ -27,9 +27,9 @@
     "Ykkönen",
     "Ykkösliiga"
    ],
-   "status": "error",
-   "error": "The read operation timed out",
-   "records": 13
+   "status": "ok",
+   "error": null,
+   "records": 15
   },
   {
    "requested": [
@@ -41,7 +41,7 @@
     "Tweede Divisie"
    ],
    "status": "error",
-   "error": "The read operation timed out",
+   "error": "Extra data: line 8759 column 2 (char 226253)",
    "records": 198
   },
   {
@@ -55,9 +55,9 @@
     "Scottish League Two",
     "Scottish Premiership"
    ],
-   "status": "error",
-   "error": "HTTP Error 500: Internal Server Error",
-   "records": 34
+   "status": "ok",
+   "error": null,
+   "records": 35
   },
   {
    "requested": [
@@ -87,30 +87,11 @@
     "Serie D"
    ],
    "status": "error",
-   "error": "HTTP Error 500: Internal Server Error",
+   "error": "The read operation timed out",
    "records": 144
   }
  ],
  "players": [
-  {
-   "player": "Simon Sjöholm",
-   "age": 20,
-   "club": "FC Rosengård 1917",
-   "league": "Ettan",
-   "country": "Suecia",
-   "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q121602711",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "866243",
-   "sofascore_id": "1523342",
-   "membership_start": "2027-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
   {
    "player": "Timo Zaal",
    "age": 22,
@@ -127,8 +108,25 @@
    "transfermarkt_id": "646670",
    "sofascore_id": "1047394",
    "membership_start": "2027-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Simon Sjöholm",
+   "age": 20,
+   "club": "FC Rosengård 1917",
+   "league": "Ettan",
+   "country": "Suecia",
+   "division": 3,
+   "source_url": "http://www.wikidata.org/entity/Q121602711",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "866243",
+   "sofascore_id": "1523342",
+   "membership_start": "2027-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Tuğra Turhan",
@@ -165,8 +163,7 @@
    "transfermarkt_id": "1123521",
    "sofascore_id": null,
    "membership_start": "2026-09-03T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Leander Popp",
@@ -203,8 +200,7 @@
    "transfermarkt_id": "994536",
    "sofascore_id": "1482424",
    "membership_start": "2026-09-02T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Álvaro Cortés",
@@ -259,8 +255,7 @@
    "transfermarkt_id": "1016375",
    "sofascore_id": "1218778",
    "membership_start": "2026-08-31T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Mika Baur",
@@ -278,8 +273,7 @@
    "transfermarkt_id": "720948",
    "sofascore_id": "1172815",
    "membership_start": "2026-08-13T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Jofre Torrents",
@@ -316,8 +310,7 @@
    "transfermarkt_id": "710076",
    "sofascore_id": "1402906",
    "membership_start": "2026-08-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Tommy Marqués",
@@ -335,8 +328,7 @@
    "transfermarkt_id": "938156",
    "sofascore_id": "1939137",
    "membership_start": "2026-08-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Yusuf Kabadayı",
@@ -372,8 +364,7 @@
    "transfermarkt_id": "649317",
    "sofascore_id": "974577",
    "membership_start": "2026-07-20T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Marcos Leonardo",
@@ -396,7 +387,7 @@
   },
   {
    "player": "Mohamed Iyadh Riahi",
-   "age": 20,
+   "age": 21,
    "club": "Viborg FF",
    "league": "Superliga",
    "country": "Dinamarca",
@@ -410,8 +401,7 @@
    "transfermarkt_id": "1137935",
    "sofascore_id": "2018270",
    "membership_start": "2026-07-06T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Renato Marin",
@@ -429,8 +419,7 @@
    "transfermarkt_id": "1041614",
    "sofascore_id": "1524396",
    "membership_start": "2026-07-06T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Relebohile Mofokeng",
@@ -467,8 +456,7 @@
    "transfermarkt_id": "979064",
    "sofascore_id": null,
    "membership_start": "2026-07-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Leo Mascaró Kapilevich",
@@ -486,8 +474,7 @@
    "transfermarkt_id": "927821",
    "sofascore_id": null,
    "membership_start": "2026-07-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Erik Mikanovich",
@@ -621,139 +608,6 @@
    "stale_source": true
   },
   {
-   "player": "Harun Ibrahim",
-   "age": 23,
-   "club": "BK Häcken",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q115633115",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "867678",
-   "sofascore_id": "1104203",
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Simon Jørgensen",
-   "age": 21,
-   "club": "GAIS",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q140799103",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1024628",
-   "sofascore_id": "2126171",
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Aleksander van der Spa",
-   "age": 21,
-   "club": "Strømsgodset TF",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q123937670",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1141940",
-   "sofascore_id": "1497251",
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Gabriel Rajkovic",
-   "age": 15,
-   "club": "Vålerenga Fotball",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q138679386",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1470255",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Amin Cosic",
-   "age": 21,
-   "club": "Viking FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q141123583",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1062729",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Håkon Tveit",
-   "age": 19,
-   "club": "Bryne FK",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q142276242",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1539149",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Peder Brekke",
-   "age": 21,
-   "club": "Sandnes Ulf",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q138820455",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "902485",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
    "player": "Blessing Dankwah",
    "age": 20,
    "club": "GAIS",
@@ -769,8 +623,7 @@
    "transfermarkt_id": "1223800",
    "sofascore_id": "1807655",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Jakob Vester",
@@ -788,27 +641,7 @@
    "transfermarkt_id": "898781",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Sander Nordbø",
-   "age": 23,
-   "club": "FK Jerv",
-   "league": "2. divisjon",
-   "country": "Noruega",
-   "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q142248870",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "958118",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Viktor Bender",
@@ -826,8 +659,7 @@
    "transfermarkt_id": "1051639",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Oscar Buur",
@@ -845,8 +677,25 @@
    "transfermarkt_id": "1059483",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Håkon Tveit",
+   "age": 19,
+   "club": "Bryne FK",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q142276242",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1539149",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Endre Osenbroch",
@@ -864,27 +713,25 @@
    "transfermarkt_id": "1117557",
    "sofascore_id": "1487102",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Herman Udnæs",
+   "player": "Peder Brekke",
    "age": 21,
-   "club": "Kongsvinger IL Toppfotball",
+   "club": "Sandnes Ulf",
    "league": "OBOS-ligaen",
    "country": "Noruega",
    "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q141136949",
+   "source_url": "http://www.wikidata.org/entity/Q138820455",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "1128594",
+   "transfermarkt_id": "902485",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Axel Østvold Aamodt",
@@ -902,8 +749,7 @@
    "transfermarkt_id": "1440117",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Marcus Baggesen",
@@ -921,8 +767,7 @@
    "transfermarkt_id": "799987",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Lars Remmem",
@@ -940,8 +785,7 @@
    "transfermarkt_id": "1043977",
    "sofascore_id": "1605339",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Ola Lerheim Olsen",
@@ -959,65 +803,43 @@
    "transfermarkt_id": "1235819",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Olliver Noreng",
-   "age": 18,
-   "club": "Egersunds IK",
+   "player": "Herman Udnæs",
+   "age": 21,
+   "club": "Kongsvinger IL Toppfotball",
    "league": "OBOS-ligaen",
    "country": "Noruega",
    "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q141396281",
+   "source_url": "http://www.wikidata.org/entity/Q141136949",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "1430996",
+   "transfermarkt_id": "1128594",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Eivind Kolve",
-   "age": 22,
-   "club": "Brattvåg IL",
-   "league": "2. divisjon",
-   "country": "Noruega",
-   "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q138502460",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1094140",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Luca Podlech",
+   "player": "Amin Cosic",
    "age": 21,
-   "club": "Aalesunds FK",
+   "club": "Viking FK",
    "league": "Eliteserien",
    "country": "Noruega",
    "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q140811986",
+   "source_url": "http://www.wikidata.org/entity/Q141123583",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "774531",
+   "transfermarkt_id": "1062729",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Max Andersson",
@@ -1035,27 +857,7 @@
    "transfermarkt_id": "889505",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Felix Taraldset",
-   "age": 19,
-   "club": "FK Vidar",
-   "league": "2. divisjon",
-   "country": "Noruega",
-   "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q138507705",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1007812",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Q139547347",
@@ -1073,8 +875,7 @@
    "transfermarkt_id": "1341717",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Mads Bomholt",
@@ -1092,8 +893,7 @@
    "transfermarkt_id": "1048392",
    "sofascore_id": "1516451",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Q138754270",
@@ -1111,8 +911,7 @@
    "transfermarkt_id": "619659",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "David Benjamin",
@@ -1130,8 +929,25 @@
    "transfermarkt_id": "1314154",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Eivind Kolve",
+   "age": 22,
+   "club": "Brattvåg IL",
+   "league": "2. divisjon",
+   "country": "Noruega",
+   "division": 3,
+   "source_url": "http://www.wikidata.org/entity/Q138502460",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1094140",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Ousmane Diallo Toure",
@@ -1149,27 +965,7 @@
    "transfermarkt_id": "795918",
    "sofascore_id": "1210080",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Gabriel Vik-Buet",
-   "age": 18,
-   "club": "Lyn 1896 FK",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q139936073",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1438082",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Q137208640",
@@ -1187,27 +983,7 @@
    "transfermarkt_id": "1390752",
    "sofascore_id": "2111429",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Tobias Leikanger",
-   "age": 18,
-   "club": "Aalesunds FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q141988613",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1263189",
-   "sofascore_id": null,
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Q139550560",
@@ -1225,8 +1001,7 @@
    "transfermarkt_id": "1456554",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Andreas Hermansen",
@@ -1244,8 +1019,25 @@
    "transfermarkt_id": "811169",
    "sofascore_id": "1429605",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Felix Taraldset",
+   "age": 19,
+   "club": "FK Vidar",
+   "league": "2. divisjon",
+   "country": "Noruega",
+   "division": 3,
+   "source_url": "http://www.wikidata.org/entity/Q138507705",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1007812",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Lucas Kolstad",
@@ -1263,27 +1055,43 @@
    "transfermarkt_id": "1176276",
    "sofascore_id": "1835926",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Sean Nilsen-Modebe",
-   "age": 19,
-   "club": "IL Hødd",
-   "league": "OBOS-ligaen",
+   "player": "Luca Podlech",
+   "age": 21,
+   "club": "Aalesunds FK",
+   "league": "Eliteserien",
    "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q139592570",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q140811986",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "1007805",
+   "transfermarkt_id": "774531",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Gabriel Vik-Buet",
+   "age": 18,
+   "club": "Lyn 1896 FK",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q139936073",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1438082",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Þorlákur Breki Baxter",
@@ -1301,8 +1109,151 @@
    "transfermarkt_id": "825208",
    "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Harun Ibrahim",
+   "age": 23,
+   "club": "BK Häcken",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q115633115",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "867678",
+   "sofascore_id": "1104203",
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Simon Jørgensen",
+   "age": 21,
+   "club": "GAIS",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q140799103",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1024628",
+   "sofascore_id": "2126171",
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Aleksander van der Spa",
+   "age": 21,
+   "club": "Strømsgodset TF",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q123937670",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1141940",
+   "sofascore_id": "1497251",
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Gabriel Rajkovic",
+   "age": 15,
+   "club": "Vålerenga Fotball",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q138679386",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1470255",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Sean Nilsen-Modebe",
+   "age": 19,
+   "club": "IL Hødd",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q139592570",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1007805",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Sander Nordbø",
+   "age": 23,
+   "club": "FK Jerv",
+   "league": "2. divisjon",
+   "country": "Noruega",
+   "division": 3,
+   "source_url": "http://www.wikidata.org/entity/Q142248870",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "958118",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Tobias Leikanger",
+   "age": 18,
+   "club": "Aalesunds FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q141988613",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1263189",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Olliver Noreng",
+   "age": 18,
+   "club": "Egersunds IK",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q141396281",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1430996",
+   "sofascore_id": null,
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Osman Addo",
@@ -1320,8 +1271,7 @@
    "transfermarkt_id": "815316",
    "sofascore_id": "1801493",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Sebastian Biller",
@@ -1339,8 +1289,7 @@
    "transfermarkt_id": "926979",
    "sofascore_id": "1890304",
    "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Koen te Veluwe",
@@ -2368,24 +2317,6 @@
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Abel Cedergren",
-   "age": 17,
-   "club": "SK Slavia Prague",
-   "league": "Czech First League",
-   "country": "Chequia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q137754534",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1267631",
-   "sofascore_id": "2056604",
-   "membership_start": "2026-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
-  },
-  {
    "player": "Dani Rodríguez",
    "age": 21,
    "club": "GNK Dinamo Zagreb",
@@ -2418,6 +2349,24 @@
    "agent_status": "unknown",
    "transfermarkt_id": "699442",
    "sofascore_id": "1012383",
+   "membership_start": "2026-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Matvey Bakhno",
+   "age": 19,
+   "club": "Wisła Płock",
+   "league": "Ekstraklasa",
+   "country": "Polonia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q134713272",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1171955",
+   "sofascore_id": null,
    "membership_start": "2026-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
@@ -2494,20 +2443,20 @@
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Matvey Bakhno",
-   "age": 19,
-   "club": "Wisła Płock",
-   "league": "Ekstraklasa",
-   "country": "Polonia",
+   "player": "Abel Cedergren",
+   "age": 17,
+   "club": "SK Slavia Prague",
+   "league": "Czech First League",
+   "country": "Chequia",
    "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q134713272",
+   "source_url": "http://www.wikidata.org/entity/Q137754534",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "1171955",
-   "sofascore_id": null,
+   "transfermarkt_id": "1267631",
+   "sofascore_id": "2056604",
    "membership_start": "2026-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
@@ -3781,8 +3730,7 @@
    "transfermarkt_id": "714460",
    "sofascore_id": "1091430",
    "membership_start": "2025-09-30T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Deveron Fonville",
@@ -3819,8 +3767,7 @@
    "transfermarkt_id": "670688",
    "sofascore_id": "1145627",
    "membership_start": "2025-09-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Jamie Knight-Lebel",
@@ -3857,8 +3804,7 @@
    "transfermarkt_id": "948938",
    "sofascore_id": "1424163",
    "membership_start": "2025-08-30T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Lion Semić",
@@ -3895,8 +3841,7 @@
    "transfermarkt_id": "698548",
    "sofascore_id": "997215",
    "membership_start": "2025-08-18T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Kenan Bilalovic",
@@ -3914,8 +3859,7 @@
    "transfermarkt_id": "1073397",
    "sofascore_id": "1426144",
    "membership_start": "2025-08-14T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Maxim Kireev",
@@ -4009,8 +3953,7 @@
    "transfermarkt_id": "709166",
    "sofascore_id": "1191120",
    "membership_start": "2025-07-23T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Kjartan Már Kjartansson",
@@ -4028,8 +3971,7 @@
    "transfermarkt_id": "1015874",
    "sofascore_id": "1387350",
    "membership_start": "2025-07-03T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Youssoufa Moukoko",
@@ -4047,8 +3989,7 @@
    "transfermarkt_id": "467720",
    "sofascore_id": "997006",
    "membership_start": "2025-07-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Nicolò Tresoldi",
@@ -4123,8 +4064,7 @@
    "transfermarkt_id": "912703",
    "sofascore_id": "1116982",
    "membership_start": "2025-07-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Emmanuel Gyamfi",
@@ -4142,8 +4082,7 @@
    "transfermarkt_id": "796216",
    "sofascore_id": "1518820",
    "membership_start": "2025-06-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Dawid Drachal",
@@ -4179,8 +4118,7 @@
    "transfermarkt_id": "924858",
    "sofascore_id": "1149939",
    "membership_start": "2025-05-31T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Rodrigo Vitols",
@@ -4198,8 +4136,7 @@
    "transfermarkt_id": "1143638",
    "sofascore_id": "1548873",
    "membership_start": "2025-05-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Isak Bjerkebo",
@@ -4217,8 +4154,7 @@
    "transfermarkt_id": "673069",
    "sofascore_id": "1142230",
    "membership_start": "2025-03-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Shandre Campbell",
@@ -4255,8 +4191,7 @@
    "transfermarkt_id": "1018035",
    "sofascore_id": "1464275",
    "membership_start": "2025-01-23T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Vince Osuji",
@@ -4316,346 +4251,22 @@
    "stale_source": true
   },
   {
-   "player": "Filip Oprea",
-   "age": 21,
-   "club": "Tromsø IL",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q135023278",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1062212",
-   "sofascore_id": "1857382",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Mikkel Bro Hansen",
-   "age": 17,
-   "club": "FK Bodø/Glimt",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q134087737",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1189915",
-   "sofascore_id": "2031918",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Linus Alperud",
-   "age": 21,
-   "club": "Lillestrøm SK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q135855404",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1338121",
-   "sofascore_id": "1979710",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Mads Myklebust",
+   "player": "Eron Isufi",
    "age": 19,
-   "club": "Molde FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q142229234",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1068116",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Philip Sørensen",
-   "age": 23,
-   "club": "SK Vard Haugesund",
-   "league": "2. divisjon",
-   "country": "Noruega",
-   "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q137373476",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "610439",
-   "sofascore_id": "1126789",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Malte Fismen",
-   "age": 16,
-   "club": "Åsane Fotball",
+   "club": "Lyn 1896 FK",
    "league": "OBOS-ligaen",
    "country": "Noruega",
    "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q135643734",
+   "source_url": "http://www.wikidata.org/entity/Q137358426",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "1396792",
-   "sofascore_id": "2140081",
+   "transfermarkt_id": "1291128",
+   "sofascore_id": "1923313",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Mathias Silseth Mork",
-   "age": 19,
-   "club": "Molde FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q136118070",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1254901",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Igor Gosik",
-   "age": 18,
-   "club": "Molde FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q141165615",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1317350",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Jonas Sørensen Selnæs",
-   "age": 22,
-   "club": "Raufoss Fotball",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q115473485",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "912166",
-   "sofascore_id": "1394003",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Marko Vuckovic",
-   "age": 16,
-   "club": "KFUM-Kameratene Oslo",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q137180243",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1483626",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Mathias Øren",
-   "age": 20,
-   "club": "Åsane Fotball",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q136699639",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1015706",
-   "sofascore_id": "1402519",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Mats Spiten",
-   "age": 16,
-   "club": "Strømsgodset TF",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q135318170",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1400003",
-   "sofascore_id": "2061052",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Leon Hovland",
-   "age": 22,
-   "club": "Kongsvinger IL Toppfotball",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q139619126",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "934907",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Andreas Nibe",
-   "age": 23,
-   "club": "Sarpsborg 08 FF",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q120052359",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "594812",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Jeppe Kjær",
-   "age": 22,
-   "club": "Mjällby AIF",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q89416391",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "660979",
-   "sofascore_id": "1022122",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Philip Bonde",
-   "age": 23,
-   "club": "Västerås SK Fotboll",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q139668779",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1097031",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Storm Strand-Kolbjørnsen",
-   "age": 22,
-   "club": "IK Start",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q140986699",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "670098",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Alvin Didriksson",
-   "age": 20,
-   "club": "GAIS",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q138589634",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1377921",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Aleksander Borgersen",
@@ -4673,27 +4284,7 @@
    "transfermarkt_id": "1259945",
    "sofascore_id": "2165002",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Eron Isufi",
-   "age": 19,
-   "club": "Lyn 1896 FK",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q137358426",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1291128",
-   "sofascore_id": "1923313",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Mathias Svenningsen-Grønn",
@@ -4711,8 +4302,7 @@
    "transfermarkt_id": "1251861",
    "sofascore_id": "1882209",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Lukas Gausdal",
@@ -4730,27 +4320,25 @@
    "transfermarkt_id": "1253652",
    "sofascore_id": "1894210",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Armand Øverby",
-   "age": 19,
-   "club": "Kongsvinger IL Toppfotball",
-   "league": "OBOS-ligaen",
+   "player": "Storm Strand-Kolbjørnsen",
+   "age": 22,
+   "club": "IK Start",
+   "league": "Eliteserien",
    "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q139720775",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q140986699",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "1292266",
+   "transfermarkt_id": "670098",
    "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Frederik Flex",
@@ -4768,8 +4356,7 @@
    "transfermarkt_id": "824077",
    "sofascore_id": "2040138",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Róbert Frosti Thorkelsson",
@@ -4787,8 +4374,25 @@
    "transfermarkt_id": "927463",
    "sofascore_id": "1153236",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Filip Oprea",
+   "age": 21,
+   "club": "Egersunds IK",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q135023278",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1062212",
+   "sofascore_id": "1857382",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Petter Hokstad",
@@ -4806,8 +4410,7 @@
    "transfermarkt_id": "904241",
    "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Anton Kurochkin",
@@ -4825,8 +4428,7 @@
    "transfermarkt_id": "1126889",
    "sofascore_id": "1186306",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Shalom Ekong",
@@ -4844,65 +4446,7 @@
    "transfermarkt_id": "954027",
    "sofascore_id": "1397854",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Rasmus Niklasson",
-   "age": 23,
-   "club": "GAIS",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q131338526",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1105875",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Daniel Braut",
-   "age": 21,
-   "club": "Tromsø IL",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q119417210",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "993703",
-   "sofascore_id": "1211000",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Daniel Bengtsson",
-   "age": 18,
-   "club": "GAIS",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q135155191",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1362141",
-   "sofascore_id": "2039977",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Vetle Lysell",
@@ -4920,8 +4464,79 @@
    "transfermarkt_id": "1433080",
    "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Rasmus Niklasson",
+   "age": 23,
+   "club": "GAIS",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q131338526",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1105875",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Daniel Braut",
+   "age": 21,
+   "club": "Tromsø IL",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q119417210",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "993703",
+   "sofascore_id": "1211000",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Daniel Bengtsson",
+   "age": 18,
+   "club": "GAIS",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q135155191",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1362141",
+   "sofascore_id": "2039977",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Mads Myklebust",
+   "age": 19,
+   "club": "Molde FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q142229234",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1068116",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Blerton Isufi",
@@ -4939,8 +4554,25 @@
    "transfermarkt_id": "1264058",
    "sofascore_id": "1860106",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Leon Hovland",
+   "age": 22,
+   "club": "Kongsvinger IL Toppfotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q139619126",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "934907",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Noah Riise",
@@ -4958,8 +4590,43 @@
    "transfermarkt_id": "1122998",
    "sofascore_id": "1487078",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Alvin Didriksson",
+   "age": 20,
+   "club": "GAIS",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q138589634",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1377921",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Armand Øverby",
+   "age": 19,
+   "club": "Kongsvinger IL Toppfotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q139720775",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1292266",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Oskar Øhlenschlæger",
@@ -4977,8 +4644,7 @@
    "transfermarkt_id": "926953",
    "sofascore_id": "1513104",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Noah Tesfai Negash",
@@ -4996,122 +4662,7 @@
    "transfermarkt_id": "667254",
    "sofascore_id": "1126782",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Eirik Granaas",
-   "age": 16,
-   "club": "Fredrikstad FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q134895954",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1390964",
-   "sofascore_id": "2119914",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Nicolaj Tornvig",
-   "age": 19,
-   "club": "Egersunds IK",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q135479396",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1029254",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Manaf Rawufu",
-   "age": 21,
-   "club": "IL Hødd",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q136344042",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1061394",
-   "sofascore_id": "1405764",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Herman Sjåvik Opsahl",
-   "age": 18,
-   "club": "Kristiansund BK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q139827064",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1133854",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Áki Samuelsen",
-   "age": 22,
-   "club": "Ranheim Fotball",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q121786522",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "668731",
-   "sofascore_id": "1000261",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Elias Yonan",
-   "age": 16,
-   "club": "GAIS",
-   "league": "Allsvenskan",
-   "country": "Suecia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q135906970",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1378926",
-   "sofascore_id": null,
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Joachim Nysveen",
@@ -5129,8 +4680,97 @@
    "transfermarkt_id": "1213685",
    "sofascore_id": "1805467",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Eirik Granaas",
+   "age": 16,
+   "club": "Fredrikstad FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q134895954",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1390964",
+   "sofascore_id": "2119914",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Manaf Rawufu",
+   "age": 21,
+   "club": "IL Hødd",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q136344042",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1061394",
+   "sofascore_id": "1405764",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Igor Gosik",
+   "age": 18,
+   "club": "Molde FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q141165615",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1317350",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Áki Samuelsen",
+   "age": 22,
+   "club": "Ranheim Fotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q121786522",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "668731",
+   "sofascore_id": "1000261",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Elias Yonan",
+   "age": 16,
+   "club": "GAIS",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q135906970",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1378926",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Martin Børsheim",
@@ -5148,8 +4788,7 @@
    "transfermarkt_id": "955389",
    "sofascore_id": "1411830",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Ludvig Arvidsson",
@@ -5167,8 +4806,7 @@
    "transfermarkt_id": "1291830",
    "sofascore_id": "2040234",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Salim Laghzaoui",
@@ -5186,8 +4824,7 @@
    "transfermarkt_id": "1129395",
    "sofascore_id": "1805073",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Sondre Jørgensen",
@@ -5205,46 +4842,259 @@
    "transfermarkt_id": "1411361",
    "sofascore_id": "2161764",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Peter Villum Berthelsen",
-   "age": 20,
-   "club": "FC Nordsjælland",
-   "league": "Superliga",
-   "country": "Dinamarca",
+   "player": "Mikkel Bro Hansen",
+   "age": 17,
+   "club": "FK Bodø/Glimt",
+   "league": "Eliteserien",
+   "country": "Noruega",
    "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q134451596",
+   "source_url": "http://www.wikidata.org/entity/Q134087737",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "1088534",
-   "sofascore_id": "1863046",
+   "transfermarkt_id": "1189915",
+   "sofascore_id": "2031918",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Hjalte Bidstrup",
-   "age": 20,
-   "club": "Viborg FF",
-   "league": "Superliga",
-   "country": "Dinamarca",
+   "player": "Linus Alperud",
+   "age": 21,
+   "club": "Lillestrøm SK",
+   "league": "Eliteserien",
+   "country": "Noruega",
    "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q133464759",
+   "source_url": "http://www.wikidata.org/entity/Q135855404",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "926988",
-   "sofascore_id": "1426594",
+   "transfermarkt_id": "1338121",
+   "sofascore_id": "1979710",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Nicolaj Tornvig",
+   "age": 19,
+   "club": "Egersunds IK",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q135479396",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1029254",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Herman Sjåvik Opsahl",
+   "age": 18,
+   "club": "Kristiansund BK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q139827064",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1133854",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Philip Sørensen",
+   "age": 23,
+   "club": "SK Vard Haugesund",
+   "league": "2. divisjon",
+   "country": "Noruega",
+   "division": 3,
+   "source_url": "http://www.wikidata.org/entity/Q137373476",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "610439",
+   "sofascore_id": "1126789",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Malte Fismen",
+   "age": 16,
+   "club": "Åsane Fotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q135643734",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1396792",
+   "sofascore_id": "2140081",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Mathias Silseth Mork",
+   "age": 19,
+   "club": "Molde FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q136118070",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1254901",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Jonas Sørensen Selnæs",
+   "age": 22,
+   "club": "Raufoss Fotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q115473485",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "912166",
+   "sofascore_id": "1394003",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Marko Vuckovic",
+   "age": 16,
+   "club": "KFUM-Kameratene Oslo",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q137180243",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1483626",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Mathias Øren",
+   "age": 20,
+   "club": "Åsane Fotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q136699639",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1015706",
+   "sofascore_id": "1402519",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Mats Spiten",
+   "age": 16,
+   "club": "Strømsgodset TF",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q135318170",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1400003",
+   "sofascore_id": "2061052",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Andreas Nibe",
+   "age": 23,
+   "club": "Sarpsborg 08 FF",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q120052359",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "594812",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Jeppe Kjær",
+   "age": 22,
+   "club": "Mjällby AIF",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q89416391",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "660979",
+   "sofascore_id": "1022122",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Philip Bonde",
+   "age": 23,
+   "club": "Västerås SK Fotboll",
+   "league": "Allsvenskan",
+   "country": "Suecia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q139668779",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1097031",
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Villum Dalsgaard",
@@ -5262,8 +5112,43 @@
    "transfermarkt_id": "1140556",
    "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Peter Villum Berthelsen",
+   "age": 20,
+   "club": "FC Nordsjælland",
+   "league": "Superliga",
+   "country": "Dinamarca",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q134451596",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1088534",
+   "sofascore_id": "1863046",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Hjalte Bidstrup",
+   "age": 20,
+   "club": "Viborg FF",
+   "league": "Superliga",
+   "country": "Dinamarca",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q133464759",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "926988",
+   "sofascore_id": "1426594",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Benjamin Tahirović",
@@ -5281,8 +5166,7 @@
    "transfermarkt_id": "787907",
    "sofascore_id": "1102659",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Lovro Štubljar",
@@ -6858,8 +6742,7 @@
    "transfermarkt_id": "981868",
    "sofascore_id": "1424654",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Dodo Dokou",
@@ -6877,8 +6760,7 @@
    "transfermarkt_id": "1072297",
    "sofascore_id": "1424434",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Rafael Luís",
@@ -6896,8 +6778,7 @@
    "transfermarkt_id": "637803",
    "sofascore_id": "1153333",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Vlad",
@@ -6915,8 +6796,7 @@
    "transfermarkt_id": "1445032",
    "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Noah Saviolo",
@@ -6934,8 +6814,7 @@
    "transfermarkt_id": "671669",
    "sofascore_id": "1153328",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Franjo Ivanović",
@@ -6953,8 +6832,7 @@
    "transfermarkt_id": "548028",
    "sofascore_id": "1103333",
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Eddy Doué",
@@ -6972,8 +6850,7 @@
    "transfermarkt_id": "1159661",
    "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Tony Strata",
@@ -6990,25 +6867,6 @@
    "agent_status": "unknown",
    "transfermarkt_id": "1004681",
    "sofascore_id": "1488511",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Oliwier Michułka",
-   "age": 19,
-   "club": "Motor Lublin",
-   "league": "Ekstraklasa",
-   "country": "Polonia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q136750019",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": null,
-   "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
@@ -7027,6 +6885,24 @@
    "agent_status": "unknown",
    "transfermarkt_id": "938734",
    "sofascore_id": "1429847",
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Oliwier Michułka",
+   "age": 19,
+   "club": "Motor Lublin",
+   "league": "Ekstraklasa",
+   "country": "Polonia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q136750019",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": null,
+   "sofascore_id": null,
    "membership_start": "2025-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
@@ -7067,20 +6943,20 @@
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Oliwier Kasprzycki",
-   "age": 21,
-   "club": "GKS Bełchatów",
-   "league": "III liga",
-   "country": "Polonia",
-   "division": 4,
-   "source_url": "http://www.wikidata.org/entity/Q136749965",
+   "player": "Branimir Mlačić",
+   "age": 19,
+   "club": "HNK Hajduk Split",
+   "league": "HNL",
+   "country": "Croacia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q135919564",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": null,
-   "sofascore_id": null,
+   "transfermarkt_id": "1300966",
+   "sofascore_id": "1831525",
    "membership_start": "2025-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
@@ -7103,6 +6979,24 @@
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
+   "player": "Oliwier Kasprzycki",
+   "age": 21,
+   "club": "GKS Bełchatów",
+   "league": "III liga",
+   "country": "Polonia",
+   "division": 4,
+   "source_url": "http://www.wikidata.org/entity/Q136749965",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": null,
+   "sofascore_id": null,
+   "membership_start": "2025-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
    "player": "Ermin Mahmić",
    "age": 21,
    "club": "FC Slovan Liberec",
@@ -7117,24 +7011,6 @@
    "agent_status": "unknown",
    "transfermarkt_id": "803049",
    "sofascore_id": "1149353",
-   "membership_start": "2025-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
-  },
-  {
-   "player": "Branimir Mlačić",
-   "age": 19,
-   "club": "HNK Hajduk Split",
-   "league": "HNL",
-   "country": "Croacia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q135919564",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1300966",
-   "sofascore_id": "1831525",
    "membership_start": "2025-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
@@ -7952,8 +7828,7 @@
    "transfermarkt_id": "581106",
    "sofascore_id": "984989",
    "membership_start": "2024-09-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Ismaël Gharbi",
@@ -7971,8 +7846,7 @@
    "transfermarkt_id": "810096",
    "sofascore_id": "1113488",
    "membership_start": "2024-08-31T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Mike Penders",
@@ -8009,8 +7883,7 @@
    "transfermarkt_id": "1153105",
    "sofascore_id": "1606013",
    "membership_start": "2024-08-26T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Samu Aghehowa",
@@ -8028,8 +7901,7 @@
    "transfermarkt_id": "991268",
    "sofascore_id": "1503836",
    "membership_start": "2024-08-24T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Seydou Fini",
@@ -8085,8 +7957,7 @@
    "transfermarkt_id": "646189",
    "sofascore_id": "1025669",
    "membership_start": "2024-08-12T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Richmond Gyamfi",
@@ -8104,8 +7975,7 @@
    "transfermarkt_id": "1237998",
    "sofascore_id": "1802061",
    "membership_start": "2024-07-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Joaquin Seys",
@@ -8179,8 +8049,7 @@
    "transfermarkt_id": "1146988",
    "sofascore_id": "1501641",
    "membership_start": "2024-03-22T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Ognjen Drakulić",
@@ -8258,101 +8127,6 @@
    "stale_source": true
   },
   {
-   "player": "August Karlin",
-   "age": 23,
-   "club": "Lillestrøm SK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q74224221",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "615238",
-   "sofascore_id": "1142228",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Janus Seehusen",
-   "age": 23,
-   "club": "Aalesunds FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q110938843",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "801961",
-   "sofascore_id": "1120885",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Kasper Sætherbø",
-   "age": 21,
-   "club": "Viking FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q136709545",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1093157",
-   "sofascore_id": "1216219",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Viljar Stavø",
-   "age": 20,
-   "club": "Sogndal Fotball",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q141571450",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1236149",
-   "sofascore_id": null,
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Tobias Sira Hansen",
-   "age": 22,
-   "club": "FK Mandalskameratene",
-   "league": "3. divisjon",
-   "country": "Noruega",
-   "division": 4,
-   "source_url": "http://www.wikidata.org/entity/Q125501625",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1227477",
-   "sofascore_id": null,
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
    "player": "Sammi Davis",
    "age": 21,
    "club": "Egersunds IK",
@@ -8368,27 +8142,7 @@
    "transfermarkt_id": "1046039",
    "sofascore_id": "1395978",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Dijar Ferati",
-   "age": 18,
-   "club": "Utsiktens BK",
-   "league": "Ettan",
-   "country": "Suecia",
-   "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q125867503",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1260069",
-   "sofascore_id": "1855432",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Elias Solberg",
@@ -8406,8 +8160,7 @@
    "transfermarkt_id": "1177721",
    "sofascore_id": "1656153",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Leo Walta",
@@ -8425,8 +8178,7 @@
    "transfermarkt_id": "674054",
    "sofascore_id": "1018786",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Markus Haaland",
@@ -8444,8 +8196,7 @@
    "transfermarkt_id": "877260",
    "sofascore_id": "1126486",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Kees Sims",
@@ -8463,8 +8214,7 @@
    "transfermarkt_id": "733234",
    "sofascore_id": "1383755",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Åsmund Roppen",
@@ -8482,8 +8232,7 @@
    "transfermarkt_id": "1236126",
    "sofascore_id": "1857403",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Kristian Håland",
@@ -8501,8 +8250,7 @@
    "transfermarkt_id": "1204048",
    "sofascore_id": "1835923",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Henri Sørlie",
@@ -8520,8 +8268,7 @@
    "transfermarkt_id": "1248424",
    "sofascore_id": "1797537",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Donat Zejnullahu",
@@ -8539,8 +8286,7 @@
    "transfermarkt_id": "783067",
    "sofascore_id": null,
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Hlynur Freyr Karlsson",
@@ -8558,8 +8304,7 @@
    "transfermarkt_id": "718462",
    "sofascore_id": "1046547",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Jon Øya",
@@ -8577,8 +8322,7 @@
    "transfermarkt_id": "1103349",
    "sofascore_id": "1486997",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "David Tufekcic",
@@ -8596,8 +8340,7 @@
    "transfermarkt_id": "915537",
    "sofascore_id": "1481714",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Oliver Aske",
@@ -8615,8 +8358,7 @@
    "transfermarkt_id": "1132413",
    "sofascore_id": null,
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Martin Hellan",
@@ -8634,8 +8376,7 @@
    "transfermarkt_id": "1098471",
    "sofascore_id": "1487111",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Mikkel Fischer",
@@ -8653,8 +8394,7 @@
    "transfermarkt_id": "663890",
    "sofascore_id": "1146400",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Szymon Roguski",
@@ -8672,8 +8412,7 @@
    "transfermarkt_id": "1250770",
    "sofascore_id": "2008870",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Kristian Lonebu",
@@ -8691,8 +8430,7 @@
    "transfermarkt_id": "1130922",
    "sofascore_id": "1845468",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Victor Halvorsen",
@@ -8710,179 +8448,7 @@
    "transfermarkt_id": "939217",
    "sofascore_id": "1200398",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Nuha Jatta",
-   "age": 23,
-   "club": "Ljungskile SK",
-   "league": "Superettan",
-   "country": "Suecia",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q73166111",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "682335",
-   "sofascore_id": "982151",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Tobias Moi",
-   "age": 20,
-   "club": "Viking FK",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q136118049",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "990983",
-   "sofascore_id": "1840385",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "William Osnes-Ringen",
-   "age": 20,
-   "club": "Hamarkameratene",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q134006636",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "923532",
-   "sofascore_id": "1486941",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Anton Örje Sernros",
-   "age": 22,
-   "club": "Sävedalens IF",
-   "league": "Division 2",
-   "country": "Suecia",
-   "division": 4,
-   "source_url": "http://www.wikidata.org/entity/Q122788529",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1187695",
-   "sofascore_id": "1547491",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Almar Grindhaug",
-   "age": 20,
-   "club": "FK Haugesund",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q132151275",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "939564",
-   "sofascore_id": "1486809",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Åke Andersson",
-   "age": 19,
-   "club": "IFK Norrköping",
-   "league": "Superettan",
-   "country": "Suecia",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q130530713",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1232067",
-   "sofascore_id": "1825893",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Iver Hagen",
-   "age": 22,
-   "club": "IL Hødd",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q132416007",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1094139",
-   "sofascore_id": "1216216",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Albert Sandstad",
-   "age": 20,
-   "club": "Kongsvinger IL Toppfotball",
-   "league": "OBOS-ligaen",
-   "country": "Noruega",
-   "division": 2,
-   "source_url": "http://www.wikidata.org/entity/Q131446202",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1161560",
-   "sofascore_id": "1836803",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Villads Nielsen",
-   "age": 21,
-   "club": "FK Bodø/Glimt",
-   "league": "Eliteserien",
-   "country": "Noruega",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q125298811",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "953067",
-   "sofascore_id": "1506781",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Wiggo Hjort",
@@ -8900,8 +8466,187 @@
    "transfermarkt_id": "987319",
    "sofascore_id": null,
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Nuha Jatta",
+   "age": 23,
+   "club": "Ljungskile SK",
+   "league": "Superettan",
+   "country": "Suecia",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q73166111",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "682335",
+   "sofascore_id": "982151",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Tobias Moi",
+   "age": 20,
+   "club": "Viking FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q136118049",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "990983",
+   "sofascore_id": "1840385",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "William Osnes-Ringen",
+   "age": 20,
+   "club": "Hamarkameratene",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q134006636",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "923532",
+   "sofascore_id": "1486941",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Anton Örje Sernros",
+   "age": 22,
+   "club": "Sävedalens IF",
+   "league": "Division 2",
+   "country": "Suecia",
+   "division": 4,
+   "source_url": "http://www.wikidata.org/entity/Q122788529",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1187695",
+   "sofascore_id": "1547491",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Almar Grindhaug",
+   "age": 20,
+   "club": "FK Haugesund",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q132151275",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "939564",
+   "sofascore_id": "1486809",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Åke Andersson",
+   "age": 19,
+   "club": "IFK Norrköping",
+   "league": "Superettan",
+   "country": "Suecia",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q130530713",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1232067",
+   "sofascore_id": "1825893",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Iver Hagen",
+   "age": 22,
+   "club": "IL Hødd",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q132416007",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1094139",
+   "sofascore_id": "1216216",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Dijar Ferati",
+   "age": 18,
+   "club": "Utsiktens BK",
+   "league": "Ettan",
+   "country": "Suecia",
+   "division": 3,
+   "source_url": "http://www.wikidata.org/entity/Q125867503",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1260069",
+   "sofascore_id": "1855432",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Albert Sandstad",
+   "age": 20,
+   "club": "Kongsvinger IL Toppfotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q131446202",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1161560",
+   "sofascore_id": "1836803",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Villads Nielsen",
+   "age": 21,
+   "club": "FK Bodø/Glimt",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q125298811",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "953067",
+   "sofascore_id": "1506781",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Mathias Myklebust",
@@ -8919,8 +8664,25 @@
    "transfermarkt_id": "1101537",
    "sofascore_id": "1468522",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Viljar Stavø",
+   "age": 20,
+   "club": "Sogndal Fotball",
+   "league": "OBOS-ligaen",
+   "country": "Noruega",
+   "division": 2,
+   "source_url": "http://www.wikidata.org/entity/Q141571450",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1236149",
+   "sofascore_id": null,
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Einar Fauskanger",
@@ -8938,8 +8700,79 @@
    "transfermarkt_id": "1133832",
    "sofascore_id": "1821102",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "August Karlin",
+   "age": 23,
+   "club": "Lillestrøm SK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q74224221",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "615238",
+   "sofascore_id": "1142228",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Janus Seehusen",
+   "age": 23,
+   "club": "Aalesunds FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q110938843",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "801961",
+   "sofascore_id": "1120885",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Kasper Sætherbø",
+   "age": 21,
+   "club": "Viking FK",
+   "league": "Eliteserien",
+   "country": "Noruega",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q136709545",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1093157",
+   "sofascore_id": "1216219",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Tobias Sira Hansen",
+   "age": 22,
+   "club": "FK Mandalskameratene",
+   "league": "3. divisjon",
+   "country": "Noruega",
+   "division": 4,
+   "source_url": "http://www.wikidata.org/entity/Q125501625",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "1227477",
+   "sofascore_id": null,
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Mikel Gogorza",
@@ -8957,8 +8790,7 @@
    "transfermarkt_id": "937680",
    "sofascore_id": "1146549",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Tobias Bach",
@@ -8976,8 +8808,7 @@
    "transfermarkt_id": "923776",
    "sofascore_id": "1144464",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Oliver Højer",
@@ -8995,8 +8826,7 @@
    "transfermarkt_id": "1042884",
    "sofascore_id": "1426255",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Abdoul Ayinde",
@@ -9755,8 +9585,7 @@
    "transfermarkt_id": "548193",
    "sofascore_id": "1126512",
    "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
    "player": "Lucas Taibo",
@@ -9773,25 +9602,6 @@
    "agent_status": "unknown",
    "transfermarkt_id": "1062520",
    "sofascore_id": "1528330",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual.",
-   "stale_source": true
-  },
-  {
-   "player": "Oliwier Soprych",
-   "age": 21,
-   "club": "Hutnik Nowa Huta",
-   "league": "II liga",
-   "country": "Polonia",
-   "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q136749984",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "1001372",
-   "sofascore_id": null,
    "membership_start": "2024-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
@@ -9814,37 +9624,19 @@
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
-   "player": "Hleb Kuchko",
+   "player": "Oliwier Soprych",
    "age": 21,
-   "club": "Wisła Płock",
-   "league": "Ekstraklasa",
-   "country": "Polonia",
-   "division": 1,
-   "source_url": "http://www.wikidata.org/entity/Q133462748",
-   "minutes": null,
-   "score": null,
-   "validated": false,
-   "directory_only": true,
-   "agent_status": "unknown",
-   "transfermarkt_id": "981937",
-   "sofascore_id": "1436340",
-   "membership_start": "2024-01-01T00:00:00Z",
-   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
-  },
-  {
-   "player": "Oliwer Jakuć",
-   "age": 22,
-   "club": "GKS 1962 Jastrzębie",
+   "club": "Hutnik Nowa Huta",
    "league": "II liga",
    "country": "Polonia",
    "division": 3,
-   "source_url": "http://www.wikidata.org/entity/Q136750055",
+   "source_url": "http://www.wikidata.org/entity/Q136749984",
    "minutes": null,
    "score": null,
    "validated": false,
    "directory_only": true,
    "agent_status": "unknown",
-   "transfermarkt_id": "925476",
+   "transfermarkt_id": "1001372",
    "sofascore_id": null,
    "membership_start": "2024-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
@@ -9868,6 +9660,24 @@
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
   {
+   "player": "Oliwer Jakuć",
+   "age": 22,
+   "club": "GKS 1962 Jastrzębie",
+   "league": "II liga",
+   "country": "Polonia",
+   "division": 3,
+   "source_url": "http://www.wikidata.org/entity/Q136750055",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "925476",
+   "sofascore_id": null,
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
    "player": "Bruno Durdov",
    "age": 19,
    "club": "HNK Hajduk Split",
@@ -9882,6 +9692,24 @@
    "agent_status": "unknown",
    "transfermarkt_id": "1172620",
    "sofascore_id": "1596102",
+   "membership_start": "2024-01-01T00:00:00Z",
+   "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
+  },
+  {
+   "player": "Hleb Kuchko",
+   "age": 21,
+   "club": "Wisła Płock",
+   "league": "Ekstraklasa",
+   "country": "Polonia",
+   "division": 1,
+   "source_url": "http://www.wikidata.org/entity/Q133462748",
+   "minutes": null,
+   "score": null,
+   "validated": false,
+   "directory_only": true,
+   "agent_status": "unknown",
+   "transfermarkt_id": "981937",
+   "sofascore_id": "1436340",
    "membership_start": "2024-01-01T00:00:00Z",
    "identity_note": "Wikidata: afiliación declarada sin fecha de fin; comprobar club actual."
   },
