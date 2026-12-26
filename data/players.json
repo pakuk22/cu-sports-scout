@@ -40,7 +40,7 @@
     "scoring": "equal-weight empirical midrank percentiles of 5+ complete position-specific per-90 metrics",
     "scope": "same country, league, season, and position; no cross-league adjustment",
     "note": "No invented data. Absence of a score means insufficient verified comparable statistics.",
-    "last_attempt_at": "2026-12-26T12:07:23.748968+00:00",
+    "last_attempt_at": "2026-12-26T13:25:07.855793+00:00",
     "ingestion_status": "stale_cached"
   },
   "players": []
